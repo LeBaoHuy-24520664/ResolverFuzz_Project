@@ -1,0 +1,88 @@
+;
+; Start view _default
+;
+;
+; Cache dump of view '_default' (cache _default)
+;
+; using a 0 second stale ttl
+$DATE 20261108184743
+;
+; Address database dump
+;
+; [edns success/timeout]
+; [plain success/timeout]
+;
+; E.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	192.203.230.10 [srtt 15] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:a8::e [srtt 233852] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; D.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	199.7.91.13 [srtt 24] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:2d::d [srtt 152152] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; J.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	192.58.128.30 [srtt 15] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:503:c27::2:30 [srtt 158429] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; C.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	192.33.4.12 [srtt 15] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:2::c [srtt 73635] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; G.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	192.112.36.4 [srtt 16] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:12::d0d [srtt 9521] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; K.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	193.0.14.129 [srtt 5] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:7fd::1 [srtt 6407] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; F.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	192.5.5.241 [srtt 23] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:2f::f [srtt 26238] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; B.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	199.9.14.201 [srtt 1] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:200::b [srtt 196415] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; M.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	202.12.27.33 [srtt 2] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:dc3::35 [srtt 179877] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; L.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	199.7.83.42 [srtt 0] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:9f::42 [srtt 50640] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; H.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	198.97.190.53 [srtt 11] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:1::53 [srtt 121382] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; A.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	198.41.0.4 [srtt 19] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:503:ba3e::2:30 [srtt 62008] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; I.ROOT-SERVERS.NET [v4 TTL 0] [v6 TTL 0] [v4 success] [v6 success]
+;	192.36.148.17 [srtt 5] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:7fe::53 [srtt 90363] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+;
+; Unassociated entries
+;
+;	172.22.201.1 [srtt 611] [flags 00000000] [edns 1/0] [plain 0/0] [udpsize 512] [ttl 1800]
+;
+; Bad cache
+;
+;
+; SERVFAIL cache
+;
+; test1.qifanzhang.com/PTR [ttl 923]
+;
+; Start view _bind
+;
+;
+; Cache dump of view '_bind' (cache _bind)
+;
+; using a 0 second stale ttl
+$DATE 20261108184743
+;
+; Address database dump
+;
+; [edns success/timeout]
+; [plain success/timeout]
+;
+;
+; Unassociated entries
+;
+;
+; Bad cache
+;
+;
+; SERVFAIL cache
+;
+; Dump complete

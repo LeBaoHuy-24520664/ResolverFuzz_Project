@@ -1,0 +1,33 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '46794' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65536.01]   => connecting to: '172.22.201.1#00053'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65537.01]   => id: '23292' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker] => connected to '172.22.201.1#00053'
+[io    ] => connection to '172.22.201.1#00053' closed by peer (end of file)
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65536.02]   => id: '12545' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65536.02]   => connecting to: '172.22.201.1#00053'
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65537.02]   => id: '50841' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker] => connection to '172.22.201.1#00053' failed (connection refused), flagged as 'bad'
+[select][65536.02]   => id: '12545' noting selection error: '.'@'172.22.201.1#00053' zone cut: '.' error: 3 TCP_CONNECT_FAILED
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[iterat][65536.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65536.04]   AD: request NOT classified as SECURE
+[resolv][65536.04]   finished in state: 8, queries: 1, mempool: 81952 B
+[primin] cannot resolve '.' NS, next priming query in 10 seconds
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[iterat][65537.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65537.04]   AD: request NOT classified as SECURE
+[resolv][65537.04]   finished in state: 8, queries: 1, mempool: 81952 B
+[timesk] cannot resolve '.' NS
+[plan  ][00000.00] plan 'test1-fwd-only.qifanzhang.com.' type 'ANY' uid [53754.00]
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[resolv][53754.00] request failed, answering with empty SERVFAIL
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[resolv][53754.00]   finished in state: 8, queries: 0, mempool: 16400 B

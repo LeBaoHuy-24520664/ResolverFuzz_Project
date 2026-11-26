@@ -1,0 +1,38 @@
+Nov 08 18:52:14 unbound[13:0] debug: module config: "iterator"
+Nov 08 18:52:14 unbound[13:0] notice: init module 0: iterator
+Nov 08 18:52:14 unbound[13:0] debug: target fetch policy for level 0 is 3
+Nov 08 18:52:14 unbound[13:0] debug: target fetch policy for level 1 is 2
+Nov 08 18:52:14 unbound[13:0] debug: target fetch policy for level 2 is 1
+Nov 08 18:52:14 unbound[13:0] debug: target fetch policy for level 3 is 0
+Nov 08 18:52:14 unbound[13:0] debug: target fetch policy for level 4 is 0
+Nov 08 18:52:14 unbound[13:0] debug: donotq: 127.0.0.0/8
+Nov 08 18:52:14 unbound[13:0] debug: total of 59459 outgoing ports available
+Nov 08 18:52:14 unbound[13:0] notice: dnstap identity field set to "35eacc4452a0"
+Nov 08 18:52:14 unbound[13:0] notice: dnstap version field set to "unbound 1.16.0"
+Nov 08 18:52:14 unbound[13:0] notice: dnstap Message/RESOLVER_QUERY enabled
+Nov 08 18:52:14 unbound[13:0] notice: dnstap Message/RESOLVER_RESPONSE enabled
+Nov 08 18:52:14 unbound[13:0] notice: dnstap Message/CLIENT_QUERY enabled
+Nov 08 18:52:14 unbound[13:0] notice: dnstap Message/CLIENT_RESPONSE enabled
+Nov 08 18:52:14 unbound[13:0] notice: dnstap Message/FORWARDER_QUERY enabled
+Nov 08 18:52:14 unbound[13:0] notice: dnstap Message/FORWARDER_RESPONSE enabled
+Nov 08 18:52:14 unbound[13:0] debug: start threads
+Nov 08 18:52:14 unbound[13:0] debug: mini-event internal uses select method.
+Nov 08 18:52:14 unbound[13:0] debug: no config, using builtin root hints.
+Nov 08 18:52:14 unbound[13:0] debug: cache memory msg=66072 rrset=66072 infra=9342 val=0
+Nov 08 18:52:14 unbound[13:0] info: start of service (unbound 1.16.0).
+Nov 08 18:52:14 unbound[13:2] debug: start dnstap io thread
+Nov 08 18:52:20 unbound[13:0] debug: request from client ip4 172.22.101.4 port 12000 (len 16)
+Nov 08 18:52:20 unbound[13:0] debug: to local addr ip4 0.0.0.0 port 53 (len 16)
+Nov 08 18:52:20 unbound[13:0] debug: request bad, has TC bit on
+Nov 08 18:52:20 unbound[13:0] debug: worker check request: bad query.
+Nov 08 18:52:20 unbound[13:0] debug: from ip4 172.22.101.4 port 12000 (len 16)
+Nov 08 18:52:20 unbound[13:0] debug: new control connection from ip4 127.0.0.1 port 34944 (len 16)
+Nov 08 18:52:20 unbound[13:0] debug: comm point stop listening 12
+Nov 08 18:52:20 unbound[13:0] debug: comm point start listening 12 (120000 msec)
+Nov 08 18:52:20 unbound[13:0] debug: remote control connection authenticated
+Nov 08 18:52:20 unbound[13:0] info: control cmd:  dump_cache
+Nov 08 18:52:20 unbound[13:0] debug: remote control operation completed
+Nov 08 18:52:20 unbound[13:0] debug: comm_point_close of 12: event_del
+Nov 08 18:52:20 unbound[13:0] debug: close fd 12
+Nov 08 18:52:21 unbound[13:2] debug: dnstap io: cmd channel cmd wakeup
+Nov 08 18:52:21 unbound[13:2] debug: dnstap io: cmd wakeup ignored, waiting for ACCEPT control frame

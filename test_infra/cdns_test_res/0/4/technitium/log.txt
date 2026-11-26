@@ -1,0 +1,6 @@
+[2026-11-08 18:45:08 UTC] Logging started.
+[2026-11-08 18:45:08 UTC] [172.22.0.1:59144] [admin] All log files were deleted.
+[2026-11-08 18:45:14 UTC] [172.22.101.0:16000] [UDP] QNAME: /_._.`.>0.^e.y.7.%.s.u.cq.f.@i.'.(".7>.pl.+.g/.'*.x.=.7h.0.=0.+.h.w.d*.h2.2f.*5.3\.m.h{.41.;`.sm.fm.b=.a=.?!.@d.n.-.2^.r;.dz.o./.^.d.%).6.c.l.o.\7.t.5[.m.($.y.:.8i.ed.n=.}z.`.c.2g.^.7).:%.w.1.z6.#_.0.sl.[.8.w.7.\.*o./.2.c.q\.c.l+._*.d.}h.2t.y.zy.|`.test0.qifanzhang.com; QTYPE: CNAME; QCLASS: IN; RCODE: NotImplemented; ANSWER: []
+[2026-11-08 18:45:14 UTC] [172.22.0.1:59156] [admin] User logged in.
+[2026-11-08 18:45:16 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2026-11-08 18:45:16 UTC] [172.22.0.1:59268] [admin] User logged in.

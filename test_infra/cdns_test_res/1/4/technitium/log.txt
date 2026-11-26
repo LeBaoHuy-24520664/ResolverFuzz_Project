@@ -1,0 +1,17 @@
+[2026-11-08 18:45:09 UTC] Logging started.
+[2026-11-08 18:45:09 UTC] [172.22.0.1:34706] [admin] All log files were deleted.
+[2026-11-08 18:45:16 UTC] DNS Server failed to resolve the request with QNAME: test1.qifanzhang.com; QTYPE: MX; QCLASS: IN; Forwarders: 172.22.201.1;
+TechnitiumLibrary.Net.Dns.DnsClientResponseValidationException: Invalid response was received: truncated response over TCP transport.
+   at TechnitiumLibrary.Net.Dns.DnsClient.<>c__DisplayClass67_0.<<InternalResolveAsync>g__DoResolveAsync|1>d.MoveNext() in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 3979
+--- End of stack trace from previous location ---
+   at TechnitiumLibrary.Net.Dns.DnsClient.InternalResolveAsync(DnsDatagram request, CancellationToken cancellationToken) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 4309
+   at TechnitiumLibrary.Net.Dns.DnsClient.InternalNoDnssecResolveAsync(DnsDatagram request, CancellationToken cancellationToken) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 4323
+   at TechnitiumLibrary.Net.Dns.DnsClient.<>c__DisplayClass71_0.<<InternalCachedResolveQueryAsync>b__0>d.MoveNext() in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 4414
+--- End of stack trace from previous location ---
+   at TechnitiumLibrary.Net.Dns.DnsClient.ResolveQueryAsync(DnsQuestionRecord question, Func`2 resolveAsync) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 3799
+   at TechnitiumLibrary.Net.Dns.DnsClient.InternalCachedResolveQueryAsync(DnsQuestionRecord question, CancellationToken cancellationToken) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 4396
+   at DnsServerCore.Dns.DnsServer.RecursiveResolveAsync(DnsQuestionRecord question, NetworkAddress eDnsClientSubnet, IReadOnlyList`1 conditionalForwarders, Boolean dnssecValidation, Boolean cachePrefetchOperation, Boolean cacheRefreshOperation, TaskCompletionSource`1 taskCompletionSource) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 2864
+[2026-11-08 18:45:16 UTC] [172.22.101.1:16000] [UDP] QNAME: test1.qifanzhang.com; QTYPE: MX; QCLASS: IN; RCODE: ServerFailure; ANSWER: []
+[2026-11-08 18:45:16 UTC] [172.22.0.1:34716] [admin] User logged in.
+[2026-11-08 18:45:17 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2026-11-08 18:45:18 UTC] [172.22.0.1:37056] [admin] User logged in.

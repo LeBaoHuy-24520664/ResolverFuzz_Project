@@ -1,0 +1,212 @@
+START_RRSET_CACHE
+;rrset 300 1 0 2 0
+test0-recursive.qifanzhang.com.	300	IN	NS	ns0.qifanzhang.com.
+;rrset 900 1 1 2 0
+49R5SKSQ4Q7F0DSTT8CFO28IM6LP18P7.com.	900	IN	NSEC3	1 1 0 - 49r67q28phnagrcbo0aea4u3vpqrp9i2 NS DS RRSIG ;{flags: optout}
+49R5SKSQ4Q7F0DSTT8CFO28IM6LP18P7.com.	900	IN	RRSIG	NSEC3 13 2 900 20261112014614 20261105003614 65344 com. zSblnLVxUb1WTn+m9bPZVgHx8qUPRgzlmdEgGOGn4a00axfz/Egpn5lLzTvXM/fg+1hoOC1Tk2qBjczdRfyvVw== ;{id = 65344}
+;rrset 86400 2 0 2 0
+qifanzhang.com.	86400	IN	NS	merlin.ns.cloudflare.com.
+qifanzhang.com.	86400	IN	NS	stephane.ns.cloudflare.com.
+;rrset 86399 1 0 1 0
+j.gtld-servers.net.	86399	IN	AAAA	2001:502:7094::30
+;rrset 86399 1 0 1 0
+f.gtld-servers.net.	86399	IN	A	192.35.51.30
+;rrset 86399 1 0 1 0
+k.gtld-servers.net.	86399	IN	A	192.52.178.30
+;rrset 86399 13 0 2 0
+com.	86399	IN	NS	g.gtld-servers.net.
+com.	86399	IN	NS	m.gtld-servers.net.
+com.	86399	IN	NS	b.gtld-servers.net.
+com.	86399	IN	NS	e.gtld-servers.net.
+com.	86399	IN	NS	j.gtld-servers.net.
+com.	86399	IN	NS	c.gtld-servers.net.
+com.	86399	IN	NS	h.gtld-servers.net.
+com.	86399	IN	NS	f.gtld-servers.net.
+com.	86399	IN	NS	d.gtld-servers.net.
+com.	86399	IN	NS	a.gtld-servers.net.
+com.	86399	IN	NS	i.gtld-servers.net.
+com.	86399	IN	NS	k.gtld-servers.net.
+com.	86399	IN	NS	l.gtld-servers.net.
+;rrset 86399 1 0 3 0
+m.root-servers.net.	86399	IN	AAAA	2001:dc3::35
+;rrset 86399 1 0 3 0
+k.root-servers.net.	86399	IN	A	193.0.14.129
+;rrset 86399 1 0 3 0
+h.root-servers.net.	86399	IN	A	198.97.190.53
+;rrset 86399 1 0 3 0
+f.root-servers.net.	86399	IN	A	192.5.5.241
+;rrset 86399 1 0 3 0
+d.root-servers.net.	86399	IN	AAAA	2001:500:2d::d
+;rrset 86399 1 0 3 0
+a.root-servers.net.	86399	IN	AAAA	2001:503:ba3e::2:30
+;rrset 1800 1 1 2 0
+test0-recursive.qifanzhang.com.	1800	IN	NSEC	test0-recursive\000.qifanzhang.com. NS RRSIG NSEC
+test0-recursive.qifanzhang.com.	1800	IN	RRSIG	NSEC 13 3 1800 20261109195211 20261107175211 34505 qifanzhang.com. Q5hbTYJMvOCvGQW/XsBO/OAGg3ZecsokuR2tX4MK7uKIzWESzvtSXOxqjWUB1t/cCXYtXojBdo7bVIT7GjCxEQ== ;{id = 34505}
+;rrset 86400 3 0 1 0
+merlin.ns.cloudflare.com.	86400	IN	A	108.162.193.205
+merlin.ns.cloudflare.com.	86400	IN	A	172.64.33.205
+merlin.ns.cloudflare.com.	86400	IN	A	173.245.59.205
+;rrset 86400 3 0 1 0
+stephane.ns.cloudflare.com.	86400	IN	AAAA	2606:4700:50::a29f:2670
+stephane.ns.cloudflare.com.	86400	IN	AAAA	2803:f800:50::6ca2:c270
+stephane.ns.cloudflare.com.	86400	IN	AAAA	2a06:98c1:50::ac40:2270
+;rrset 86399 1 0 1 0
+g.gtld-servers.net.	86399	IN	A	192.42.93.30
+;rrset 86399 1 0 1 0
+m.gtld-servers.net.	86399	IN	AAAA	2001:501:b1f9::30
+;rrset 86399 1 0 1 0
+b.gtld-servers.net.	86399	IN	A	192.33.14.30
+;rrset 86399 1 0 1 0
+c.gtld-servers.net.	86399	IN	A	192.26.92.30
+;rrset 86399 1 0 1 0
+h.gtld-servers.net.	86399	IN	A	192.54.112.30
+;rrset 86399 1 0 1 0
+d.gtld-servers.net.	86399	IN	AAAA	2001:500:856e::30
+;rrset 86399 1 0 1 0
+d.gtld-servers.net.	86399	IN	A	192.31.80.30
+;rrset 86399 1 0 1 0
+i.gtld-servers.net.	86399	IN	AAAA	2001:503:39c1::30
+;rrset 86399 1 0 1 0
+k.gtld-servers.net.	86399	IN	AAAA	2001:503:d2d::30
+;rrset 86399 1 0 3 0
+m.root-servers.net.	86399	IN	A	202.12.27.33
+;rrset 86399 1 0 3 0
+i.root-servers.net.	86399	IN	AAAA	2001:7fe::53
+;rrset 86399 1 0 3 0
+f.root-servers.net.	86399	IN	AAAA	2001:500:2f::f
+;rrset 86399 1 0 3 0
+e.root-servers.net.	86399	IN	AAAA	2001:500:a8::e
+;rrset 86399 1 0 3 0
+e.root-servers.net.	86399	IN	A	192.203.230.10
+;rrset 86399 1 0 3 0
+c.root-servers.net.	86399	IN	AAAA	2001:500:2::c
+;rrset 60 1 0 2 0
+1?.,.+&?b5.z.jm2@.t.t,'b.es:.{\(.r]=#.o%e.*4v._d\;."q\)\(.[57$4.ey^.\;dq@>.x,9.{.!`+.w_u.wn.g~'a.0z"6.]r.6.\)6/+.d~.`.zwa7^.7.t/br9.h3d.-oh.]k.1]t&s.`e1.#@jo.t#d&e.81m!.mr.%`l$.y#.:s1.-zg@"."\;.[9./.test0-recursive.qifanzhang.com.	60	IN	TXT	"sub.1?.,.+&?b5.z.jm2@.t.t,'b.es:.{(.r]=#.o%e.*4v._d;.\"q)(.[57$4.ey^.;dq@>.x,9.{.!`+.w_u.wn.g~'a.0z\"6.]r.6.)6/+.d~.`.zwa7^.7.t/br9.h3d.-oh.]k.1]t&s.`e1.#@jo.t#d&e.81m!.mr.%`l$.y#.:s1.-zg@\".\";.[9./.test0-recursive.qifanzhang.com."
+;rrset 900 1 1 2 0
+CK0POJMG874LJREF7EFN8430QVIT8BSM.com.	900	IN	NSEC3	1 1 0 - ck0q35hrs4h76g6chnb9414cjn6s5upl NS SOA RRSIG DNSKEY NSEC3PARAM ;{flags: optout}
+CK0POJMG874LJREF7EFN8430QVIT8BSM.com.	900	IN	RRSIG	NSEC3 13 2 900 20261114002604 20261106231604 65344 com. Gg9lAyVoIGNjw70ckW2eXXMek9AgalMaU3Z2YNF+eK+A0DfQak1Txrpk5ICBmcVpb+1q/vL3lbNgflz4p+XZrA== ;{id = 65344}
+;rrset 86399 1 0 1 0
+g.gtld-servers.net.	86399	IN	AAAA	2001:503:eea3::30
+;rrset 86399 1 0 1 0
+m.gtld-servers.net.	86399	IN	A	192.55.83.30
+;rrset 86399 1 0 1 0
+b.gtld-servers.net.	86399	IN	AAAA	2001:503:231d::2:30
+;rrset 86399 1 0 1 0
+h.gtld-servers.net.	86399	IN	AAAA	2001:502:8cc::30
+;rrset 86399 1 0 1 0
+a.gtld-servers.net.	86399	IN	AAAA	2001:503:a83e::2:30
+;rrset 86399 1 0 1 0
+i.gtld-servers.net.	86399	IN	A	192.43.172.30
+;rrset 86399 1 0 1 0
+l.gtld-servers.net.	86399	IN	AAAA	2001:500:d937::30
+;rrset 86399 1 1 2 0
+com.	86399	IN	DS	19718 13 2 8ACBB0CD28F41250A80A491389424D341522D946B0DA0C0291F2D3D771D7805A
+com.	86399	IN	RRSIG	DS 8 1 86400 20261121170000 20261108160000 8763 . OxD0o25OHfeZF7Mpyuwi7ENO/Yu9q6zDqEbFWDUSdEVwEdJu6BqbjGhIe/TRkNWbaRpgbgp1c9L1CHxphoQKJxcD7zZQK3gYW9Hjg8pcIT6ixHMOKE1m0J6cg6rIxKszCooQwHqhd8845zpkhP+pHHk7wG39O/V41fx2gJzvGrhn6yYz7xVU4NuNxI7amM9NIyrecj7DIPVxn1YTgwT4uYVCOqZlCHZR5I9nZ/2BoV+yOvHG9w9cdme2YSn9bRYG9dCB5CPBhmRJPg7us01QQ5f5DG/oXLltDreqryYyVSNyQWoKkBEiqqYQRjESueDPli7PL2RMGNz21TaN/hm+8Q== ;{id = 8763}
+;rrset 86399 1 0 3 0
+l.root-servers.net.	86399	IN	A	199.7.83.42
+;rrset 86399 1 0 3 0
+k.root-servers.net.	86399	IN	AAAA	2001:7fd::1
+;rrset 86399 1 0 3 0
+h.root-servers.net.	86399	IN	AAAA	2001:500:1::53
+;rrset 86399 1 0 3 0
+g.root-servers.net.	86399	IN	A	192.112.36.4
+;rrset 86399 1 0 3 0
+c.root-servers.net.	86399	IN	A	192.33.4.12
+;rrset 86399 1 0 3 0
+b.root-servers.net.	86399	IN	A	170.247.170.2
+;rrset 86399 13 1 8 0
+.	86399	IN	NS	a.root-servers.net.
+.	86399	IN	NS	b.root-servers.net.
+.	86399	IN	NS	c.root-servers.net.
+.	86399	IN	NS	d.root-servers.net.
+.	86399	IN	NS	e.root-servers.net.
+.	86399	IN	NS	f.root-servers.net.
+.	86399	IN	NS	g.root-servers.net.
+.	86399	IN	NS	h.root-servers.net.
+.	86399	IN	NS	i.root-servers.net.
+.	86399	IN	NS	j.root-servers.net.
+.	86399	IN	NS	k.root-servers.net.
+.	86399	IN	NS	l.root-servers.net.
+.	86399	IN	NS	m.root-servers.net.
+.	86399	IN	RRSIG	NS 8 0 518400 20261121170000 20261108160000 8763 . FCkzV+WWh559fWzQJFlvoo95Y9u7cVXQGctV5i0E/Psjy/zqCb/VhDB0Zyj1CjN3dfNwOdp6iF7ZJxi+kreHLWAIQyeAZTz7nlw2TKisQlsXmMWl7llH0nOc8PkdcMpgFxw8GX2HLgymv8qpyNjdMHWlG96j7/CHfXv9B3Qzngz2i8Tkc1BBHZxMRcnk71hQ7XWZF+wcYk9MGti72MqhcZX272R5b1gqP7bcQmSmGCon2gHYmgZ5VvYInzUc8z7Xl7jhObyCjuUII7LkbOC+qpNgJQ9errgGRDZr33+6n6c2GZ/6gaJYDX0QBi8hZ+wZPhxiSyw5KLDlMqgoBG+YkQ== ;{id = 8763}
+;rrset 60 1 0 2 0
+new-!&gd{,z=cp-m1iy4\(r+a$q~e]2t_jvl/9%.test0-recursive.qifanzhang.com.	60	IN	TXT	"new-new-!&gd{,z=cp-m1iy4(r+a$q~e]2t_jvl/9%.test0-recursive.qifanzhang.com."
+;rrset 60 1 0 2 0
+!&gd{,z=cp-m1iy4\(r+a$q~e]2t_jvl/9%.test0-recursive.qifanzhang.com.	60	IN	RRSIG	A 5 2 0 19700101000000 19700101000000 0 !&gd{,z=cp-m1iy4\(r+a$q~e]2t_jvl/9%.test0-recursive.qifanzhang.com. c2lnbmF0dXJl ;{id = 0}
+;rrset 300 1 1 1 0
+ns0.qifanzhang.com.	300	IN	A	172.22.201.0
+ns0.qifanzhang.com.	300	IN	RRSIG	A 13 3 300 20261109195211 20261107175211 34505 qifanzhang.com. eTI3Am68SN1mt6E5DKxl6zZOz2MiQbSMwnSbxVHH9k0evqTRFHeUFjz+Sax0RseWTyvEYMhGDqVKfN5MaYR4cQ== ;{id = 34505}
+;rrset 86400 3 0 1 0
+merlin.ns.cloudflare.com.	86400	IN	AAAA	2606:4700:58::adf5:3bcd
+merlin.ns.cloudflare.com.	86400	IN	AAAA	2803:f800:50::6ca2:c1cd
+merlin.ns.cloudflare.com.	86400	IN	AAAA	2a06:98c1:50::ac40:21cd
+;rrset 86400 3 0 1 0
+stephane.ns.cloudflare.com.	86400	IN	A	108.162.194.112
+stephane.ns.cloudflare.com.	86400	IN	A	162.159.38.112
+stephane.ns.cloudflare.com.	86400	IN	A	172.64.34.112
+;rrset 86399 1 0 1 0
+e.gtld-servers.net.	86399	IN	AAAA	2001:502:1ca1::30
+;rrset 86399 1 0 1 0
+e.gtld-servers.net.	86399	IN	A	192.12.94.30
+;rrset 86399 1 0 1 0
+j.gtld-servers.net.	86399	IN	A	192.48.79.30
+;rrset 86399 1 0 1 0
+c.gtld-servers.net.	86399	IN	AAAA	2001:503:83eb::30
+;rrset 86399 1 0 1 0
+f.gtld-servers.net.	86399	IN	AAAA	2001:503:d414::30
+;rrset 86399 1 0 1 0
+a.gtld-servers.net.	86399	IN	A	192.5.6.30
+;rrset 86399 1 0 1 0
+l.gtld-servers.net.	86399	IN	A	192.41.162.30
+;rrset 86399 1 0 3 0
+l.root-servers.net.	86399	IN	AAAA	2001:500:9f::42
+;rrset 86399 1 0 3 0
+j.root-servers.net.	86399	IN	AAAA	2001:503:c27::2:30
+;rrset 86399 1 0 3 0
+j.root-servers.net.	86399	IN	A	192.58.128.30
+;rrset 86399 1 0 3 0
+i.root-servers.net.	86399	IN	A	192.36.148.17
+;rrset 86399 1 0 3 0
+g.root-servers.net.	86399	IN	AAAA	2001:500:12::d0d
+;rrset 86399 1 0 3 0
+d.root-servers.net.	86399	IN	A	199.7.91.13
+;rrset 86399 1 0 3 0
+b.root-servers.net.	86399	IN	AAAA	2801:1b8:10::b
+;rrset 86399 1 0 3 0
+a.root-servers.net.	86399	IN	A	198.41.0.4
+END_RRSET_CACHE
+START_MSG_CACHE
+msg !&gd{,z=cp-m1iy4\(r+a$q~e]2t_jvl/9%.test0-recursive.qifanzhang.com. IN SPF 32896 1 60 0 0 3 0
+!&gd{,z=cp-m1iy4\(r+a$q~e]2t_jvl/9%.test0-recursive.qifanzhang.com. IN RRSIG 0
+1?.,.+&?b5.z.jm2@.t.t,'b.es:.{\(.r]=#.o%e.*4v._d\;."q\)\(.[57$4.ey^.\;dq@>.x,9.{.!`+.w_u.wn.g~'a.0z"6.]r.6.\)6/+.d~.`.zwa7^.7.t/br9.h3d.-oh.]k.1]t&s.`e1.#@jo.t#d&e.81m!.mr.%`l$.y#.:s1.-zg@"."\;.[9./.test0-recursive.qifanzhang.com. IN TXT 0
+new-!&gd{,z=cp-m1iy4\(r+a$q~e]2t_jvl/9%.test0-recursive.qifanzhang.com. IN TXT 0
+msg . IN NS 32896 1 86399 0 1 0 26
+. IN NS 0
+a.root-servers.net. IN A 0
+a.root-servers.net. IN AAAA 0
+b.root-servers.net. IN A 0
+b.root-servers.net. IN AAAA 0
+c.root-servers.net. IN A 0
+c.root-servers.net. IN AAAA 0
+d.root-servers.net. IN A 0
+d.root-servers.net. IN AAAA 0
+e.root-servers.net. IN A 0
+e.root-servers.net. IN AAAA 0
+f.root-servers.net. IN A 0
+f.root-servers.net. IN AAAA 0
+g.root-servers.net. IN A 0
+g.root-servers.net. IN AAAA 0
+h.root-servers.net. IN A 0
+h.root-servers.net. IN AAAA 0
+i.root-servers.net. IN A 0
+i.root-servers.net. IN AAAA 0
+j.root-servers.net. IN A 0
+j.root-servers.net. IN AAAA 0
+k.root-servers.net. IN A 0
+k.root-servers.net. IN AAAA 0
+l.root-servers.net. IN A 0
+l.root-servers.net. IN AAAA 0
+m.root-servers.net. IN A 0
+m.root-servers.net. IN AAAA 0
+END_MSG_CACHE
+EOF

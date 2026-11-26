@@ -1,0 +1,42 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '10559' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65536.01]   => connecting to: '172.22.201.3#00053'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65537.01]   => id: '33446' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker] => connected to '172.22.201.3#00053'
+[io    ] => connection to '172.22.201.3#00053' closed by peer (end of file)
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65536.02]   => id: '15985' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65536.02]   => connecting to: '172.22.201.3#00053'
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65537.02]   => id: '34742' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker] => connection to '172.22.201.3#00053' failed (connection refused), flagged as 'bad'
+[select][65536.02]   => id: '15985' noting selection error: '.'@'172.22.201.3#00053' zone cut: '.' error: 3 TCP_CONNECT_FAILED
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[iterat][65536.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65536.04]   AD: request NOT classified as SECURE
+[resolv][65536.04]   finished in state: 8, queries: 1, mempool: 81952 B
+[primin] cannot resolve '.' NS, next priming query in 10 seconds
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[iterat][65537.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65537.04]   AD: request NOT classified as SECURE
+[resolv][65537.04]   finished in state: 8, queries: 1, mempool: 81952 B
+[timesk] cannot resolve '.' NS
+[plan  ][00000.00] plan 'test3-recursive.qifanzhang.com.' type 'SOA' uid [50279.00]
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[iterat][50279.00]   'test3-recursive.qifanzhang.com.' type 'SOA' new uid was assigned .01, parent uid .00
+[resolv][50279.01]   => id: '46969' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: 'TEST3-reCUrSIVE.QiFanzHaNG.CoM.' qtype: 'SOA' proto: 'tcp'
+[worker][50279.01]   => connecting to: '172.22.201.3#00053'
+[worker] => connected to '172.22.201.3#00053'
+[select][50279.01]   => id: '46969' updating: '.'@'172.22.201.3#00053' zone cut: '.' with rtt 1 to srtt: 0 and variance: 75 
+[iterat][50279.01]   <= rcode: NOERROR
+[cache ][50279.01]   => stashed test3-recursive.qifanzhang.com. SOA, rank 020, 170 B total, incl. 0 RRSIGs
+[cache ][50279.01]   => not overwriting SOA test3-recursive.qifanzhang.com.
+[cache ][50279.01]   => stashed also 4 nonauth RRsets
+[resolv][50279.01]   AD: request NOT classified as SECURE
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[resolv][50279.01]   finished in state: 4, queries: 1, mempool: 16400 B

@@ -1,0 +1,29 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '65317' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[select][65536.01]   => id: '65317' noting selection error: '.'@'172.22.201.3#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65537.02]   => id: '23843' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[select][65537.02]   => id: '23843' noting selection error: '.'@'172.22.201.3#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[resolv][65536.03]   => id: '04780' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[select][65536.03]   => id: '04780' noting selection error: '.'@'172.22.201.3#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65537.04]   => id: '64168' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65537.04]   => connecting to: '172.22.201.3#00053'
+[iterat][65536.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65536.04]   => id: '22739' querying: '.'@'172.22.201.3#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker] => connected to '172.22.201.3#00053'
+[plan  ][00000.00] plan 'test3-fwd-fallback.qifanzhang.com.' type 'CNAME' uid [48074.00]
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[iterat][48074.00]   'test3-fwd-fallback.qifanzhang.com.' type 'CNAME' new uid was assigned .01, parent uid .00
+[resolv][48074.01]   => qtype is ANY or RD=0, bail out
+[resolv][48074.00] request failed, answering with empty SERVFAIL
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[resolv][48074.01]   finished in state: 8, queries: 0, mempool: 16400 B

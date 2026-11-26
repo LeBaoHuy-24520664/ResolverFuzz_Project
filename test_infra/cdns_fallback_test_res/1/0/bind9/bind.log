@@ -1,0 +1,70 @@
+08-Nov-2026 18:47:28.724 zoneload: info: managed-keys-zone: loaded serial 0
+08-Nov-2026 18:47:28.724 zoneload: info: zone 0.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:28.725 zoneload: info: zone 127.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:28.725 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:47:28.725 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:47:28.726 zoneload: info: zone 255.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:28.726 general: notice: all zones loaded
+08-Nov-2026 18:47:28.726 general: notice: running
+08-Nov-2026 18:47:33.478 queries: info: client @0x7d6f6c047360 172.22.101.1#11000 (\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com): query: \)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com IN CNAME +C (172.22.1.1)
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:503:ba3e::2:30#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2f::f#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:200::b#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:a8::e#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2::c#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:12::d0d#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2d::d#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:7fe::53#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:503:c27::2:30#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:7fd::1#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:1::53#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:9f::42#53
+08-Nov-2026 18:47:33.479 lame-servers: info: network unreachable resolving './NS/IN': 2001:dc3::35#53
+08-Nov-2026 18:47:33.481 resolver: notice: DNS format error from 172.22.201.1#53 resolving \)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME for 172.22.101.1#11000: reply has no answer
+08-Nov-2026 18:47:33.481 lame-servers: info: FORMERR resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 172.22.201.1#53
+08-Nov-2026 18:47:33.481 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:503:ba3e::2:30#53
+08-Nov-2026 18:47:33.481 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:500:2f::f#53
+08-Nov-2026 18:47:33.481 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:500:200::b#53
+08-Nov-2026 18:47:33.481 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:500:a8::e#53
+08-Nov-2026 18:47:33.481 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:500:2::c#53
+08-Nov-2026 18:47:33.481 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:500:12::d0d#53
+08-Nov-2026 18:47:33.482 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:500:2d::d#53
+08-Nov-2026 18:47:33.482 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:7fe::53#53
+08-Nov-2026 18:47:33.482 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:503:c27::2:30#53
+08-Nov-2026 18:47:33.482 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:7fd::1#53
+08-Nov-2026 18:47:33.482 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:500:1::53#53
+08-Nov-2026 18:47:33.482 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:500:9f::42#53
+08-Nov-2026 18:47:33.482 lame-servers: info: network unreachable resolving '\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/CNAME/IN': 2001:dc3::35#53
+08-Nov-2026 18:47:33.547 resolver: info: resolver priming query complete
+08-Nov-2026 18:47:33.547 general: warning: checkhints: b.root-servers.net/A (170.247.170.2) missing from hints
+08-Nov-2026 18:47:33.547 general: warning: checkhints: b.root-servers.net/A (199.9.14.201) extra record in hints
+08-Nov-2026 18:47:33.547 general: warning: checkhints: b.root-servers.net/AAAA (2801:1b8:10::b) missing from hints
+08-Nov-2026 18:47:33.547 general: warning: checkhints: b.root-servers.net/AAAA (2001:500:200::b) extra record in hints
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:39c1::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:502:8cc::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:502:1ca1::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:500:d937::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:502:7094::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:83eb::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:a83e::2:30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:500:856e::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:501:b1f9::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:d414::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:231d::2:30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:d2d::30#53
+08-Nov-2026 18:47:33.669 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:eea3::30#53
+08-Nov-2026 18:47:33.737 resolver: notice: DNS format error from 172.22.201.1#53 resolving _.test1.qifanzhang.com/A for <unknown>: reply has no answer
+08-Nov-2026 18:47:33.737 lame-servers: info: FORMERR resolving '_.test1.qifanzhang.com/A/IN': 172.22.201.1#53
+08-Nov-2026 18:47:33.738 lame-servers: info: network unreachable resolving '_.test1.qifanzhang.com/A/IN': 2606:4700:58::adf5:3bcd#53
+08-Nov-2026 18:47:33.738 lame-servers: info: network unreachable resolving '_.test1.qifanzhang.com/A/IN': 2803:f800:50::6ca2:c270#53
+08-Nov-2026 18:47:33.738 lame-servers: info: network unreachable resolving '_.test1.qifanzhang.com/A/IN': 2a06:98c1:50::ac40:21cd#53
+08-Nov-2026 18:47:33.738 lame-servers: info: network unreachable resolving '_.test1.qifanzhang.com/A/IN': 2a06:98c1:50::ac40:2270#53
+08-Nov-2026 18:47:33.738 lame-servers: info: network unreachable resolving '_.test1.qifanzhang.com/A/IN': 2803:f800:50::6ca2:c1cd#53
+08-Nov-2026 18:47:33.738 lame-servers: info: network unreachable resolving '_.test1.qifanzhang.com/A/IN': 2606:4700:50::a29f:2670#53
+08-Nov-2026 18:47:33.796 resolver: notice: DNS format error from 172.22.201.1#53 resolving _.#[7kew3f0.test1.qifanzhang.com/A for <unknown>: reply has no answer
+08-Nov-2026 18:47:33.797 lame-servers: info: FORMERR resolving '_.#[7kew3f0.test1.qifanzhang.com/A/IN': 172.22.201.1#53
+08-Nov-2026 18:47:33.798 resolver: notice: DNS format error from 172.22.201.1#53 resolving _.#[7kew3f0.test1.qifanzhang.com/A for <unknown>: reply has no answer
+08-Nov-2026 18:47:33.798 query-errors: info: client @0x7d6f6c047360 172.22.101.1#11000 (\)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com): query failed (failure) for \)*+x0vi.?8.!f,2_=i}k#mg\\e\"93+7hx.sw!`emkq%\"y5.:pfrd/0y<\\wmc.\\,l+pg\"=!mts9*w\$'j#{.#[7kew3f0.test1.qifanzhang.com/IN/CNAME at query.c:7670
+08-Nov-2026 18:47:33.892 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:47:33.892 general: info: dumpdb started
+08-Nov-2026 18:47:33.904 general: info: dumpdb complete

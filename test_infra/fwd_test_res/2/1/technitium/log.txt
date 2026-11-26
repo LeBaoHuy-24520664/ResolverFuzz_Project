@@ -1,0 +1,5 @@
+[2026-11-08 18:49:24 UTC] Logging started.
+[2026-11-08 18:49:24 UTC] [172.22.0.1:47506] [admin] All log files were deleted.
+[2026-11-08 18:49:31 UTC] [172.22.101.2:16000] [UDP] QNAME: f@3"~':o}b$.test2-recursive.qifanzhang.com; QTYPE: CNAME; QCLASS: IN; RCODE: FormatError; ANSWER: []
+[2026-11-08 18:49:31 UTC] [172.22.0.1:43048] [admin] User logged in.
+[2026-11-08 18:49:33 UTC] [172.22.0.1:43062] [admin] User logged in.

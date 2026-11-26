@@ -1,0 +1,33 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '33487' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[select][65536.01]   => id: '33487' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65537.02]   => id: '35161' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[select][65537.02]   => id: '35161' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[iterat][65536.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65536.04]   AD: request NOT classified as SECURE
+[resolv][65536.04]   finished in state: 8, queries: 1, mempool: 81952 B
+[primin] cannot resolve '.' NS, next priming query in 10 seconds
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[iterat][65537.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65537.04]   AD: request NOT classified as SECURE
+[resolv][65537.04]   finished in state: 8, queries: 1, mempool: 81952 B
+[timesk] cannot resolve '.' NS
+[plan  ][00000.00] plan 'zph3n\,k\^e\(_9\'5a\%\]ts*\~\)\035o\"\{\|4xyu08l\}wv\:71-\@cq\?\>2\=\[/dgi\\\!\;b.test4-fwd-fallback.qifanzhang.com.' type 'RRSIG' uid [25507.00]
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[iterat][25507.00]   'zph3n\,k\^e\(_9\'5a\%\]ts*\~\)\035o\"\{\|4xyu08l\}wv\:71-\@cq\?\>2\=\[/dgi\\\!\;b.test4-fwd-fallback.qifanzhang.com.' type 'RRSIG' new uid was assigned .01, parent uid .00
+[cache ][25507.01]   => skipping RR type RRSIG
+[resolv][25507.01]   => id: '03890' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: 'ZPh3N\,k\^E\(_9\'5A\%\]TS*\~\)\035o\"\{\|4XYU08L\}wV\:71-\@Cq\?\>2\=\[/DgI\\\!\;B.tEST4-FWd-FAllBaCk.qIFaNZhANG.Com.' qtype: 'RRSIG' proto: 'udp'
+[select][25507.01]   => id: '03890' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 0 to srtt: 2 and variance: 3 
+[iterat][25507.01]   <= rcode: NOERROR
+[cache ][25507.01]   => skipping RR type RRSIG
+[resolv][25507.01]   AD: request NOT classified as SECURE
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[resolv][25507.01]   finished in state: 4, queries: 1, mempool: 16400 B

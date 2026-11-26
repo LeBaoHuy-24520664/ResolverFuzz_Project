@@ -1,0 +1,62 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '39992' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[select][65536.01]   => id: '39992' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[resolv][65537.03]   AD: request NOT classified as SECURE
+[resolv][65537.03]   finished in state: 8, queries: 1, mempool: 81952 B
+[timesk] cannot resolve '.' NS
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[resolv][65536.03]   AD: request NOT classified as SECURE
+[resolv][65536.03]   finished in state: 8, queries: 1, mempool: 81952 B
+[primin] cannot resolve '.' NS, next priming query in 10 seconds
+[plan  ][00000.00] plan '\]\>\;\+\035y/\%\<.v\[\+.\)j\<5\035b\[.za-\&\+2t.ik\[4\;\"s\,\@2\)\:.\]8f\,.e*\\\)cgh\?0\$q.\'1vb\,7.\[7\!\~\}.\+dafp\$c\=o\%.\`g-i\]\)72e./k3w\+a\(n.qar\`v\@4x\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.i.test4-fwd-only.qifanzhang.com.' type 'SPF' uid [57589.00]
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[iterat][57589.00]   '\]\>\;\+\035y/\%\<.v\[\+.\)j\<5\035b\[.za-\&\+2t.ik\[4\;\"s\,\@2\)\:.\]8f\,.e*\\\)cgh\?0\$q.\'1vb\,7.\[7\!\~\}.\+dafp\$c\=o\%.\`g-i\]\)72e./k3w\+a\(n.qar\`v\@4x\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.i.test4-fwd-only.qifanzhang.com.' type 'SPF' new uid was assigned .01, parent uid .00
+[resolv][57589.01]   => id: '64270' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '\]\>\;\+\035y/\%\<.v\[\+.\)j\<5\035B\[.Za-\&\+2t.IK\[4\;\"S\,\@2\)\:.\]8F\,.e*\\\)CGH\?0\$q.\'1VB\,7.\[7\!\~\}.\+dAfP\$c\=O\%.\`G-i\]\)72e./K3W\+a\(n.qaR\`V\@4X\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.I.TeST4-FwD-ONly.qifANZhANg.cOm.' qtype: 'SPF' proto: 'udp'
+[select][57589.01]   => id: '64270' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 3 to srtt: 2 and variance: 3 
+[iterat][57589.01]   <= truncated response, failover to TCP
+[select][57589.01]   => id: '64270' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[iterat][57589.01]   '\]\>\;\+\035y/\%\<.v\[\+.\)j\<5\035b\[.za-\&\+2t.ik\[4\;\"s\,\@2\)\:.\]8f\,.e*\\\)cgh\?0\$q.\'1vb\,7.\[7\!\~\}.\+dafp\$c\=o\%.\`g-i\]\)72e./k3w\+a\(n.qar\`v\@4x\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.i.test4-fwd-only.qifanzhang.com.' type 'SPF' new uid was assigned .02, parent uid .00
+[resolv][57589.02]   => id: '57510' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '\]\>\;\+\035Y/\%\<.V\[\+.\)j\<5\035b\[.zA-\&\+2t.ik\[4\;\"S\,\@2\)\:.\]8f\,.e*\\\)cgh\?0\$q.\'1vb\,7.\[7\!\~\}.\+DAfp\$c\=O\%.\`g-I\]\)72e./k3w\+a\(N.QAR\`V\@4x\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!J8\&.I.Test4-FWd-onLy.qifAnzHang.COM.' qtype: 'SPF' proto: 'tcp'
+[worker][57589.02]   => connecting to: '172.22.201.4#00053'
+[worker] => connected to '172.22.201.4#00053'
+[select][57589.02]   => id: '57510' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 1 to srtt: 2 and variance: 3 
+[iterat][57589.02]   <= truncated response, failover to TCP
+[iterat][57589.02]   <= TC=1 with TCP, bailing out
+[select][57589.02]   => id: '57510' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[iterat][57589.02]   '\]\>\;\+\035y/\%\<.v\[\+.\)j\<5\035b\[.za-\&\+2t.ik\[4\;\"s\,\@2\)\:.\]8f\,.e*\\\)cgh\?0\$q.\'1vb\,7.\[7\!\~\}.\+dafp\$c\=o\%.\`g-i\]\)72e./k3w\+a\(n.qar\`v\@4x\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.i.test4-fwd-only.qifanzhang.com.' type 'SPF' new uid was assigned .03, parent uid .00
+[resolv][57589.03]   => id: '19246' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '\]\>\;\+\035y/\%\<.V\[\+.\)j\<5\035b\[.ZA-\&\+2t.IK\[4\;\"s\,\@2\)\:.\]8F\,.E*\\\)cGH\?0\$q.\'1VB\,7.\[7\!\~\}.\+DAFP\$c\=o\%.\`G-I\]\)72e./K3w\+a\(n.qar\`V\@4x\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.i.TESt4-fWd-ONLY.qIfANZHang.cOm.' qtype: 'SPF' proto: 'tcp'
+[select][57589.03]   => id: '19246' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 0 to srtt: 2 and variance: 3 
+[iterat][57589.03]   <= truncated response, failover to TCP
+[iterat][57589.03]   <= TC=1 with TCP, bailing out
+[select][57589.03]   => id: '19246' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[iterat][57589.03]   '\]\>\;\+\035y/\%\<.v\[\+.\)j\<5\035b\[.za-\&\+2t.ik\[4\;\"s\,\@2\)\:.\]8f\,.e*\\\)cgh\?0\$q.\'1vb\,7.\[7\!\~\}.\+dafp\$c\=o\%.\`g-i\]\)72e./k3w\+a\(n.qar\`v\@4x\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.i.test4-fwd-only.qifanzhang.com.' type 'SPF' new uid was assigned .04, parent uid .00
+[resolv][57589.04]   => id: '54495' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '\]\>\;\+\035y/\%\<.v\[\+.\)j\<5\035B\[.ZA-\&\+2T.iK\[4\;\"s\,\@2\)\:.\]8f\,.E*\\\)CGH\?0\$q.\'1vB\,7.\[7\!\~\}.\+dAFp\$c\=o\%.\`G-I\]\)72E./K3w\+A\(n.qar\`V\@4X\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.i.TEsT4-fwD-ONLY.qIFanZHanG.com.' qtype: 'SPF' proto: 'tcp'
+[select][57589.04]   => id: '54495' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 1 to srtt: 2 and variance: 3 
+[iterat][57589.04]   <= truncated response, failover to TCP
+[iterat][57589.04]   <= TC=1 with TCP, bailing out
+[select][57589.04]   => id: '54495' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[iterat][57589.04]   '\]\>\;\+\035y/\%\<.v\[\+.\)j\<5\035b\[.za-\&\+2t.ik\[4\;\"s\,\@2\)\:.\]8f\,.e*\\\)cgh\?0\$q.\'1vb\,7.\[7\!\~\}.\+dafp\$c\=o\%.\`g-i\]\)72e./k3w\+a\(n.qar\`v\@4x\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.i.test4-fwd-only.qifanzhang.com.' type 'SPF' new uid was assigned .05, parent uid .00
+[resolv][57589.05]   => id: '64302' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '\]\>\;\+\035Y/\%\<.v\[\+.\)j\<5\035b\[.za-\&\+2t.ik\[4\;\"S\,\@2\)\:.\]8f\,.E*\\\)CGh\?0\$q.\'1vb\,7.\[7\!\~\}.\+dAFp\$c\=o\%.\`G-i\]\)72e./k3W\+A\(N.qar\`V\@4X\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!J8\&.i.TEsT4-fwd-OnlY.qifanzHANG.COm.' qtype: 'SPF' proto: 'tcp'
+[select][57589.05]   => id: '64302' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 0 to srtt: 2 and variance: 3 
+[iterat][57589.05]   <= truncated response, failover to TCP
+[iterat][57589.05]   <= TC=1 with TCP, bailing out
+[select][57589.05]   => id: '64302' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[resolv][57589.00]   => too many failures in a row, bail out (mitigation for NXNSAttack CVE-2020-12667)
+[iterat][57589.05]   '\]\>\;\+\035y/\%\<.v\[\+.\)j\<5\035b\[.za-\&\+2t.ik\[4\;\"s\,\@2\)\:.\]8f\,.e*\\\)cgh\?0\$q.\'1vb\,7.\[7\!\~\}.\+dafp\$c\=o\%.\`g-i\]\)72e./k3w\+a\(n.qar\`v\@4x\(.\^64\[\`9\{.\\r\?.\}\$\<\,\;.*\!j8\&.i.test4-fwd-only.qifanzhang.com.' type 'SPF' new uid was assigned .06, parent uid .00
+[resolv][57589.06]   => id: '02335' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '\]\>\;\+\035Y/\%\<.V\[\+.\)J\<5\035B\[.ZA-\&\+2t.iK\[4\;\"s\,\@2\)\:.\]8F\,.e*\\\)CgH\?0\$Q.\'1vB\,7.\[7\!\~\}.\+DafP\$C\=O\%.\`g-I\]\)72e./K3W\+A\(N.qAr\`v\@4X\(.\^64\[\`9\{.\\R\?.\}\$\<\,\;.*\!J8\&.i.teST4-FwD-oNLY.QIfAnZHANG.COm.' qtype: 'SPF' proto: 'tcp'
+[select][57589.06]   => id: '02335' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 1 to srtt: 2 and variance: 3 
+[iterat][57589.06]   <= truncated response, failover to TCP
+[iterat][57589.06]   <= TC=1 with TCP, bailing out
+[select][57589.06]   => id: '02335' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[resolv][57589.00]   => too many failures in a row, bail out (mitigation for NXNSAttack CVE-2020-12667)
+[resolv][57589.00] request failed, answering with empty SERVFAIL
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[resolv][57589.06]   finished in state: 8, queries: 0, mempool: 16400 B

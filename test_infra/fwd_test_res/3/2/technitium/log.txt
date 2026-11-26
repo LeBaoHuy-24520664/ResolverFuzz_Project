@@ -1,0 +1,11 @@
+[2026-11-08 18:49:32 UTC] Logging started.
+[2026-11-08 18:49:32 UTC] [172.22.0.1:37376] [admin] All log files were deleted.
+[2026-11-08 18:49:40 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2026-11-08 18:49:43 UTC] [172.22.101.3:16000] [UDP] QNAME: test3-fwd-fallback.qifanzhang.com; QTYPE: MX; QCLASS: IN; RCODE: ServerFailure; ANSWER: []
+[2026-11-08 18:49:43 UTC] [172.22.0.1:53112] [admin] User logged in.
+[2026-11-08 18:49:43 UTC] [172.22.6.3:55802] [UDP] QNAME: tEsT3-FWD-FaLlback.QifANZHang.cOM; QTYPE: MX; QCLASS: IN; RCODE: ServerFailure; ANSWER: []
+[2026-11-08 18:49:43 UTC] DNS Server failed to resolve the request with QNAME: test3-fwd-fallback.qifanzhang.com; QTYPE: MX; QCLASS: IN; Forwarders: 172.22.6.3;
+DnsServerCore.Dns.DnsServerException: DNS Server received a response with RCODE=ServerFailure from: 172.22.6.3
+   at DnsServerCore.Dns.DnsServer.RecursiveResolveAsync(DnsQuestionRecord question, NetworkAddress eDnsClientSubnet, IReadOnlyList`1 conditionalForwarders, Boolean dnssecValidation, Boolean cachePrefetchOperation, Boolean cacheRefreshOperation, TaskCompletionSource`1 taskCompletionSource) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 2988
+[2026-11-08 18:49:43 UTC] [172.22.6.3:55802] [UDP] QNAME: tEsT3-FWD-FaLlback.QifANZHang.cOM; QTYPE: MX; QCLASS: IN; RCODE: ServerFailure; ANSWER: []
+[2026-11-08 18:49:45 UTC] [172.22.0.1:53124] [admin] User logged in.

@@ -1,0 +1,533 @@
+08-Nov-2026 18:47:27.597 zoneload: info: managed-keys-zone: loaded serial 0
+08-Nov-2026 18:47:27.597 zoneload: info: zone 0.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:27.599 zoneload: info: zone 255.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:27.600 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:47:27.600 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:47:27.600 zoneload: info: zone 127.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:27.600 general: notice: all zones loaded
+08-Nov-2026 18:47:27.600 general: notice: running
+08-Nov-2026 18:47:33.414 queries: info: client @0x7eab300477b0 172.22.101.0#11000 (?\)pb1v{ghw3le=i\(9\$s>[u!my#.test0.qifanzhang.com): query: ?\)pb1v{ghw3le=i\(9\$s>[u!my#.test0.qifanzhang.com IN SPF - (172.22.1.0)
+08-Nov-2026 18:47:33.568 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:47:33.568 general: info: dumpdb started
+08-Nov-2026 18:47:33.577 general: info: dumpdb complete
+08-Nov-2026 18:47:35.737 general: info: received control channel command 'flush'
+08-Nov-2026 18:47:35.738 general: info: flushing caches in all views succeeded
+08-Nov-2026 18:47:35.756 general: info: received control channel command 'reload'
+08-Nov-2026 18:47:35.756 general: info: loading configuration from '/etc/bind/named.conf'
+08-Nov-2026 18:47:35.757 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+08-Nov-2026 18:47:35.757 general: info: using default UDP/IPv4 port range: [32768, 60999]
+08-Nov-2026 18:47:35.757 general: info: using default UDP/IPv6 port range: [32768, 60999]
+08-Nov-2026 18:47:35.758 general: info: sizing zone task pool based on 55 zones
+08-Nov-2026 18:47:35.758 general: warning: /etc/bind/root.hints:91: file does not end with newline
+08-Nov-2026 18:47:35.759 config: info: none:96: 'max-cache-size 90%' - setting to 6822MB (out of 7580MB)
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 10.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 16.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 17.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 18.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 19.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 20.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 21.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 22.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 23.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 24.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.759 zoneload: info: automatic empty zone: 25.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 26.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 27.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 28.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 29.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 30.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 31.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 168.192.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 64.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 65.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 66.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 67.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 68.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 69.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 70.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 71.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 72.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 73.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 74.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 75.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 76.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 77.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 78.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 79.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 80.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 81.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 82.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 83.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 84.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 85.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 86.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 87.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 88.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 89.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 90.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 91.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 92.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 93.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 94.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 95.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 96.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 97.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 98.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 99.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 100.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 101.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 102.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 103.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 104.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 105.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 106.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 107.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 108.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 109.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 110.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 111.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 112.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 113.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 114.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 115.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 116.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 117.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 118.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 119.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 120.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.760 zoneload: info: automatic empty zone: 121.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 122.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 123.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 124.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 125.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 126.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 127.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 254.169.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 2.0.192.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 100.51.198.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 113.0.203.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 255.255.255.255.IN-ADDR.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: D.F.IP6.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 8.E.F.IP6.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 9.E.F.IP6.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: A.E.F.IP6.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: B.E.F.IP6.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: 8.B.D.0.1.0.0.2.IP6.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: EMPTY.AS112.ARPA
+08-Nov-2026 18:47:35.761 zoneload: info: automatic empty zone: HOME.ARPA
+08-Nov-2026 18:47:35.762 general: info: reloading configuration succeeded
+08-Nov-2026 18:47:35.762 general: info: reloading zones succeeded
+08-Nov-2026 18:47:35.770 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:47:35.770 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:47:35.771 general: notice: all zones loaded
+08-Nov-2026 18:47:35.771 general: notice: running
+08-Nov-2026 18:47:36.808 queries: info: client @0x7eab300477b0 172.22.101.0#11000 (la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com): query: la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com IN CNAME + (172.22.1.0)
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:503:ba3e::2:30#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2d::d#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2f::f#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:200::b#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2::c#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:12::d0d#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:1::53#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:7fe::53#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:7fd::1#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:9f::42#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:a8::e#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:dc3::35#53
+08-Nov-2026 18:47:36.809 lame-servers: info: network unreachable resolving './NS/IN': 2001:503:c27::2:30#53
+08-Nov-2026 18:47:36.811 lame-servers: info: FORMERR resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 172.22.201.0#53
+08-Nov-2026 18:47:36.811 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:503:ba3e::2:30#53
+08-Nov-2026 18:47:36.811 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:500:2d::d#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:500:2f::f#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:500:200::b#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:500:2::c#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:500:12::d0d#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:500:1::53#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:7fe::53#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:7fd::1#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:500:9f::42#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:500:a8::e#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:dc3::35#53
+08-Nov-2026 18:47:36.812 lame-servers: info: network unreachable resolving 'la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/CNAME/IN': 2001:503:c27::2:30#53
+08-Nov-2026 18:47:36.877 resolver: info: resolver priming query complete
+08-Nov-2026 18:47:36.877 general: warning: checkhints: b.root-servers.net/A (170.247.170.2) missing from hints
+08-Nov-2026 18:47:36.877 general: warning: checkhints: b.root-servers.net/A (199.9.14.201) extra record in hints
+08-Nov-2026 18:47:36.877 general: warning: checkhints: b.root-servers.net/AAAA (2801:1b8:10::b) missing from hints
+08-Nov-2026 18:47:36.877 general: warning: checkhints: b.root-servers.net/AAAA (2001:500:200::b) extra record in hints
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:500:d937::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:d414::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:502:7094::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:231d::2:30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:d2d::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:a83e::2:30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:500:856e::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:eea3::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:502:1ca1::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:83eb::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:501:b1f9::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:502:8cc::30#53
+08-Nov-2026 18:47:37.013 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:39c1::30#53
+08-Nov-2026 18:47:37.184 lame-servers: info: FORMERR resolving '_.test0.qifanzhang.com/A/IN': 172.22.201.0#53
+08-Nov-2026 18:47:37.184 lame-servers: info: network unreachable resolving '_.test0.qifanzhang.com/A/IN': 2803:f800:50::6ca2:c1cd#53
+08-Nov-2026 18:47:37.184 lame-servers: info: network unreachable resolving '_.test0.qifanzhang.com/A/IN': 2a06:98c1:50::ac40:2270#53
+08-Nov-2026 18:47:37.184 lame-servers: info: network unreachable resolving '_.test0.qifanzhang.com/A/IN': 2a06:98c1:50::ac40:21cd#53
+08-Nov-2026 18:47:37.184 lame-servers: info: network unreachable resolving '_.test0.qifanzhang.com/A/IN': 2803:f800:50::6ca2:c270#53
+08-Nov-2026 18:47:37.184 lame-servers: info: network unreachable resolving '_.test0.qifanzhang.com/A/IN': 2606:4700:58::adf5:3bcd#53
+08-Nov-2026 18:47:37.184 lame-servers: info: network unreachable resolving '_.test0.qifanzhang.com/A/IN': 2606:4700:50::a29f:2670#53
+08-Nov-2026 18:47:37.245 lame-servers: info: FORMERR resolving '_.7,t>a{89[\(y5?k.test0.qifanzhang.com/A/IN': 172.22.201.0#53
+08-Nov-2026 18:47:37.246 query-errors: info: client @0x7eab300477b0 172.22.101.0#11000 (la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com): query failed (failure) for la06kx%v|3o\\h}w&'c9\$fr+.>-._{mwq\@*k\$,19l>~]e\\u0g:#s'z.&p^%\$nsmxq/'c[:_{9~3ez|\(`o*-.e,~76c.\"q4by5&6f^{\@'\\7.7,t>a{89[\(y5?k.test0.qifanzhang.com/IN/CNAME at query.c:7670
+08-Nov-2026 18:47:37.303 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:47:37.303 general: info: dumpdb started
+08-Nov-2026 18:47:37.306 general: info: dumpdb complete
+08-Nov-2026 18:47:39.446 general: info: received control channel command 'flush'
+08-Nov-2026 18:47:39.446 general: info: flushing caches in all views succeeded
+08-Nov-2026 18:47:39.461 general: info: received control channel command 'reload'
+08-Nov-2026 18:47:39.461 general: info: loading configuration from '/etc/bind/named.conf'
+08-Nov-2026 18:47:39.462 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+08-Nov-2026 18:47:39.462 general: info: using default UDP/IPv4 port range: [32768, 60999]
+08-Nov-2026 18:47:39.462 general: info: using default UDP/IPv6 port range: [32768, 60999]
+08-Nov-2026 18:47:39.463 general: info: sizing zone task pool based on 55 zones
+08-Nov-2026 18:47:39.463 general: warning: /etc/bind/root.hints:91: file does not end with newline
+08-Nov-2026 18:47:39.463 config: info: none:96: 'max-cache-size 90%' - setting to 6822MB (out of 7580MB)
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 10.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 16.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 17.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 18.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 19.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 20.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 21.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 22.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 23.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 24.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 25.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 26.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 27.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.463 zoneload: info: automatic empty zone: 28.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 29.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 30.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 31.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 168.192.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 64.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 65.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 66.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 67.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 68.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 69.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 70.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 71.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 72.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 73.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 74.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 75.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 76.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 77.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 78.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 79.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 80.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 81.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 82.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 83.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 84.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 85.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 86.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 87.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 88.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 89.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 90.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 91.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 92.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 93.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 94.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 95.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 96.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 97.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 98.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 99.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 100.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 101.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 102.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 103.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 104.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 105.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 106.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 107.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 108.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 109.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 110.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 111.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 112.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 113.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 114.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 115.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 116.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 117.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 118.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 119.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 120.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 121.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 122.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 123.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 124.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 125.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 126.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 127.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 254.169.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 2.0.192.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 100.51.198.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 113.0.203.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 255.255.255.255.IN-ADDR.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: D.F.IP6.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 8.E.F.IP6.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 9.E.F.IP6.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: A.E.F.IP6.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: B.E.F.IP6.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: 8.B.D.0.1.0.0.2.IP6.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: EMPTY.AS112.ARPA
+08-Nov-2026 18:47:39.464 zoneload: info: automatic empty zone: HOME.ARPA
+08-Nov-2026 18:47:39.465 general: info: reloading configuration succeeded
+08-Nov-2026 18:47:39.465 general: info: reloading zones succeeded
+08-Nov-2026 18:47:39.469 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:47:39.469 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:47:39.469 general: notice: all zones loaded
+08-Nov-2026 18:47:39.469 general: notice: running
+08-Nov-2026 18:47:40.447 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:47:40.447 general: info: dumpdb started
+08-Nov-2026 18:47:40.449 general: info: dumpdb complete
+08-Nov-2026 18:47:42.600 general: info: received control channel command 'flush'
+08-Nov-2026 18:47:42.600 general: info: flushing caches in all views succeeded
+08-Nov-2026 18:47:42.616 general: info: received control channel command 'reload'
+08-Nov-2026 18:47:42.616 general: info: loading configuration from '/etc/bind/named.conf'
+08-Nov-2026 18:47:42.617 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+08-Nov-2026 18:47:42.618 general: info: using default UDP/IPv4 port range: [32768, 60999]
+08-Nov-2026 18:47:42.618 general: info: using default UDP/IPv6 port range: [32768, 60999]
+08-Nov-2026 18:47:42.618 general: info: sizing zone task pool based on 55 zones
+08-Nov-2026 18:47:42.619 general: warning: /etc/bind/root.hints:91: file does not end with newline
+08-Nov-2026 18:47:42.619 config: info: none:96: 'max-cache-size 90%' - setting to 6822MB (out of 7580MB)
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 10.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 16.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 17.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 18.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 19.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 20.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 21.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 22.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 23.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 24.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 25.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 26.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 27.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.619 zoneload: info: automatic empty zone: 28.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 29.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 30.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 31.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 168.192.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 64.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 65.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 66.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 67.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 68.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 69.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 70.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 71.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 72.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 73.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 74.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 75.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 76.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 77.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 78.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 79.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 80.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 81.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 82.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 83.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 84.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 85.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 86.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 87.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 88.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 89.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 90.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 91.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 92.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 93.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 94.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 95.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 96.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 97.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 98.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 99.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 100.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 101.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 102.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 103.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 104.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 105.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 106.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 107.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 108.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 109.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 110.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 111.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 112.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 113.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 114.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 115.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 116.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 117.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 118.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 119.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.620 zoneload: info: automatic empty zone: 120.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 121.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 122.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 123.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 124.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 125.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 126.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 127.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 254.169.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 2.0.192.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 100.51.198.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 113.0.203.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 255.255.255.255.IN-ADDR.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: D.F.IP6.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 8.E.F.IP6.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 9.E.F.IP6.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: A.E.F.IP6.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: B.E.F.IP6.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: 8.B.D.0.1.0.0.2.IP6.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: EMPTY.AS112.ARPA
+08-Nov-2026 18:47:42.621 zoneload: info: automatic empty zone: HOME.ARPA
+08-Nov-2026 18:47:42.622 general: info: reloading configuration succeeded
+08-Nov-2026 18:47:42.622 general: info: reloading zones succeeded
+08-Nov-2026 18:47:42.627 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:47:42.627 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:47:42.627 general: notice: all zones loaded
+08-Nov-2026 18:47:42.627 general: notice: running
+08-Nov-2026 18:47:43.580 queries: info: client @0x7eab300477b0 172.22.101.0#11000 (/.4.*7+.s.78.rf.6h\\.\@t.\(\".g.ia.z%3./.7h.\".6^h.q2d.0.z.o.k<\$.iy.t.a.w|.9.=.7a.5mo.r].6}/.\(.]/.vw'.1m.>p^.\$/.nm&.%.9\@.\;%=.af.m4.\".=ry.\\m.1w\@.g\\j.-n%.>.5us.a>t.5._.w.b~.6\@f.q.\@xw.:\).l.q.9!f.#.ylb.0.r|a.+|.\;6.v.n1\;._.\$.2.cb9.?jg.ox-.!>l.test0.qifanzhang.com): query: /.4.*7+.s.78.rf.6h\\.\@t.\(\".g.ia.z%3./.7h.\".6^h.q2d.0.z.o.k<\$.iy.t.a.w|.9.=.7a.5mo.r].6}/.\(.]/.vw'.1m.>p^.\$/.nm&.%.9\@.\;%=.af.m4.\".=ry.\\m.1w\@.g\\j.-n%.>.5us.a>t.5._.w.b~.6\@f.q.\@xw.:\).l.q.9!f.#.ylb.0.r|a.+|.\;6.v.n1\;._.\$.2.cb9.?jg.ox-.!>l.test0.qifanzhang.com IN MX -C (172.22.1.0)
+08-Nov-2026 18:47:43.639 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:47:43.639 general: info: dumpdb started
+08-Nov-2026 18:47:43.651 general: info: dumpdb complete
+08-Nov-2026 18:47:45.802 general: info: received control channel command 'flush'
+08-Nov-2026 18:47:45.802 general: info: flushing caches in all views succeeded
+08-Nov-2026 18:47:45.818 general: info: received control channel command 'reload'
+08-Nov-2026 18:47:45.818 general: info: loading configuration from '/etc/bind/named.conf'
+08-Nov-2026 18:47:45.819 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+08-Nov-2026 18:47:45.819 general: info: using default UDP/IPv4 port range: [32768, 60999]
+08-Nov-2026 18:47:45.819 general: info: using default UDP/IPv6 port range: [32768, 60999]
+08-Nov-2026 18:47:45.820 general: info: sizing zone task pool based on 55 zones
+08-Nov-2026 18:47:45.820 general: warning: /etc/bind/root.hints:91: file does not end with newline
+08-Nov-2026 18:47:45.820 config: info: none:96: 'max-cache-size 90%' - setting to 6822MB (out of 7580MB)
+08-Nov-2026 18:47:45.820 zoneload: info: automatic empty zone: 10.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.820 zoneload: info: automatic empty zone: 16.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.820 zoneload: info: automatic empty zone: 17.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.820 zoneload: info: automatic empty zone: 18.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.820 zoneload: info: automatic empty zone: 19.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.820 zoneload: info: automatic empty zone: 20.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.820 zoneload: info: automatic empty zone: 21.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.820 zoneload: info: automatic empty zone: 22.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.820 zoneload: info: automatic empty zone: 23.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 24.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 25.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 26.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 27.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 28.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 29.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 30.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 31.172.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 168.192.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 64.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 65.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 66.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 67.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 68.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 69.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 70.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 71.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 72.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 73.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 74.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 75.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 76.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 77.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 78.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 79.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 80.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 81.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 82.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 83.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 84.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 85.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 86.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 87.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 88.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 89.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 90.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 91.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 92.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 93.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 94.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 95.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 96.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 97.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 98.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 99.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 100.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 101.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 102.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 103.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 104.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 105.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 106.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 107.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 108.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 109.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 110.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 111.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 112.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 113.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 114.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 115.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 116.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 117.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 118.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 119.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 120.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 121.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 122.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.821 zoneload: info: automatic empty zone: 123.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 124.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 125.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 126.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 127.100.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 254.169.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 2.0.192.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 100.51.198.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 113.0.203.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 255.255.255.255.IN-ADDR.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: D.F.IP6.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 8.E.F.IP6.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 9.E.F.IP6.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: A.E.F.IP6.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: B.E.F.IP6.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: 8.B.D.0.1.0.0.2.IP6.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: EMPTY.AS112.ARPA
+08-Nov-2026 18:47:45.822 zoneload: info: automatic empty zone: HOME.ARPA
+08-Nov-2026 18:47:45.822 general: info: reloading configuration succeeded
+08-Nov-2026 18:47:45.822 general: info: reloading zones succeeded
+08-Nov-2026 18:47:45.829 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:47:45.829 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:47:45.829 general: notice: all zones loaded
+08-Nov-2026 18:47:45.829 general: notice: running
+08-Nov-2026 18:47:46.732 queries: info: client @0x7eab300477b0 172.22.101.0#11000 (i-&c,[>*z\\.test0.qifanzhang.com): query: i-&c,[>*z\\.test0.qifanzhang.com IN SPF - (172.22.1.0)
+08-Nov-2026 18:47:46.784 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:47:46.784 general: info: dumpdb started
+08-Nov-2026 18:47:46.796 general: info: dumpdb complete

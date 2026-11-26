@@ -1,0 +1,6 @@
+[2026-11-08 18:49:41 UTC] Logging started.
+[2026-11-08 18:49:41 UTC] [172.22.0.1:58014] [admin] All log files were deleted.
+[2026-11-08 18:49:45 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2026-11-08 18:49:48 UTC] [172.22.101.1:16000] [UDP] QNAME: r.q`.o.=./~.?g.e.^i.".\<.,.g.g.@:.t\.=(.%.qy.|././.~<.5.8.*u.<o.^.?.'.x@.}.n1.;f.c,.%_.j.3c.#`.mq.^.^&.[.0l.3.c8.}.$.hv.3.h).p.mf.*}.<u.%.&.1.d.5.8.(.'f.{.wg.0=.&,.#.!".*.&l.n.;5.:$.a.07.3`.+.k.m.1p.r~.80.mj.8~.qm.8.d.>+.8`.]w.a.i.d.l.zr.y.3.um.]z.z`.g-.k.^.8/.c?.?1.d.e.xq.8f.!./+.h".w.1$.y.cx.o.^.$9.test1-fwd-fallback.qifanzhang.com; QTYPE: SOA; QCLASS: IN; RCODE: FormatError; ANSWER: []
+[2026-11-08 18:49:48 UTC] [172.22.0.1:55288] [admin] User logged in.
+[2026-11-08 18:49:50 UTC] [172.22.0.1:55312] [admin] User logged in.

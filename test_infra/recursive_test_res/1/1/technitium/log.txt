@@ -1,0 +1,16 @@
+[2026-11-08 18:52:04 UTC] Logging started.
+[2026-11-08 18:52:04 UTC] [172.22.0.1:51014] [admin] All log files were deleted.
+[2026-11-08 18:52:12 UTC] DNS Server failed to resolve the request with QNAME: test1-recursive.qifanzhang.com; QTYPE: RRSIG; QCLASS: IN;
+TechnitiumLibrary.Net.Dns.DnsClientNoResponseException: DnsClient recursive resolution failed: no response from name servers [ns1.qifanzhang.com (172.22.201.1)].
+ ---> TechnitiumLibrary.Net.Dns.DnsClientResponseValidationException: Invalid response was received: truncated response over TCP transport.
+   at TechnitiumLibrary.Net.Dns.DnsClient.<>c__DisplayClass67_0.<<InternalResolveAsync>g__DoResolveAsync|1>d.MoveNext() in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 3979
+--- End of stack trace from previous location ---
+   at TechnitiumLibrary.Net.Dns.DnsClient.InternalResolveAsync(DnsDatagram request, CancellationToken cancellationToken) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 4309
+   at TechnitiumLibrary.Net.Dns.DnsClient.RecursiveResolveAsync(DnsQuestionRecord question, IDnsCache cache, NetProxy proxy, Boolean preferIPv6, UInt16 udpPayloadSize, Boolean randomizeName, Boolean qnameMinimization, Boolean asyncNsRevalidation, Boolean dnssecValidation, NetworkAddress eDnsClientSubnet, Int32 retries, Int32 timeout, Int32 maxStackCount, Boolean cleanupResponse, Boolean asyncNsResolution, CancellationToken cancellationToken) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 1058
+   --- End of inner exception stack trace ---
+   at TechnitiumLibrary.Net.Dns.DnsClient.RecursiveResolveAsync(DnsQuestionRecord question, IDnsCache cache, NetProxy proxy, Boolean preferIPv6, UInt16 udpPayloadSize, Boolean randomizeName, Boolean qnameMinimization, Boolean asyncNsRevalidation, Boolean dnssecValidation, NetworkAddress eDnsClientSubnet, Int32 retries, Int32 timeout, Int32 maxStackCount, Boolean cleanupResponse, Boolean asyncNsResolution, CancellationToken cancellationToken) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 1716
+   at DnsServerCore.Dns.DnsServer.RecursiveResolveAsync(DnsQuestionRecord question, NetworkAddress eDnsClientSubnet, IReadOnlyList`1 conditionalForwarders, Boolean dnssecValidation, Boolean cachePrefetchOperation, Boolean cacheRefreshOperation, TaskCompletionSource`1 taskCompletionSource) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 2976
+[2026-11-08 18:52:12 UTC] [172.22.101.1:16000] [UDP] QNAME: test1-recursive.qifanzhang.com; QTYPE: RRSIG; QCLASS: IN; RCODE: ServerFailure; ANSWER: []
+[2026-11-08 18:52:12 UTC] [172.22.0.1:59284] [admin] User logged in.
+[2026-11-08 18:52:12 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2026-11-08 18:52:14 UTC] [172.22.0.1:59354] [admin] User logged in.

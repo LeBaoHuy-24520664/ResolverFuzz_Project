@@ -1,0 +1,21 @@
+START_RRSET_CACHE
+;rrset 60 1 0 3 0
+new-w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com.	60	IN	MX	0 new-new-w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com.
+;rrset 60 1 0 7 0
+w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com.	60	IN	TXT	"w>3)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\\"4;_.test0-fwd-fallback.qifanzhang.com."
+;rrset 60 1 0 3 0
+!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com.	60	IN	MX	0 op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com.
+;rrset 60 1 0 7 0
+w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com.	60	IN	MX	0 sub.w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com.
+;rrset 60 1 0 3 0
+sub.w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com.	60	IN	MX	0 w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com.
+END_RRSET_CACHE
+START_MSG_CACHE
+msg w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com. IN MX 32896 1 60 0 0 2 3
+w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com. IN TXT 0
+w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com. IN MX 0
+new-w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com. IN MX 0
+!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com. IN MX 0
+sub.w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\"4\;_.test0-fwd-fallback.qifanzhang.com. IN MX 0
+END_MSG_CACHE
+EOF

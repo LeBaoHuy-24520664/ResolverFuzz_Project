@@ -1,0 +1,29 @@
+08-Nov-2026 18:49:17.717 zoneload: info: managed-keys-zone: loaded serial 0
+08-Nov-2026 18:49:17.717 zoneload: info: zone 0.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:49:17.718 zoneload: info: zone 127.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:49:17.718 zoneload: info: zone 255.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:49:17.718 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:49:17.718 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:49:17.718 general: notice: all zones loaded
+08-Nov-2026 18:49:17.718 general: notice: running
+08-Nov-2026 18:49:21.766 notify: notice: client @0x7b6ce004ad80 172.22.101.4#11000: notify question section contains no SOA
+08-Nov-2026 18:49:21.928 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:49:21.928 general: info: dumpdb started
+08-Nov-2026 18:49:21.933 general: info: dumpdb complete
+08-Nov-2026 18:49:24.113 general: info: received control channel command 'flush'
+08-Nov-2026 18:49:24.114 general: info: flushing caches in all views succeeded
+08-Nov-2026 18:49:24.131 general: info: received control channel command 'reload'
+08-Nov-2026 18:49:24.131 general: info: loading configuration from '/etc/bind/named.conf'
+08-Nov-2026 18:49:24.132 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+08-Nov-2026 18:49:24.132 general: info: using default UDP/IPv4 port range: [32768, 60999]
+08-Nov-2026 18:49:24.132 general: info: using default UDP/IPv6 port range: [32768, 60999]
+08-Nov-2026 18:49:24.132 general: info: sizing zone task pool based on 5 zones
+08-Nov-2026 18:49:24.134 general: info: reloading configuration succeeded
+08-Nov-2026 18:49:24.134 general: info: reloading zones succeeded
+08-Nov-2026 18:49:24.135 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:49:24.135 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:49:24.135 general: notice: all zones loaded
+08-Nov-2026 18:49:24.135 general: notice: running
+08-Nov-2026 18:49:31.417 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:49:31.417 general: info: dumpdb started
+08-Nov-2026 18:49:31.419 general: info: dumpdb complete

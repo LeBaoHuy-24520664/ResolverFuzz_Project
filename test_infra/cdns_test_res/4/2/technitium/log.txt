@@ -1,0 +1,26 @@
+[2026-11-08 18:44:55 UTC] Logging started.
+[2026-11-08 18:44:55 UTC] [172.22.0.1:53972] [admin] All log files were deleted.
+[2026-11-08 18:44:57 UTC] DNS Server failed to resolve the request with QNAME: test4.qifanzhang.com; QTYPE: A; QCLASS: IN; Forwarders: 172.22.201.4;
+TechnitiumLibrary.Net.Dns.DnsClientResponseValidationException: Invalid response was received: truncated response over TCP transport.
+   at TechnitiumLibrary.Net.Dns.DnsClient.<>c__DisplayClass67_0.<<InternalResolveAsync>g__DoResolveAsync|1>d.MoveNext() in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 3979
+--- End of stack trace from previous location ---
+   at TechnitiumLibrary.Net.Dns.DnsClient.InternalResolveAsync(DnsDatagram request, CancellationToken cancellationToken) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 4309
+   at TechnitiumLibrary.Net.Dns.DnsClient.InternalNoDnssecResolveAsync(DnsDatagram request, CancellationToken cancellationToken) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 4323
+   at TechnitiumLibrary.Net.Dns.DnsClient.<>c__DisplayClass71_0.<<InternalCachedResolveQueryAsync>b__0>d.MoveNext() in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 4414
+--- End of stack trace from previous location ---
+   at TechnitiumLibrary.Net.Dns.DnsClient.ResolveQueryAsync(DnsQuestionRecord question, Func`2 resolveAsync) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 3799
+   at TechnitiumLibrary.Net.Dns.DnsClient.InternalCachedResolveQueryAsync(DnsQuestionRecord question, CancellationToken cancellationToken) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.Net\Dns\DnsClient.cs:line 4396
+   at DnsServerCore.Dns.DnsServer.RecursiveResolveAsync(DnsQuestionRecord question, NetworkAddress eDnsClientSubnet, IReadOnlyList`1 conditionalForwarders, Boolean dnssecValidation, Boolean cachePrefetchOperation, Boolean cacheRefreshOperation, TaskCompletionSource`1 taskCompletionSource) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 2864
+[2026-11-08 18:44:58 UTC] [172.22.101.4:16000] [UDP] QNAME: v5@~&7;,w#d?h*kq['_b(/j6u<\x]2zsm}y41%t"`=n>:{+|0^re8a$o!icg-.test4.qifanzhang.com; QTYPE: SPF; QCLASS: IN; NO RESPONSE FROM SERVER!
+[2026-11-08 18:44:58 UTC] [172.22.101.4:16000] [UDP] DnsServerCore.Dns.Trees.InvalidDomainNameException: Invalid domain name [v5@~&7;,w#d?h*kq['_b(/j6u<\x]2zsm}y41%t"`=n>:{+|0^re8a$o!icg-.test4.qifanzhang.com]: label cannot end with hyphen.
+   at DnsServerCore.Dns.Trees.DomainTree`1.ConvertToByteKey(String domain) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\Trees\DomainTree.cs:line 143
+   at TechnitiumLibrary.ByteTree.ByteTree`2.TryGet(TKey key, TValue& value, Node& currentNode) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.ByteTree\ByteTree.cs:line 91
+   at TechnitiumLibrary.ByteTree.ByteTree`2.TryGet(TKey key, TValue& value) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.ByteTree\ByteTree.cs:line 166
+   at DnsServerCore.Dns.ZoneManagers.AuthZoneManager.GetAuthZoneInfo(String zoneName, Boolean loadHistory) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\ZoneManagers\AuthZoneManager.cs:line 959
+   at DnsServerCore.Dns.DnsServer.ProcessNotifyQueryAsync(DnsDatagram request, IPEndPoint remoteEP, DnsTransportProtocol protocol) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 1218
+   at DnsServerCore.Dns.DnsServer.ProcessQueryAsync(DnsDatagram request, IPEndPoint remoteEP, DnsTransportProtocol protocol, Boolean isRecursionAllowed, Boolean skipDnsAppAuthoritativeRequestHandlers, String tsigAuthenticatedKeyName) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 1206
+   at DnsServerCore.Dns.DnsServer.PreProcessQueryAsync(DnsDatagram request, IPEndPoint remoteEP, DnsTransportProtocol protocol, Boolean isRecursionAllowed) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 1086
+   at DnsServerCore.Dns.DnsServer.ProcessUdpRequestAsync(Socket udpListener, IPEndPoint remoteEP, DnsDatagram request) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 395
+[2026-11-08 18:45:03 UTC] [172.22.0.1:55346] [admin] User logged in.
+[2026-11-08 18:45:03 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2026-11-08 18:45:05 UTC] [172.22.0.1:55364] [admin] User logged in.

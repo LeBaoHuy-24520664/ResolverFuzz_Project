@@ -1,0 +1,5 @@
+[2026-11-08 18:49:29 UTC] Logging started.
+[2026-11-08 18:49:29 UTC] [172.22.0.1:50678] [admin] All log files were deleted.
+[2026-11-08 18:49:31 UTC] [172.22.101.4:16000] [UDP] QNAME: zph3n,k^e(_9'5a%]ts*~)#o"{|4xyu08l}wv:71-@cq?>2=[/dgi\!;b.test4-fwd-fallback.qifanzhang.com; QTYPE: RRSIG; QCLASS: IN; RCODE: NotImplemented; ANSWER: []
+[2026-11-08 18:49:31 UTC] [172.22.0.1:50690] [admin] User logged in.
+[2026-11-08 18:49:33 UTC] [172.22.0.1:50700] [admin] User logged in.

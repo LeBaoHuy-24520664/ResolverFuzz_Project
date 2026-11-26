@@ -1,0 +1,31 @@
+08-Nov-2026 18:47:31.029 zoneload: info: managed-keys-zone: loaded serial 0
+08-Nov-2026 18:47:31.029 zoneload: info: zone 0.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:31.031 zoneload: info: zone 127.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:31.031 zoneload: info: zone 255.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:31.032 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:47:31.032 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:47:31.032 general: notice: all zones loaded
+08-Nov-2026 18:47:31.032 general: notice: running
+08-Nov-2026 18:47:33.465 queries: info: client @0x7697cc0476e0 172.22.101.3#11000 (test3.qifanzhang.com): query: test3.qifanzhang.com IN A +C (172.22.1.3)
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2::c#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:503:ba3e::2:30#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:12::d0d#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:9f::42#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:7fe::53#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2f::f#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:503:c27::2:30#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:200::b#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2d::d#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:7fd::1#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:dc3::35#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:a8::e#53
+08-Nov-2026 18:47:33.467 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:1::53#53
+08-Nov-2026 18:47:33.468 query-errors: info: client @0x7697cc0476e0 172.22.101.3#11000 (test3.qifanzhang.com): query failed (bad label type) for test3.qifanzhang.com/IN/A at query.c:7670
+08-Nov-2026 18:47:33.594 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:47:33.594 general: info: dumpdb started
+08-Nov-2026 18:47:33.597 general: info: dumpdb complete
+08-Nov-2026 18:47:33.669 resolver: info: resolver priming query complete
+08-Nov-2026 18:47:33.669 general: warning: checkhints: b.root-servers.net/A (170.247.170.2) missing from hints
+08-Nov-2026 18:47:33.669 general: warning: checkhints: b.root-servers.net/A (199.9.14.201) extra record in hints
+08-Nov-2026 18:47:33.669 general: warning: checkhints: b.root-servers.net/AAAA (2801:1b8:10::b) missing from hints
+08-Nov-2026 18:47:33.669 general: warning: checkhints: b.root-servers.net/AAAA (2001:500:200::b) extra record in hints

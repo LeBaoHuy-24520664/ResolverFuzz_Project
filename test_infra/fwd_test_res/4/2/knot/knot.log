@@ -1,0 +1,28 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '42102' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[select][65536.01]   => id: '42102' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65537.02]   => id: '08181' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[select][65537.02]   => id: '08181' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[resolv][65536.03]   => id: '17626' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[select][65536.03]   => id: '17626' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65537.04]   => id: '49972' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65536.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65536.04]   => id: '51302' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65536.04]   => connecting to: '172.22.201.4#00053'
+[worker] => connected to '172.22.201.4#00053'
+[select][65537.04]   => id: '49972' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.04]   '.' type 'NS' new uid was assigned .05, parent uid .00
+[iterat][65537.05]   '.' type 'NS' new uid was assigned .06, parent uid .00
+[resolv][65537.06]   AD: request NOT classified as SECURE
+[resolv][65537.06]   finished in state: 8, queries: 1, mempool: 81952 B
+[timesk] cannot resolve '.' NS

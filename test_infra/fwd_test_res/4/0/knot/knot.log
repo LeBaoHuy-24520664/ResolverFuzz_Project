@@ -1,0 +1,57 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '30383' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[select][65536.01]   => id: '30383' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65537.02]   => id: '61124' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[plan  ][00000.00] plan 'd\,p\=_et6ci\;8\>/m5l\]*\@.s\:\@lw\>o9\"./4\[7\'3x.ut\$4spy.8\~o5b7\]\%p\@e0\<l\:ra\)\,\;\$\!mvi*\0351.test4-recursive.qifanzhang.com.' type 'A' uid [25026.00]
+[iterat][25026.00]   'd\,p\=_et6ci\;8\>/m5l\]*\@.s\:\@lw\>o9\"./4\[7\'3x.ut\$4spy.8\~o5b7\]\%p\@e0\<l\:ra\)\,\;\$\!mvi*\0351.test4-recursive.qifanzhang.com.' type 'A' new uid was assigned .01, parent uid .00
+[resolv][25026.01]   => id: '48894' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: 'D\,P\=_Et6Ci\;8\>/M5L\]*\@.S\:\@LW\>O9\"./4\[7\'3X.UT\$4SpY.8\~O5B7\]\%p\@E0\<L\:Ra\)\,\;\$\!MvI*\0351.tEST4-rEcURsIVE.QiFaNzHaNG.COm.' qtype: 'A' proto: 'udp'
+[select][25026.01]   => id: '48894' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 2 to srtt: 0 and variance: 76 
+[iterat][25026.01]   <= truncated response, failover to TCP
+[select][25026.01]   => id: '48894' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[iterat][25026.01]   'd\,p\=_et6ci\;8\>/m5l\]*\@.s\:\@lw\>o9\"./4\[7\'3x.ut\$4spy.8\~o5b7\]\%p\@e0\<l\:ra\)\,\;\$\!mvi*\0351.test4-recursive.qifanzhang.com.' type 'A' new uid was assigned .02, parent uid .00
+[resolv][25026.02]   => id: '01711' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: 'd\,P\=_eT6cI\;8\>/m5L\]*\@.S\:\@Lw\>O9\"./4\[7\'3x.Ut\$4SPY.8\~O5b7\]\%P\@e0\<l\:RA\)\,\;\$\!mVI*\0351.TEsT4-RecUrSIve.qIFAnZHaNg.CoM.' qtype: 'A' proto: 'tcp'
+[worker][25026.02]   => connecting to: '172.22.201.4#00053'
+[worker] => connected to '172.22.201.4#00053'
+[select][25026.02]   => id: '01711' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 1 to srtt: 1 and variance: 0 
+[iterat][25026.02]   <= truncated response, failover to TCP
+[iterat][25026.02]   <= TC=1 with TCP, bailing out
+[select][25026.02]   => id: '01711' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[iterat][25026.02]   'd\,p\=_et6ci\;8\>/m5l\]*\@.s\:\@lw\>o9\"./4\[7\'3x.ut\$4spy.8\~o5b7\]\%p\@e0\<l\:ra\)\,\;\$\!mvi*\0351.test4-recursive.qifanzhang.com.' type 'A' new uid was assigned .03, parent uid .00
+[resolv][25026.03]   => id: '52994' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: 'd\,p\=_ET6ci\;8\>/M5L\]*\@.S\:\@lW\>o9\"./4\[7\'3X.ut\$4SpY.8\~O5B7\]\%P\@E0\<L\:ra\)\,\;\$\!MVi*\0351.tESt4-REcURSiVe.QIfanzhAnG.com.' qtype: 'A' proto: 'tcp'
+[select][25026.03]   => id: '52994' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 1 to srtt: 1 and variance: 0 
+[iterat][25026.03]   <= truncated response, failover to TCP
+[iterat][25026.03]   <= TC=1 with TCP, bailing out
+[select][25026.03]   => id: '52994' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[iterat][25026.03]   'd\,p\=_et6ci\;8\>/m5l\]*\@.s\:\@lw\>o9\"./4\[7\'3x.ut\$4spy.8\~o5b7\]\%p\@e0\<l\:ra\)\,\;\$\!mvi*\0351.test4-recursive.qifanzhang.com.' type 'A' new uid was assigned .04, parent uid .00
+[resolv][25026.04]   => id: '06107' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: 'd\,P\=_ET6ci\;8\>/m5L\]*\@.s\:\@lw\>O9\"./4\[7\'3X.ut\$4sPY.8\~O5b7\]\%p\@e0\<L\:Ra\)\,\;\$\!MVi*\0351.TEst4-ReCuRsivE.QIFanZHaNG.com.' qtype: 'A' proto: 'tcp'
+[select][25026.04]   => id: '06107' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 0 to srtt: 1 and variance: 0 
+[iterat][25026.04]   <= truncated response, failover to TCP
+[iterat][25026.04]   <= TC=1 with TCP, bailing out
+[select][25026.04]   => id: '06107' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[iterat][25026.04]   'd\,p\=_et6ci\;8\>/m5l\]*\@.s\:\@lw\>o9\"./4\[7\'3x.ut\$4spy.8\~o5b7\]\%p\@e0\<l\:ra\)\,\;\$\!mvi*\0351.test4-recursive.qifanzhang.com.' type 'A' new uid was assigned .05, parent uid .00
+[resolv][25026.05]   => id: '15686' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: 'd\,P\=_et6CI\;8\>/m5L\]*\@.s\:\@Lw\>O9\"./4\[7\'3x.UT\$4sPY.8\~o5B7\]\%P\@e0\<l\:RA\)\,\;\$\!mvI*\0351.TEsT4-rECurSIvE.qIFAnzHang.COM.' qtype: 'A' proto: 'tcp'
+[select][25026.05]   => id: '15686' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 12 to srtt: 2 and variance: 3 
+[iterat][25026.05]   <= truncated response, failover to TCP
+[iterat][25026.05]   <= TC=1 with TCP, bailing out
+[select][25026.05]   => id: '15686' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[resolv][25026.00]   => too many failures in a row, bail out (mitigation for NXNSAttack CVE-2020-12667)
+[iterat][25026.05]   'd\,p\=_et6ci\;8\>/m5l\]*\@.s\:\@lw\>o9\"./4\[7\'3x.ut\$4spy.8\~o5b7\]\%p\@e0\<l\:ra\)\,\;\$\!mvi*\0351.test4-recursive.qifanzhang.com.' type 'A' new uid was assigned .06, parent uid .00
+[resolv][25026.06]   => id: '31190' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: 'D\,p\=_eT6ci\;8\>/M5L\]*\@.S\:\@Lw\>o9\"./4\[7\'3x.Ut\$4sPy.8\~O5b7\]\%P\@e0\<L\:Ra\)\,\;\$\!mVI*\0351.TeSt4-RecUrSIvE.QIFaNZhANg.Com.' qtype: 'A' proto: 'tcp'
+[select][25026.06]   => id: '31190' updating: '.'@'172.22.201.4#00053' zone cut: '.' with rtt 1 to srtt: 2 and variance: 3 
+[iterat][25026.06]   <= truncated response, failover to TCP
+[iterat][25026.06]   <= TC=1 with TCP, bailing out
+[select][25026.06]   => id: '31190' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 13 TRUNCATED
+[resolv][25026.00]   => too many failures in a row, bail out (mitigation for NXNSAttack CVE-2020-12667)
+[resolv][25026.00] request failed, answering with empty SERVFAIL
+[resolv][25026.06]   finished in state: 8, queries: 0, mempool: 16400 B
+[select][65537.02]   => id: '61124' noting selection error: '.'@'172.22.201.4#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[resolv][65536.03]   => id: '65486' querying: '.'@'172.22.201.4#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00

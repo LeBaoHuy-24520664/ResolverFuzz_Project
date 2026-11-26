@@ -1,0 +1,329 @@
+;
+; Start view _default
+;
+;
+; Cache dump of view '_default' (cache _default)
+;
+; using a 0 second stale ttl
+$DATE 20261108184737
+; authanswer
+.			518400	IN NS	a.root-servers.net.
+			518400	IN NS	b.root-servers.net.
+			518400	IN NS	c.root-servers.net.
+			518400	IN NS	d.root-servers.net.
+			518400	IN NS	e.root-servers.net.
+			518400	IN NS	f.root-servers.net.
+			518400	IN NS	g.root-servers.net.
+			518400	IN NS	h.root-servers.net.
+			518400	IN NS	i.root-servers.net.
+			518400	IN NS	j.root-servers.net.
+			518400	IN NS	k.root-servers.net.
+			518400	IN NS	l.root-servers.net.
+			518400	IN NS	m.root-servers.net.
+; authanswer
+			518400	RRSIG	NS 8 0 518400 (
+					20261121170000 20261108160000 8763 .
+					FCkzV+WWh559fWzQJFlvoo95Y9u7cVXQGctV
+					5i0E/Psjy/zqCb/VhDB0Zyj1CjN3dfNwOdp6
+					iF7ZJxi+kreHLWAIQyeAZTz7nlw2TKisQlsX
+					mMWl7llH0nOc8PkdcMpgFxw8GX2HLgymv8qp
+					yNjdMHWlG96j7/CHfXv9B3Qzngz2i8Tkc1BB
+					HZxMRcnk71hQ7XWZF+wcYk9MGti72MqhcZX2
+					72R5b1gqP7bcQmSmGCon2gHYmgZ5VvYInzUc
+					8z7Xl7jhObyCjuUII7LkbOC+qpNgJQ9errgG
+					RDZr33+6n6c2GZ/6gaJYDX0QBi8hZ+wZPhxi
+					Syw5KLDlMqgoBG+YkQ== )
+; glue
+com.			172800	NS	a.gtld-servers.net.
+			172800	NS	b.gtld-servers.net.
+			172800	NS	c.gtld-servers.net.
+			172800	NS	d.gtld-servers.net.
+			172800	NS	e.gtld-servers.net.
+			172800	NS	f.gtld-servers.net.
+			172800	NS	g.gtld-servers.net.
+			172800	NS	h.gtld-servers.net.
+			172800	NS	i.gtld-servers.net.
+			172800	NS	j.gtld-servers.net.
+			172800	NS	k.gtld-servers.net.
+			172800	NS	l.gtld-servers.net.
+			172800	NS	m.gtld-servers.net.
+; additional
+			86400	DS	19718 13 2 (
+					8ACBB0CD28F41250A80A491389424D341522
+					D946B0DA0C0291F2D3D771D7805A )
+; additional
+			86400	RRSIG	DS 8 1 86400 (
+					20261121170000 20261108160000 8763 .
+					OxD0o25OHfeZF7Mpyuwi7ENO/Yu9q6zDqEbF
+					WDUSdEVwEdJu6BqbjGhIe/TRkNWbaRpgbgp1
+					c9L1CHxphoQKJxcD7zZQK3gYW9Hjg8pcIT6i
+					xHMOKE1m0J6cg6rIxKszCooQwHqhd8845zpk
+					hP+pHHk7wG39O/V41fx2gJzvGrhn6yYz7xVU
+					4NuNxI7amM9NIyrecj7DIPVxn1YTgwT4uYVC
+					OqZlCHZR5I9nZ/2BoV+yOvHG9w9cdme2YSn9
+					bRYG9dCB5CPBhmRJPg7us01QQ5f5DG/oXLlt
+					DreqryYyVSNyQWoKkBEiqqYQRjESueDPli7P
+					L2RMGNz21TaN/hm+8Q== )
+; glue
+merlin.ns.cloudflare.com. 172800 A	108.162.193.205
+			172800	A	172.64.33.205
+			172800	A	173.245.59.205
+; glue
+			172800	AAAA	2606:4700:58::adf5:3bcd
+			172800	AAAA	2803:f800:50::6ca2:c1cd
+			172800	AAAA	2a06:98c1:50::ac40:21cd
+; glue
+stephane.ns.cloudflare.com. 172800 A	108.162.194.112
+			172800	A	162.159.38.112
+			172800	A	172.64.34.112
+; glue
+			172800	AAAA	2606:4700:50::a29f:2670
+			172800	AAAA	2803:f800:50::6ca2:c270
+			172800	AAAA	2a06:98c1:50::ac40:2270
+; glue
+qifanzhang.com.		172800	NS	merlin.ns.cloudflare.com.
+			172800	NS	stephane.ns.cloudflare.com.
+; glue
+ns1.qifanzhang.com.	300	A	172.22.201.1
+; glue
+			300	RRSIG	A 13 3 300 (
+					20261109194737 20261107174737 34505 qifanzhang.com.
+					td18TBE9bod11uLEv3SdvV4yOIoH+SG095cZ
+					WYsvU52mVpaqTLD6O/jiciwDmNiyJ/hJbFMp
+					lM3pIvV4ggpdpw== )
+; glue
+test1.qifanzhang.com.	300	NS	ns1.qifanzhang.com.
+; additional
+			1800	NSEC	test1\000.qifanzhang.com. NS RRSIG NSEC
+; additional
+			1800	RRSIG	NSEC 13 3 1800 (
+					20261109194737 20261107174737 34505 qifanzhang.com.
+					Psjuv8zUh30l/r9JwOR79WyO5VlP5+/7YoYL
+					mGV7rlSDFSLwOTuM+4XQZMfC91A9qJWgjDzr
+					Mft9kZszm3Amqw== )
+; glue
+a.gtld-servers.net.	172800	A	192.5.6.30
+; glue
+			172800	AAAA	2001:503:a83e::2:30
+; glue
+b.gtld-servers.net.	172800	A	192.33.14.30
+; glue
+			172800	AAAA	2001:503:231d::2:30
+; glue
+c.gtld-servers.net.	172800	A	192.26.92.30
+; glue
+			172800	AAAA	2001:503:83eb::30
+; glue
+d.gtld-servers.net.	172800	A	192.31.80.30
+; glue
+			172800	AAAA	2001:500:856e::30
+; glue
+e.gtld-servers.net.	172800	A	192.12.94.30
+; glue
+			172800	AAAA	2001:502:1ca1::30
+; glue
+f.gtld-servers.net.	172800	A	192.35.51.30
+; glue
+			172800	AAAA	2001:503:d414::30
+; glue
+g.gtld-servers.net.	172800	A	192.42.93.30
+; glue
+			172800	AAAA	2001:503:eea3::30
+; glue
+h.gtld-servers.net.	172800	A	192.54.112.30
+; glue
+			172800	AAAA	2001:502:8cc::30
+; glue
+i.gtld-servers.net.	172800	A	192.43.172.30
+; glue
+			172800	AAAA	2001:503:39c1::30
+; glue
+j.gtld-servers.net.	172800	A	192.48.79.30
+; glue
+			172800	AAAA	2001:502:7094::30
+; glue
+k.gtld-servers.net.	172800	A	192.52.178.30
+; glue
+			172800	AAAA	2001:503:d2d::30
+; glue
+l.gtld-servers.net.	172800	A	192.41.162.30
+; glue
+			172800	AAAA	2001:500:d937::30
+; glue
+m.gtld-servers.net.	172800	A	192.55.83.30
+; glue
+			172800	AAAA	2001:501:b1f9::30
+; glue
+a.root-servers.net.	518400	A	198.41.0.4
+; glue
+			518400	AAAA	2001:503:ba3e::2:30
+; glue
+b.root-servers.net.	518400	A	170.247.170.2
+; glue
+			518400	AAAA	2801:1b8:10::b
+; glue
+c.root-servers.net.	518400	A	192.33.4.12
+; glue
+			518400	AAAA	2001:500:2::c
+; glue
+d.root-servers.net.	518400	A	199.7.91.13
+; glue
+			518400	AAAA	2001:500:2d::d
+; glue
+e.root-servers.net.	518400	A	192.203.230.10
+; glue
+			518400	AAAA	2001:500:a8::e
+; glue
+f.root-servers.net.	518400	A	192.5.5.241
+; glue
+			518400	AAAA	2001:500:2f::f
+; glue
+g.root-servers.net.	518400	A	192.112.36.4
+; glue
+			518400	AAAA	2001:500:12::d0d
+; glue
+h.root-servers.net.	518400	A	198.97.190.53
+; glue
+			518400	AAAA	2001:500:1::53
+; glue
+i.root-servers.net.	518400	A	192.36.148.17
+; glue
+			518400	AAAA	2001:7fe::53
+; glue
+j.root-servers.net.	518400	A	192.58.128.30
+; glue
+			518400	AAAA	2001:503:c27::2:30
+; glue
+k.root-servers.net.	518400	A	193.0.14.129
+; glue
+			518400	AAAA	2001:7fd::1
+; glue
+l.root-servers.net.	518400	A	199.7.83.42
+; glue
+			518400	AAAA	2001:500:9f::42
+; glue
+m.root-servers.net.	518400	A	202.12.27.33
+; glue
+			518400	AAAA	2001:dc3::35
+;
+; Address database dump
+;
+; [edns success/timeout]
+; [plain success/timeout]
+;
+; j.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.48.79.30 [srtt 15] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:502:7094::30 [srtt 77360] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; k.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.52.178.30 [srtt 22] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:503:d2d::30 [srtt 203170] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; i.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.43.172.30 [srtt 14] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:503:39c1::30 [srtt 93230] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; b.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.33.14.30 [srtt 13] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:503:231d::2:30 [srtt 79960] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; h.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.54.112.30 [srtt 23] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:502:8cc::30 [srtt 10490] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; e.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.12.94.30 [srtt 16] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:502:1ca1::30 [srtt 225380] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; c.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.26.92.30 [srtt 13] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:503:83eb::30 [srtt 166630] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; f.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.35.51.30 [srtt 23] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:503:d414::30 [srtt 20690] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; merlin.ns.cloudflare.com [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	108.162.193.205 [srtt 17] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	172.64.33.205 [srtt 17704] [flags 00004000] [edns 1/0] [plain 0/0] [udpsize 512] [ttl 1800]
+;	173.245.59.205 [srtt 20] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2606:4700:58::adf5:3bcd [srtt 14130] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+;	2803:f800:50::6ca2:c1cd [srtt 119620] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+;	2a06:98c1:50::ac40:21cd [srtt 108740] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; l.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.41.162.30 [srtt 25] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:d937::30 [srtt 85110] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; m.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.55.83.30 [srtt 20] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:501:b1f9::30 [srtt 224070] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; g.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.42.93.30 [srtt 8] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:503:eea3::30 [srtt 101900] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; d.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.31.80.30 [srtt 1] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2001:500:856e::30 [srtt 175370] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; stephane.ns.cloudflare.com [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	108.162.194.112 [srtt 25] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	162.159.38.112 [srtt 29] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	172.64.34.112 [srtt 24] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1800]
+;	2606:4700:50::a29f:2670 [srtt 85710] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+;	2803:f800:50::6ca2:c270 [srtt 129750] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+;	2a06:98c1:50::ac40:2270 [srtt 22760] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+; ns1.qifanzhang.com [v4 TTL 10] [v4 success] [v6 unexpected]
+;	172.22.201.1 [srtt 11] [flags 00000000] [edns 0/0] [plain 0/0]
+; a.gtld-servers.net [v4 TTL 10] [v6 TTL 10] [v4 success] [v6 success]
+;	192.5.6.30 [srtt 12304] [flags 00004000] [edns 1/0] [plain 0/0] [udpsize 724] [ttl 1800]
+;	2001:503:a83e::2:30 [srtt 248690] [flags 00000000] [edns 0/1] [plain 0/0] [ttl 1800]
+;
+; Unassociated entries
+;
+;	192.5.5.241 [srtt 1] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	192.58.128.30 [srtt 11] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	192.203.230.10 [srtt 24064] [flags 00004000] [edns 2/0] [plain 0/0] [udpsize 1180] [ttl 1799]
+;	192.112.36.4 [srtt 5] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	198.97.190.53 [srtt 2] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	2001:500:2f::f [srtt 58330] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	2001:500:12::d0d [srtt 176020] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	198.41.0.4 [srtt 6] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	192.33.4.12 [srtt 5] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	2001:500:200::b [srtt 150990] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	2001:503:c27::2:30 [srtt 196070] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	2001:500:1::53 [srtt 170520] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	2001:500:2d::d [srtt 222390] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	193.0.14.129 [srtt 18] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	199.9.14.201 [srtt 15] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	172.22.201.1 [srtt 210] [flags 00000000] [edns 1/0] [plain 1/0] [udpsize 512] [ttl 1799]
+;	2001:500:9f::42 [srtt 164950] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	202.12.27.33 [srtt 16] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	199.7.83.42 [srtt 4] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	2001:500:a8::e [srtt 109910] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	192.36.148.17 [srtt 12] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	199.7.91.13 [srtt 22] [flags 00000000] [edns 0/0] [plain 0/0] [ttl 1799]
+;	2001:dc3::35 [srtt 202140] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	2001:7fd::1 [srtt 248020] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	2001:7fe::53 [srtt 214230] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	2001:500:2::c [srtt 171680] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;	2001:503:ba3e::2:30 [srtt 227860] [flags 00000000] [edns 0/2] [plain 0/0] [ttl 1799]
+;
+; Bad cache
+;
+;
+; SERVFAIL cache
+;
+; test1.qifanzhang.com/CNAME [ttl 933]
+;
+; Start view _bind
+;
+;
+; Cache dump of view '_bind' (cache _bind)
+;
+; using a 0 second stale ttl
+$DATE 20261108184737
+;
+; Address database dump
+;
+; [edns success/timeout]
+; [plain success/timeout]
+;
+;
+; Unassociated entries
+;
+;
+; Bad cache
+;
+;
+; SERVFAIL cache
+;
+; Dump complete

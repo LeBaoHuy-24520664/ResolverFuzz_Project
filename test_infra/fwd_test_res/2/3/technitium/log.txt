@@ -1,0 +1,6 @@
+[2026-11-08 18:49:42 UTC] Logging started.
+[2026-11-08 18:49:42 UTC] [172.22.0.1:59620] [admin] All log files were deleted.
+[2026-11-08 18:49:48 UTC] [172.22.101.2:16000] [UDP] QNAME: p|x)'@:_5}/4m+~y78ie=f[o\nc{,*0(ba%<>u2!`q9vj-"sd?#]rg6w;3z.test2-recursive.qifanzhang.com; QTYPE: NS; QCLASS: IN; RCODE: FormatError; ANSWER: []
+[2026-11-08 18:49:48 UTC] [172.22.0.1:48360] [admin] User logged in.
+[2026-11-08 18:49:49 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2026-11-08 18:49:50 UTC] [172.22.0.1:48380] [admin] User logged in.

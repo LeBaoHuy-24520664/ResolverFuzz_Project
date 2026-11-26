@@ -1,0 +1,108 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[cache ][65536.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65536.01]   <= rcode: NOERROR
+[resolv][65536.01]   AD: request NOT classified as SECURE
+[resolv][65536.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'a.root-servers.net.' type 'A' uid [65537.00]
+[iterat][65537.00]   'a.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65537.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65537.01]   <= rcode: NOERROR
+[resolv][65537.01]   AD: request NOT classified as SECURE
+[resolv][65537.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'b.root-servers.net.' type 'A' uid [65538.00]
+[iterat][65538.00]   'b.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65538.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65538.01]   <= rcode: NOERROR
+[resolv][65538.01]   AD: request NOT classified as SECURE
+[resolv][65538.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'c.root-servers.net.' type 'A' uid [65539.00]
+[iterat][65539.00]   'c.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65539.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65539.01]   <= rcode: NOERROR
+[resolv][65539.01]   AD: request NOT classified as SECURE
+[resolv][65539.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'd.root-servers.net.' type 'A' uid [65540.00]
+[iterat][65540.00]   'd.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65540.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65540.01]   <= rcode: NOERROR
+[resolv][65540.01]   AD: request NOT classified as SECURE
+[resolv][65540.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'e.root-servers.net.' type 'A' uid [65541.00]
+[iterat][65541.00]   'e.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65541.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65541.01]   <= rcode: NOERROR
+[resolv][65541.01]   AD: request NOT classified as SECURE
+[resolv][65541.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'f.root-servers.net.' type 'A' uid [65542.00]
+[iterat][65542.00]   'f.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65542.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65542.01]   <= rcode: NOERROR
+[resolv][65542.01]   AD: request NOT classified as SECURE
+[resolv][65542.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'g.root-servers.net.' type 'A' uid [65543.00]
+[iterat][65543.00]   'g.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65543.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65543.01]   <= rcode: NOERROR
+[resolv][65543.01]   AD: request NOT classified as SECURE
+[resolv][65543.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'h.root-servers.net.' type 'A' uid [65544.00]
+[iterat][65544.00]   'h.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65544.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65544.01]   <= rcode: NOERROR
+[resolv][65544.01]   AD: request NOT classified as SECURE
+[resolv][65544.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'i.root-servers.net.' type 'A' uid [65545.00]
+[iterat][65545.00]   'i.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65545.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65545.01]   <= rcode: NOERROR
+[resolv][65545.01]   AD: request NOT classified as SECURE
+[resolv][65545.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'j.root-servers.net.' type 'A' uid [65546.00]
+[iterat][65546.00]   'j.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65546.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65546.01]   <= rcode: NOERROR
+[resolv][65546.01]   AD: request NOT classified as SECURE
+[resolv][65546.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'k.root-servers.net.' type 'A' uid [65547.00]
+[iterat][65547.00]   'k.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65547.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65547.01]   <= rcode: NOERROR
+[resolv][65547.01]   AD: request NOT classified as SECURE
+[resolv][65547.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'l.root-servers.net.' type 'A' uid [65548.00]
+[iterat][65548.00]   'l.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65548.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65548.01]   <= rcode: NOERROR
+[resolv][65548.01]   AD: request NOT classified as SECURE
+[resolv][65548.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'm.root-servers.net.' type 'A' uid [65549.00]
+[iterat][65549.00]   'm.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65549.01]   => satisfied by exact RRset: rank 020, new TTL 518381
+[iterat][65549.01]   <= rcode: NOERROR
+[resolv][65549.01]   AD: request NOT classified as SECURE
+[resolv][65549.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan '.' type 'NS' uid [65550.00]
+[iterat][65550.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65550.01]   => going insecure because there's no covering TA
+[zoncut][65550.01]   found cut: . (rank 020 return codes: DS -2, DNSKEY -2)
+[select][65550.01]   => id: '61270' choosing: 'm.root-servers.net.'@'202.12.27.33#00053' with timeout 400 ms zone cut: '.'
+[resolv][65550.01]   => id: '61270' querying: 'm.root-servers.net.'@'202.12.27.33#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[select][65550.01]   => id: '61270' updating: 'm.root-servers.net.'@'202.12.27.33#00053' zone cut: '.' with rtt 69 to srtt: 69 and variance: 34 
+[iterat][65550.01]   <= rcode: NOERROR
+[cache ][65550.01]   => not overwriting NS .
+[resolv][65550.01]   AD: request NOT classified as SECURE
+[resolv][65550.01]   finished in state: 4, queries: 1, mempool: 98352 B
+[timesk] Local system time "Sun Nov  8 18:44:56 2026" is within RRSIG validity interval <"Sun Nov  8 16:00:00 2026","Sat Nov 21 17:00:00 2026">.
+[plan  ][00000.00] plan 'v5\@\~\&7\;\,w\035d\?h*kq\[\'_b\(/j6u\<\\x\]2zsm\}y41\%t\"\`\=n\>\:\{\+\|0\^re8a\$o\!icg-.test4.qifanzhang.com.' type 'SPF' uid [17811.00]
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[iterat][17811.00]   'v5\@\~\&7\;\,w\035d\?h*kq\[\'_b\(/j6u\<\\x\]2zsm\}y41\%t\"\`\=n\>\:\{\+\|0\^re8a\$o\!icg-.test4.qifanzhang.com.' type 'SPF' new uid was assigned .01, parent uid .00
+[cache ][17811.01]   => no NSEC* cached for zone: .
+[cache ][17811.01]   => skipping zone: ., NSEC, hash 0;new TTL -123456789, ret -2
+[cache ][17811.01]   => skipping zone: ., NSEC, hash 0;new TTL -123456789, ret -2
+[resolv][17811.01]   => qtype is ANY or RD=0, bail out
+[resolv][17811.00] request failed, answering with empty SERVFAIL
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[resolv][17811.01]   finished in state: 8, queries: 0, mempool: 32800 B

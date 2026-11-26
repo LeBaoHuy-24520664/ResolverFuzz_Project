@@ -1,0 +1,1 @@
+{"test4.qifanzhang.com": [{"name": "test4.qifanzhang.com", "type": "A", "ttl": "55 (55 sec)", "rData": {"dataType": "DnsSpecialCacheRecordData", "data": "FailureCache: ServerFailure; Other: Server exception for test4.qifanzhang.com. A IN"}, "dnssecStatus": "Unknown", "lastUsedOn": "2026-11-08T18:44:57.7162921Z"}]}

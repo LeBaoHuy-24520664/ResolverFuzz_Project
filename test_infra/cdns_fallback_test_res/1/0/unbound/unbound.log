@@ -1,0 +1,280 @@
+Nov 08 18:47:28 unbound[13:0] debug: module config: "iterator"
+Nov 08 18:47:28 unbound[13:0] notice: init module 0: iterator
+Nov 08 18:47:28 unbound[13:0] debug: target fetch policy for level 0 is 3
+Nov 08 18:47:28 unbound[13:0] debug: target fetch policy for level 1 is 2
+Nov 08 18:47:28 unbound[13:0] debug: target fetch policy for level 2 is 1
+Nov 08 18:47:28 unbound[13:0] debug: target fetch policy for level 3 is 0
+Nov 08 18:47:28 unbound[13:0] debug: target fetch policy for level 4 is 0
+Nov 08 18:47:28 unbound[13:0] debug: donotq: 127.0.0.0/8
+Nov 08 18:47:28 unbound[13:0] debug: total of 59459 outgoing ports available
+Nov 08 18:47:28 unbound[13:0] notice: dnstap identity field set to "7af6384ad698"
+Nov 08 18:47:28 unbound[13:0] notice: dnstap version field set to "unbound 1.16.0"
+Nov 08 18:47:28 unbound[13:0] notice: dnstap Message/RESOLVER_QUERY enabled
+Nov 08 18:47:28 unbound[13:0] notice: dnstap Message/RESOLVER_RESPONSE enabled
+Nov 08 18:47:28 unbound[13:0] notice: dnstap Message/CLIENT_QUERY enabled
+Nov 08 18:47:28 unbound[13:0] notice: dnstap Message/CLIENT_RESPONSE enabled
+Nov 08 18:47:28 unbound[13:0] notice: dnstap Message/FORWARDER_QUERY enabled
+Nov 08 18:47:28 unbound[13:0] notice: dnstap Message/FORWARDER_RESPONSE enabled
+Nov 08 18:47:28 unbound[13:0] debug: start threads
+Nov 08 18:47:28 unbound[13:0] debug: mini-event internal uses select method.
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<baidu.com.>: empty
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test49.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.49 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test48.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.48 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test47.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.47 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test46.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.46 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test45.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.45 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test44.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.44 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test43.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.43 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test42.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.42 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test41.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.41 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test40.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.40 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test39.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.39 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test38.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.38 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test37.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.37 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test36.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.36 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test35.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.35 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test34.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.34 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test33.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.33 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test32.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.32 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test31.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.31 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test30.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.30 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test29.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.29 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test28.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.28 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test27.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.27 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test26.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.26 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test25.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.25 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test24.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.24 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test23.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.23 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test22.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.22 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test21.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.21 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test20.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.20 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test19.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.19 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test18.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.18 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test17.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.17 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test16.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.16 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test15.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.15 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test14.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.14 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test13.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.13 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test12.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.12 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test11.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.11 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test10.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.10 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test9.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.9 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test8.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.8 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test7.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.7 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test6.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.6 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test5.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.5 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test4.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.4 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test3.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.3 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test2.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test1.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.1 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:47:28 unbound[13:0] info: DelegationPoint<test0.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:28 unbound[13:0] debug:    ip4 172.22.201.0 port 53 (len 16)
+Nov 08 18:47:28 unbound[13:0] debug: no config, using builtin root hints.
+Nov 08 18:47:28 unbound[13:0] debug: cache memory msg=66072 rrset=66072 infra=7808 val=0
+Nov 08 18:47:28 unbound[13:0] info: start of service (unbound 1.16.0).
+Nov 08 18:47:28 unbound[13:2] debug: start dnstap io thread
+Nov 08 18:47:33 unbound[13:0] debug: request from client ip4 172.22.101.1 port 12000 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: to local addr ip4 0.0.0.0 port 53 (len 16)
+Nov 08 18:47:33 unbound[13:0] info: 172.22.101.1 ?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] debug: udp request from ip4 172.22.101.1 port 12000 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: mesh_run: start
+Nov 08 18:47:33 unbound[13:0] debug: iterator[module 0] operate: extstate:module_state_initial event:module_event_new
+Nov 08 18:47:33 unbound[13:0] debug: process_request: new external request event
+Nov 08 18:47:33 unbound[13:0] debug: iter_handle processing q with state INIT REQUEST STATE
+Nov 08 18:47:33 unbound[13:0] info: resolving ?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] debug: request has dependency depth of 0
+Nov 08 18:47:33 unbound[13:0] debug: forwarding request
+Nov 08 18:47:33 unbound[13:0] debug: iter_handle processing q with state QUERY TARGETS STATE
+Nov 08 18:47:33 unbound[13:0] info: processQueryTargets: ?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] debug: processQueryTargets: targetqueries 0, currentqueries 0 sentcount 0
+Nov 08 18:47:33 unbound[13:0] info: DelegationPoint<test1.qifanzhang.com.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) cacheNS
+Nov 08 18:47:33 unbound[13:0] debug:    ip4 172.22.201.1 port 53 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: attempt to get extra 3 targets
+Nov 08 18:47:33 unbound[13:0] debug: rpz: iterator module callback: have_rpz=0
+Nov 08 18:47:33 unbound[13:0] debug: selrtt 376
+Nov 08 18:47:33 unbound[13:0] info: sending query: ?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] debug: sending to target: <test1.qifanzhang.com.> 172.22.201.1#53
+Nov 08 18:47:33 unbound[13:0] debug: dnssec status: not expected
+Nov 08 18:47:33 unbound[13:0] debug: mesh_run: iterator module exit state is module_wait_reply
+Nov 08 18:47:33 unbound[13:0] info: mesh_run: end 1 recursion states (1 with reply, 0 detached), 1 waiting replies, 0 recursion replies sent, 0 replies dropped, 0 states jostled out
+Nov 08 18:47:33 unbound[13:0] info: 0RDCDd mod0 rep ?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] debug: cache memory msg=66072 rrset=66072 infra=7808 val=0
+Nov 08 18:47:33 unbound[13:0] debug: serviced send timer
+Nov 08 18:47:33 unbound[13:0] debug: EDNS lookup known=0 vs=0
+Nov 08 18:47:33 unbound[13:0] debug: serviced query UDP timeout=376 msec
+Nov 08 18:47:33 unbound[13:0] debug: inserted new pending reply id=c3ae
+Nov 08 18:47:33 unbound[13:0] debug: opened UDP if=0 port=27959
+Nov 08 18:47:33 unbound[13:0] debug: comm point start listening 12 (-1 msec)
+Nov 08 18:47:33 unbound[13:0] debug: from local addr ip4 0.0.0.0 port 27959 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: request to upstream ip4 172.22.201.1 port 53 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: answer cb
+Nov 08 18:47:33 unbound[13:0] debug: Incoming reply id = c3ae
+Nov 08 18:47:33 unbound[13:0] debug: Incoming reply addr = ip4 172.22.201.1 port 53 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: lookup size is 1 entries
+Nov 08 18:47:33 unbound[13:0] debug: received udp reply.
+Nov 08 18:47:33 unbound[13:0] debug: udp message[1242:0] C3AE81E0000100040001000007292A2B78307669023F381521662C325F3D697D6B236D675C652239332B3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D00000500010373756207292A2B78307669023F381521662C325F3D697D6B236D675C652239332B3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D00000500010000003C0075
+Nov 08 18:47:33 unbound[13:0] debug: udp message[1242:256] 0373756207292A2B78307669023F381521662C325F3D697D6B236D675C652239332B3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D000373756207292A2B78307669023F381521662C325F3D697D6B236D675C652239332B3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D00000F00010000003C007700000373756207292A2B7830
+Nov 08 18:47:33 unbound[13:0] debug: udp message[1242:512] 7669023F381521662C325F3D697D6B236D675C652239332B3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D000B6E65772D292A2B78307669023F381521662C325F3D697D6B236D675C652239332B3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D00000500010000003C0069023F381521662C325F3D697D6B236D675C652239332B
+Nov 08 18:47:33 unbound[13:0] debug: udp message[1242:768] 3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D000373756207292A2B78307669023F381521662C325F3D697D6B236D675C652239332B3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D00001C00010000003C0010200100000000000000000000000012340373756207292A2B78307669023F381521662C325F3D697D6B236D675C65
+Nov 08 18:47:33 unbound[13:0] debug: udp message[1242:1024] 2239332B3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D00000500010000003C0079037375620373756207292A2B78307669023F381521662C325F3D697D6B236D675C652239332B3768780C73772160656D6B71252279350D3A706672642F30793C5C776D63145C2C6C2B7067223D216D7473392A7724276A237B09235B376B65773366300574657374310A716966616E7A68616E6703636F6D00
+Nov 08 18:47:33 unbound[13:0] debug: outnet handle udp reply
+Nov 08 18:47:33 unbound[13:0] debug: response from upstream ip4 172.22.201.1 port 53 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: to local addr ip4 0.0.0.0 port 27959 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: serviced query: EDNS works for ip4 172.22.201.1 port 53 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: measured roundtrip at 1 msec
+Nov 08 18:47:33 unbound[13:0] debug: svcd callbacks start
+Nov 08 18:47:33 unbound[13:0] debug: worker svcd callback for qstate 0x60428125f960
+Nov 08 18:47:33 unbound[13:0] debug: mesh_run: start
+Nov 08 18:47:33 unbound[13:0] debug: iterator[module 0] operate: extstate:module_wait_reply event:module_event_reply
+Nov 08 18:47:33 unbound[13:0] info: iterator operate: query ?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] debug: process_response: new external response event
+Nov 08 18:47:33 unbound[13:0] info: scrub for test1.qifanzhang.com. NS IN
+Nov 08 18:47:33 unbound[13:0] info: normalize: removing irrelevant RRset: sub.?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] info: normalize: removing irrelevant RRset: sub.?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. MX IN
+Nov 08 18:47:33 unbound[13:0] info: normalize: removing irrelevant RRset: new-?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] info: normalize: removing irrelevant RRset: sub.?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. AAAA IN
+Nov 08 18:47:33 unbound[13:0] info: response for ?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] info: reply from <test1.qifanzhang.com.> 172.22.201.1#53
+Nov 08 18:47:33 unbound[13:0] info: incoming scrubbed packet: ;; ->>HEADER<<- opcode: QUERY, rcode: NOERROR, id: 0
+;; flags: qr rd ra ; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 0 
+;; QUESTION SECTION:
+\)*+x0vi.?8.!f,2_=i}k#mg\\e"93+7hx.sw!`emkq%"y5.:pfrd/0y<\\wmc.\\,l+pg"=!mts9*w$'j#{.#[7kew3f0.test1.qifanzhang.com.	IN	CNAME
+
+;; ANSWER SECTION:
+
+;; AUTHORITY SECTION:
+
+;; ADDITIONAL SECTION:
+;; MSG SIZE  rcvd: 129
+
+Nov 08 18:47:33 unbound[13:0] debug: iter_handle processing q with state QUERY RESPONSE STATE
+Nov 08 18:47:33 unbound[13:0] info: query response was nodata ANSWER
+Nov 08 18:47:33 unbound[13:0] debug: iter_handle processing q with state FINISHED RESPONSE STATE
+Nov 08 18:47:33 unbound[13:0] info: finishing processing for ?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN
+Nov 08 18:47:33 unbound[13:0] debug: mesh_run: iterator module exit state is module_finished
+Nov 08 18:47:33 unbound[13:0] debug: from local addr ip4 0.0.0.0 port 53 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: response to client ip4 172.22.101.1 port 12000 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: query took 0.001721 sec
+Nov 08 18:47:33 unbound[13:0] info: 172.22.101.1 ?*?x0vi.?8.?f?2_?i?k?mg?e?93?7hx.sw??emkq??y5.?pfrd?0y??wmc.??l?pg???mts9*w??j??.??7kew3f0.test1.qifanzhang.com. CNAME IN NOERROR 0.001721 0 129
+Nov 08 18:47:33 unbound[13:0] info: mesh_run: end 0 recursion states (0 with reply, 0 detached), 0 waiting replies, 1 recursion replies sent, 0 replies dropped, 0 states jostled out
+Nov 08 18:47:33 unbound[13:0] info: average recursion processing time 0.001721 sec
+Nov 08 18:47:33 unbound[13:0] info: histogram of recursion processing times
+Nov 08 18:47:33 unbound[13:0] info: [25%]=0 median[50%]=0 [75%]=0
+Nov 08 18:47:33 unbound[13:0] info: lower(secs) upper(secs) recursions
+Nov 08 18:47:33 unbound[13:0] info:    0.001024    0.002048 1
+Nov 08 18:47:33 unbound[13:0] debug: cache memory msg=66401 rrset=66072 infra=8126 val=0
+Nov 08 18:47:33 unbound[13:0] debug: svcd callbacks end
+Nov 08 18:47:33 unbound[13:0] debug: serviced_delete
+Nov 08 18:47:33 unbound[13:0] debug: close of port 27959
+Nov 08 18:47:33 unbound[13:0] debug: comm_point_close of 12: event_del
+Nov 08 18:47:33 unbound[13:0] debug: close fd 12
+Nov 08 18:47:33 unbound[13:0] debug: new control connection from ip4 127.0.0.1 port 39728 (len 16)
+Nov 08 18:47:33 unbound[13:0] debug: comm point stop listening 12
+Nov 08 18:47:33 unbound[13:0] debug: comm point start listening 12 (120000 msec)
+Nov 08 18:47:33 unbound[13:0] debug: remote control connection authenticated
+Nov 08 18:47:33 unbound[13:0] info: control cmd:  dump_cache
+Nov 08 18:47:33 unbound[13:0] debug: remote control operation completed
+Nov 08 18:47:33 unbound[13:0] debug: comm_point_close of 12: event_del
+Nov 08 18:47:33 unbound[13:0] debug: close fd 12
+Nov 08 18:47:34 unbound[13:2] debug: dnstap io: cmd channel cmd wakeup
+Nov 08 18:47:34 unbound[13:2] debug: dnstap io: cmd wakeup ignored, waiting for ACCEPT control frame

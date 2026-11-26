@@ -1,0 +1,38 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '51835' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[select][65536.01]   => id: '51835' noting selection error: '.'@'172.22.201.2#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65537.02]   => id: '11904' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[select][65537.02]   => id: '11904' noting selection error: '.'@'172.22.201.2#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[resolv][65536.03]   => id: '23235' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[select][65536.03]   => id: '23235' noting selection error: '.'@'172.22.201.2#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65537.04]   => id: '32166' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65537.04]   => connecting to: '172.22.201.2#00053'
+[iterat][65536.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65536.04]   => id: '36861' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker] => connection to '172.22.201.2#00053' failed (connection refused), flagged as 'bad'
+[select][65537.04]   => id: '32166' noting selection error: '.'@'172.22.201.2#00053' zone cut: '.' error: 3 TCP_CONNECT_FAILED
+[iterat][65537.04]   '.' type 'NS' new uid was assigned .05, parent uid .00
+[iterat][65537.05]   '.' type 'NS' new uid was assigned .06, parent uid .00
+[resolv][65537.06]   AD: request NOT classified as SECURE
+[resolv][65537.06]   finished in state: 8, queries: 1, mempool: 81952 B
+[timesk] cannot resolve '.' NS
+[iterat][65536.04]   '.' type 'NS' new uid was assigned .05, parent uid .00
+[iterat][65536.05]   '.' type 'NS' new uid was assigned .06, parent uid .00
+[resolv][65536.06]   AD: request NOT classified as SECURE
+[resolv][65536.06]   finished in state: 8, queries: 1, mempool: 81952 B
+[primin] cannot resolve '.' NS, next priming query in 10 seconds
+[plan  ][00000.00] plan 'test2-recursive.qifanzhang.com.' type 'SPF' uid [17948.00]
+[iterat][17948.00]   'test2-recursive.qifanzhang.com.' type 'SPF' new uid was assigned .01, parent uid .00
+[resolv][17948.01]   => qtype is ANY or RD=0, bail out
+[resolv][17948.00] request failed, answering with empty SERVFAIL
+[resolv][17948.01]   finished in state: 8, queries: 0, mempool: 16400 B

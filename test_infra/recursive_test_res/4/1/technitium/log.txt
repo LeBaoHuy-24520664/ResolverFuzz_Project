@@ -1,0 +1,6 @@
+[2026-11-08 18:52:05 UTC] Logging started.
+[2026-11-08 18:52:05 UTC] [172.22.0.1:39872] [admin] All log files were deleted.
+[2026-11-08 18:52:09 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2026-11-08 18:52:11 UTC] [172.22.101.4:16000] [UDP] QNAME: test4-fwd-fallback.qifanzhang.com; QTYPE: RRSIG; QCLASS: IN; RCODE: Refused; ANSWER: []
+[2026-11-08 18:52:11 UTC] [172.22.0.1:60448] [admin] User logged in.
+[2026-11-08 18:52:13 UTC] [172.22.0.1:60462] [admin] User logged in.

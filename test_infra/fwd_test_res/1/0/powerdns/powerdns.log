@@ -1,0 +1,425 @@
+Nov 08 18:49:08 PowerDNS Recursor 4.7.0 (C) 2001-2022 PowerDNS.COM BV
+Nov 08 18:49:08 Using 64-bits mode. Built using gcc 11.2.0 on Jul  1 2022 06:27:27 by root@b8a818f29092.
+Nov 08 18:49:08 PowerDNS comes with ABSOLUTELY NO WARRANTY. This is free software, and you are welcome to redistribute it according to the terms of the GPL version 2.
+Nov 08 18:49:08 Enabling IPv4 transport for outgoing queries
+Nov 08 18:49:08 NOT using IPv6 for outgoing queries - add an IPv6 address (like '::') to query-local-address to enable
+Nov 08 18:49:08 allow-from: 172.0.0.0/8
+Nov 08 18:49:08 Will not send queries to: ::1/128, 0.0.0.0, ::
+Nov 08 18:49:08 Redirecting queries for zone '.' to: 172.22.201.1:53
+Nov 08 18:49:08 Inserting rfc 1918 private space zones
+Nov 08 18:49:08 Aggressive NSEC/NSEC3 caching is enabled but DNSSEC validation is not set to 'validate', 'log-fail' or 'process', ignoring
+Nov 08 18:49:08 Listening for UDP queries on 0.0.0.0:53
+Nov 08 18:49:08 Enabled TCP data-ready filter for (slight) DoS protection
+Nov 08 18:49:08 Listening for TCP queries on 0.0.0.0:53
+Nov 08 18:49:08 Raised soft limit on number of filedescriptors to 2173 to match max-mthreads and threads settings
+Nov 08 18:49:08 Operating with single distributor/worker thread
+Nov 08 18:49:08 Done priming cache with root hints
+Nov 08 18:49:08 Enabled 'epoll' multiplexer
+Nov 08 18:49:09 : got TA for '.'
+Nov 08 18:49:09  QM .|NS child=(empty): doResolve
+Nov 08 18:49:09  .: Wants NO DNSSEC processing, auth data in query for NS
+Nov 08 18:49:09  QM .|NS child=(empty): Step0 Not cached
+Nov 08 18:49:09  QM .|NS child=(empty): Step0 qname is in a forwarded domain .
+Nov 08 18:49:09  QM .|NS child=.: Step2 New child
+Nov 08 18:49:09  QM .|NS child=.: Step3 Going to do final resolve
+Nov 08 18:49:09  .: Wants NO DNSSEC processing, auth data in query for NS
+Nov 08 18:49:09  .: No cache hit for '.|NS', trying to find an appropriate NS record
+Nov 08 18:49:09  .: Checking if we have NS in cache for '.'
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:49:09  .: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09  .: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:49:09  . authOrForwDomain: . nsFromCacheDomain: . isPartof: 1
+Nov 08 18:49:09  .: using forwarder as NS
+Nov 08 18:49:09  .: Cache consultations done, have 1 NS to contact
+Nov 08 18:49:09  .: Domain has hardcoded nameserver
+Nov 08 18:49:09  .: Nameservers: -172.22.201.1:53(0.00ms)
+Nov 08 18:49:09  .: Resolved '.' NS (empty) to: 172.22.201.1
+Nov 08 18:49:09  .: Trying IP 172.22.201.1:53, asking '.|NS'
+Nov 08 18:49:09  .: error resolving from 172.22.201.1, possible error: Connection refused
+Nov 08 18:49:09  .: Failed to resolve via any of the 1 offered NS at level '.'
+Nov 08 18:49:09  .: failed (res=-1)
+Nov 08 18:49:09  QM .|NS child=.: Step3 Final resolve: Server Failure/0
+Nov 08 18:49:09 Failed to update root NS records, RCODE=2
+Nov 08 18:49:09 : no TA found for 'recursor-4.7.0.security-status.secpoll.powerdns.com' among 1
+Nov 08 18:49:09 : no TA found for '7.0.security-status.secpoll.powerdns.com' among 1
+Nov 08 18:49:09 : no TA found for '0.security-status.secpoll.powerdns.com' among 1
+Nov 08 18:49:09 : no TA found for 'security-status.secpoll.powerdns.com' among 1
+Nov 08 18:49:09 : no TA found for 'secpoll.powerdns.com' among 1
+Nov 08 18:49:09 : no TA found for 'powerdns.com' among 1
+Nov 08 18:49:09 : no TA found for 'com' among 1
+Nov 08 18:49:09 : got TA for '.'
+Nov 08 18:49:09 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=(empty): doResolve
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for TXT
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Recursion not requested for 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT', peeking at auth/forward zones
+Nov 08 18:49:09 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=(empty): Step0 Not cached
+Nov 08 18:49:09 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=(empty): Step0 qname is in a forwarded domain .
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:09 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step2 New child
+Nov 08 18:49:09 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step4 Resolve A for child
+Nov 08 18:49:09 com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:49:09 com: No cache hit for 'com|A', trying to find an appropriate NS record
+Nov 08 18:49:09 com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:09 com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:09 com: Checking if we have NS in cache for '.'
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:49:09 com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 com: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:49:09 com authOrForwDomain: . nsFromCacheDomain: . isPartof: 1
+Nov 08 18:49:09 com: using forwarder as NS
+Nov 08 18:49:09 com: Cache consultations done, have 1 NS to contact
+Nov 08 18:49:09 com: Domain has hardcoded nameserver
+Nov 08 18:49:09 com.: Nameservers: -172.22.201.1:53(999.99ms)
+Nov 08 18:49:09 com: Resolved '.' NS (empty) to: 172.22.201.1
+Nov 08 18:49:09 com: Trying IP 172.22.201.1:53, asking 'com|A'
+Nov 08 18:49:09 com: error resolving from 172.22.201.1, possible error: Connection refused
+Nov 08 18:49:09 com: Failed to resolve via any of the 1 offered NS at level '.'
+Nov 08 18:49:09 com: failed (res=-1)
+Nov 08 18:49:09 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step4 Resolve A result is Server Failure/0/1
+Nov 08 18:49:09 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step5: other rcode, last effort final resolve
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for TXT
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: No cache hit for 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT', trying to find an appropriate NS record
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'powerdns.com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '.'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3599999
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com authOrForwDomain: . nsFromCacheDomain: . isPartof: 1
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: using forwarder as NS
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Cache consultations done, have 1 NS to contact
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Domain has hardcoded nameserver
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com.: Nameservers: -172.22.201.1:53(999.98ms)
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Resolved '.' NS (empty) to: 172.22.201.1
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Trying IP 172.22.201.1:53, asking 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: error resolving from 172.22.201.1, possible error: Connection refused
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: Failed to resolve via any of the 1 offered NS at level '.'
+Nov 08 18:49:09 recursor-4.7.0.security-status.secpoll.powerdns.com: failed (res=-1)
+Nov 08 18:49:09 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step5 End resolve: Server Failure/0
+Nov 08 18:49:09 Failed to retrieve security status update for '4.7.0' on 'recursor-4.7.0.security-status.secpoll.powerdns.com': RCODE was Server Failure
+Nov 08 18:49:21 1 [1/1] question for '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com|MX' from 172.22.101.1:13000
+Nov 08 18:49:21 [1] : no TA found for '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '"t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '4b{0ap.\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for '\\n'+b.test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'test1-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'com' among 1
+Nov 08 18:49:21 [1] : got TA for '.'
+Nov 08 18:49:21 [1] QM >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com.|MX child=(empty): doResolve
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Wants NO DNSSEC processing, auth data in query for MX
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Recursion not requested for '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com|MX', peeking at auth/forward zones
+Nov 08 18:49:21 [1] QM >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com.|MX child=(empty): Step0 Not cached
+Nov 08 18:49:21 [1] QM >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com.|MX child=(empty): Step0 qname is in a forwarded domain .
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '"t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '"t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:21 [1] QM >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com.|MX child=com: Step2 New child
+Nov 08 18:49:21 [1] QM >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com.|MX child=com: Step4 Resolve A for child
+Nov 08 18:49:21 [1] com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:49:21 [1] com: No cache hit for 'com|A', trying to find an appropriate NS record
+Nov 08 18:49:21 [1] com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:21 [1] com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:21 [1] com: Checking if we have NS in cache for '.'
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:49:21 [1] com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] com: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:49:21 [1] com authOrForwDomain: . nsFromCacheDomain: . isPartof: 1
+Nov 08 18:49:21 [1] com: using forwarder as NS
+Nov 08 18:49:21 [1] com: Cache consultations done, have 1 NS to contact
+Nov 08 18:49:21 [1] com: Domain has hardcoded nameserver
+Nov 08 18:49:21 [1] com.: Nameservers: -172.22.201.1:53(811.72ms)
+Nov 08 18:49:21 [1] com: Resolved '.' NS (empty) to: 172.22.201.1
+Nov 08 18:49:21 [1] com: Trying IP 172.22.201.1:53, asking 'com|A'
+Nov 08 18:49:21 [1] com: truncated bit set, over UDP
+Nov 08 18:49:21 [1] com: using TCP with 172.22.201.1:53
+Nov 08 18:49:21 [1] com: truncated bit set, over TCP?
+Nov 08 18:49:21 [1] com: Failed to resolve via any of the 1 offered NS at level '.'
+Nov 08 18:49:21 [1] com: failed (res=-1)
+Nov 08 18:49:21 [1] QM >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com.|MX child=com: Step4 Resolve A result is Server Failure/0/1
+Nov 08 18:49:21 [1] QM >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com.|MX child=com: Step5: other rcode, last effort final resolve
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Wants NO DNSSEC processing, auth data in query for MX
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: No cache hit for '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com|MX', trying to find an appropriate NS record
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '"t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '"t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '4b{0ap.\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for '\\n'+b.test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'test1-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'qifanzhang.com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Checking if we have NS in cache for '.'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: within bailiwick: 1,  in cache, ttl=3599987
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com authOrForwDomain: . nsFromCacheDomain: . isPartof: 1
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: using forwarder as NS
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Cache consultations done, have 1 NS to contact
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Domain has hardcoded nameserver
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com.: Nameservers: -172.22.201.1:53(811.64ms)
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Resolved '.' NS (empty) to: 172.22.201.1
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Trying IP 172.22.201.1:53, asking '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com|MX'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: truncated bit set, over UDP
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: using TCP with 172.22.201.1:53
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: truncated bit set, over TCP?
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: Failed to resolve via any of the 1 offered NS at level '.'
+Nov 08 18:49:21 [1] >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com: failed (res=-1)
+Nov 08 18:49:21 [1] QM >$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com.|MX child=com: Step5 End resolve: Server Failure/0
+Nov 08 18:49:21 1 [1/1] answer to question '>$=t:*;.~_.%jx}_(.v;.>7lqv@ng.v$.v.=y.j$bu.w"r.6:j(`g@$^.1&sa{.g)x'_w*-.6,.+y.6+vr."t0-~85.[>~7.f.=?q@.5dlp`*f.4b{0ap.\\n'+b.test1-recursive.qifanzhang.com|MX': 0 answers, 0 additional, took 4 packets, 5.144 netw ms, 9.844 tot ms, 0 throttled, 0 timeouts, 2/0 tcp/dot connections, rcode=2
+Nov 08 18:49:21 Received rec_control command 'dump-cache' via controlsocket

@@ -1,0 +1,12 @@
+08-Nov-2026 18:51:49.021 zoneload: info: managed-keys-zone: loaded serial 0
+08-Nov-2026 18:51:49.021 zoneload: info: zone 0.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:51:49.022 zoneload: info: zone 255.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:51:49.023 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:51:49.023 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:51:49.023 zoneload: info: zone 127.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:51:49.023 general: notice: all zones loaded
+08-Nov-2026 18:51:49.023 general: notice: running
+08-Nov-2026 18:52:02.450 queries: info: client @0x731b7c1c6d90 172.22.101.1#11000 (#h=r.\@.x.b\$krj?#.k\;<|.ls'n\\\"4.m\;[r{.j!.>\)orlpu.]\\o>=.]sn!02.~7e&}.5.*p\@/^l\;.p}.&wku#6z.n+,\({\).&.4.k_.2yo3._'i]k.?\$|q.5,~\@04\".8p[=.v\(.z\('.yftn.8[.z<.:%/_>{.>:6.rh.test1-fwd-only.qifanzhang.com): query: #h=r.\@.x.b\$krj?#.k\;<|.ls'n\\\"4.m\;[r{.j!.>\)orlpu.]\\o>=.]sn!02.~7e&}.5.*p\@/^l\;.p}.&wku#6z.n+,\({\).&.4.k_.2yo3._'i]k.?\$|q.5,~\@04\".8p[=.v\(.z\('.yftn.8[.z<.:%/_>{.>:6.rh.test1-fwd-only.qifanzhang.com IN A -C (172.22.1.1)
+08-Nov-2026 18:52:02.771 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:52:02.771 general: info: dumpdb started
+08-Nov-2026 18:52:02.783 general: info: dumpdb complete

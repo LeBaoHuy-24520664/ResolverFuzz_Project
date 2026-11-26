@@ -1,0 +1,6 @@
+START_RRSET_CACHE
+END_RRSET_CACHE
+START_MSG_CACHE
+msg a_2v\(o`x*$<4ck>=%'lw6e@-g73^fn5{q.test2-fwd-fallback.qifanzhang.com. IN RRSIG 32898 1 5 2 0 0 0
+END_MSG_CACHE
+EOF

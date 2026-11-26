@@ -1,0 +1,4 @@
+Total time consumed: 43.93256425857544
+Total payloads tested: 5
+Avg. latency: 8.786512851715088
+Avg. throughput: 0.11381079352826583

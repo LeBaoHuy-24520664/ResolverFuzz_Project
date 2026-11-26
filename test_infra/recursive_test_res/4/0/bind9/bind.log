@@ -1,0 +1,62 @@
+08-Nov-2026 18:51:58.663 zoneload: info: managed-keys-zone: loaded serial 0
+08-Nov-2026 18:51:58.663 zoneload: info: zone 0.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:51:58.665 zoneload: info: zone 127.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:51:58.665 zoneload: info: zone 255.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:51:58.665 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:51:58.665 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:51:58.666 general: notice: all zones loaded
+08-Nov-2026 18:51:58.666 general: notice: running
+08-Nov-2026 18:52:02.834 queries: info: client @0x7cb6101c74e0 172.22.101.4#11000 (\@|m0a`i6/3}uy\(ng^%ze8pv+t=:<s5xk_j.test4-fwd-only.qifanzhang.com): query: \@|m0a`i6/3}uy\(ng^%ze8pv+t=:<s5xk_j.test4-fwd-only.qifanzhang.com IN SOA +C (172.22.1.4)
+08-Nov-2026 18:52:02.834 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2d::d#53
+08-Nov-2026 18:52:02.834 lame-servers: info: network unreachable resolving './NS/IN': 2001:7fd::1#53
+08-Nov-2026 18:52:02.834 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2f::f#53
+08-Nov-2026 18:52:02.834 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:500:2f::f#53
+08-Nov-2026 18:52:02.834 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:2::c#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:500:2::c#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving './NS/IN': 2001:7fe::53#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:7fe::53#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:200::b#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:500:200::b#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:a8::e#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:500:a8::e#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:12::d0d#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:500:12::d0d#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:9f::42#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:500:9f::42#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving './NS/IN': 2001:500:1::53#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:500:1::53#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving './NS/IN': 2001:dc3::35#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:dc3::35#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving './NS/IN': 2001:503:ba3e::2:30#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:503:ba3e::2:30#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving './NS/IN': 2001:503:c27::2:30#53
+08-Nov-2026 18:52:02.835 lame-servers: info: network unreachable resolving '_.com/A/IN': 2001:503:c27::2:30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:500:856e::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:d414::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:502:7094::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:a83e::2:30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:83eb::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:502:1ca1::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:231d::2:30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:500:d937::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:eea3::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:39c1::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:501:b1f9::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:503:d2d::30#53
+08-Nov-2026 18:52:02.846 lame-servers: info: network unreachable resolving '_.qifanzhang.com/A/IN': 2001:502:8cc::30#53
+08-Nov-2026 18:52:02.875 resolver: info: resolver priming query complete
+08-Nov-2026 18:52:02.875 general: warning: checkhints: b.root-servers.net/A (170.247.170.2) missing from hints
+08-Nov-2026 18:52:02.875 general: warning: checkhints: b.root-servers.net/A (199.9.14.201) extra record in hints
+08-Nov-2026 18:52:02.875 general: warning: checkhints: b.root-servers.net/AAAA (2801:1b8:10::b) missing from hints
+08-Nov-2026 18:52:02.875 general: warning: checkhints: b.root-servers.net/AAAA (2001:500:200::b) extra record in hints
+08-Nov-2026 18:52:02.888 lame-servers: info: network unreachable resolving '_.test4-fwd-only.qifanzhang.com/A/IN': 2606:4700:58::adf5:3bcd#53
+08-Nov-2026 18:52:02.888 lame-servers: info: network unreachable resolving '_.test4-fwd-only.qifanzhang.com/A/IN': 2606:4700:50::a29f:2670#53
+08-Nov-2026 18:52:02.888 lame-servers: info: network unreachable resolving '_.test4-fwd-only.qifanzhang.com/A/IN': 2803:f800:50::6ca2:c1cd#53
+08-Nov-2026 18:52:02.888 lame-servers: info: network unreachable resolving '_.test4-fwd-only.qifanzhang.com/A/IN': 2803:f800:50::6ca2:c270#53
+08-Nov-2026 18:52:02.888 lame-servers: info: network unreachable resolving '_.test4-fwd-only.qifanzhang.com/A/IN': 2a06:98c1:50::ac40:21cd#53
+08-Nov-2026 18:52:02.888 lame-servers: info: network unreachable resolving '_.test4-fwd-only.qifanzhang.com/A/IN': 2a06:98c1:50::ac40:2270#53
+08-Nov-2026 18:52:02.960 lame-servers: info: truncated TCP response resolving '\@|m0a`i6/3}uy\(ng^%ze8pv+t=:<s5xk_j.test4-fwd-only.qifanzhang.com/SOA/IN': 172.22.201.4#53
+08-Nov-2026 18:52:02.960 query-errors: info: client @0x7cb6101c74e0 172.22.101.4#11000 (\@|m0a`i6/3}uy\(ng^%ze8pv+t=:<s5xk_j.test4-fwd-only.qifanzhang.com): query failed (failure) for \@|m0a`i6/3}uy\(ng^%ze8pv+t=:<s5xk_j.test4-fwd-only.qifanzhang.com/IN/SOA at query.c:7670
+08-Nov-2026 18:52:03.057 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:52:03.057 general: info: dumpdb started
+08-Nov-2026 18:52:03.059 general: info: dumpdb complete

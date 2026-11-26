@@ -1,0 +1,38 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '55505' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[select][65536.01]   => id: '55505' noting selection error: '.'@'172.22.201.1#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65537.02]   => id: '19284' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[select][65537.02]   => id: '19284' noting selection error: '.'@'172.22.201.1#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[resolv][65536.03]   => id: '17906' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[select][65536.03]   => id: '17906' noting selection error: '.'@'172.22.201.1#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65537.04]   => id: '56719' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[iterat][65536.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65536.04]   => id: '33840' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65536.04]   => connecting to: '172.22.201.1#00053'
+[worker] => connected to '172.22.201.1#00053'
+[plan  ][00000.00] plan 'test1-fwd-only.qifanzhang.com.' type 'CNAME' uid [26263.00]
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[iterat][26263.00]   'test1-fwd-only.qifanzhang.com.' type 'CNAME' new uid was assigned .01, parent uid .00
+[resolv][26263.01]   => id: '17550' querying: '.'@'172.22.201.1#00053' zone cut: '.' qname: 'tEsT1-FwD-Only.QifaNzhaNg.COm.' qtype: 'CNAME' proto: 'udp'
+[select][65537.04]   => id: '56719' noting selection error: '.'@'172.22.201.1#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][65537.04]   '.' type 'NS' new uid was assigned .05, parent uid .00
+[iterat][65537.05]   '.' type 'NS' new uid was assigned .06, parent uid .00
+[resolv][65537.06]   AD: request NOT classified as SECURE
+[resolv][65537.06]   finished in state: 8, queries: 1, mempool: 81952 B
+[timesk] cannot resolve '.' NS
+[select][26263.01]   => id: '17550' noting selection error: '.'@'172.22.201.1#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][26263.01]   'test1-fwd-only.qifanzhang.com.' type 'CNAME' new uid was assigned .02, parent uid .00
+[iterat][26263.02]   'test1-fwd-only.qifanzhang.com.' type 'CNAME' new uid was assigned .03, parent uid .00
+[resolv][26263.03]   AD: request NOT classified as SECURE
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[resolv][26263.03]   finished in state: 8, queries: 1, mempool: 16400 B

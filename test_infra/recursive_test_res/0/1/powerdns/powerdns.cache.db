@@ -1,0 +1,130 @@
+; main record cache dump follows
+;
+c.root-servers.net. 86400 86395 IN AAAA 2001:500:2::c ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+c.root-servers.net. 86400 86395 IN A 192.33.4.12 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+g.root-servers.net. 86400 86395 IN AAAA 2001:500:12::d0d ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+g.root-servers.net. 86400 86395 IN A 192.112.36.4 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+ns0.qifanzhang.com. 300 300 IN A 172.22.201.0 ; (Indeterminate) auth=0 zone=qifanzhang.com from=162.159.38.112  
+recursor-4.7.0.security-status.secpoll.powerdns.com. 60 56 IN TXT "3 Upgrade now, see https://doc.powerdns.com/recursor/security-advisories/powerdns-advisory-2022-02.html" ; (Indeterminate) auth=1 zone=powerdns.com from=188.166.104.87  
+stephane.ns.cloudflare.com. 86400 86400 IN AAAA 2606:4700:50::a29f:2670 ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+stephane.ns.cloudflare.com. 86400 86400 IN AAAA 2803:f800:50::6ca2:c270 ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+stephane.ns.cloudflare.com. 86400 86400 IN AAAA 2a06:98c1:50::ac40:2270 ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+stephane.ns.cloudflare.com. 86400 86400 IN A 108.162.194.112 ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+stephane.ns.cloudflare.com. 86400 86400 IN A 162.159.38.112 ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+stephane.ns.cloudflare.com. 86400 86400 IN A 172.64.34.112 ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+secpoll.powerdns.com. 10800 10796 IN SOA pdns-public-ns1.powerdns.com. peter\.van\.dijk.powerdns.com. 2026110501 10800 3600 604800 10800 ; (Indeterminate) auth=1 zone=powerdns.com from=188.166.104.87  
+m.gtld-servers.net. 86400 86395 IN A 192.55.83.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+m.gtld-servers.net. 86400 86395 IN AAAA 2001:501:b1f9::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+j.gtld-servers.net. 86400 86395 IN A 192.48.79.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+j.gtld-servers.net. 86400 86395 IN AAAA 2001:502:7094::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+. 86400 86395 IN NS a.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS b.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS c.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS d.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS e.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS f.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS g.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS h.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS i.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS j.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS k.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS l.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+. 86400 86395 IN NS m.root-servers.net. ; (Indeterminate) auth=1 zone=. from=199.9.14.201  
+b.gtld-servers.net. 86400 86395 IN A 192.33.14.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+b.gtld-servers.net. 86400 86395 IN AAAA 2001:503:231d::2:30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+i.root-servers.net. 86400 86395 IN AAAA 2001:7fe::53 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+i.root-servers.net. 86400 86395 IN A 192.36.148.17 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+qifanzhang.com. 86400 86400 IN NS merlin.ns.cloudflare.com. ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+qifanzhang.com. 86400 86400 IN NS stephane.ns.cloudflare.com. ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+test0-recursive.qifanzhang.com. 300 300 IN NS ns0.qifanzhang.com. ; (Indeterminate) auth=0 zone=qifanzhang.com from=162.159.38.112  
+d.root-servers.net. 86400 86395 IN AAAA 2001:500:2d::d ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+d.root-servers.net. 86400 86395 IN A 199.7.91.13 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+f.gtld-servers.net. 86400 86395 IN A 192.35.51.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+f.gtld-servers.net. 86400 86395 IN AAAA 2001:503:d414::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+c.gtld-servers.net. 86400 86395 IN A 192.26.92.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+c.gtld-servers.net. 86400 86395 IN AAAA 2001:503:83eb::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS a.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS b.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS c.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS d.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS e.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS f.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS g.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS h.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS i.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS j.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS k.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS l.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+com. 86400 86395 IN NS m.gtld-servers.net. ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+k.gtld-servers.net. 86400 86395 IN A 192.52.178.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+k.gtld-servers.net. 86400 86395 IN AAAA 2001:503:d2d::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+e.root-servers.net. 86400 86395 IN AAAA 2001:500:a8::e ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+e.root-servers.net. 86400 86395 IN A 192.203.230.10 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+a.root-servers.net. 86400 86395 IN AAAA 2001:503:ba3e::2:30 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+a.root-servers.net. 86400 86395 IN A 198.41.0.4 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+j.root-servers.net. 86400 86395 IN AAAA 2001:503:c27::2:30 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+j.root-servers.net. 86400 86395 IN A 192.58.128.30 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+merlin.ns.cloudflare.com. 86400 86400 IN A 108.162.193.205 ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+merlin.ns.cloudflare.com. 86400 86400 IN A 172.64.33.205 ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+merlin.ns.cloudflare.com. 86400 86400 IN A 173.245.59.205 ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+merlin.ns.cloudflare.com. 86400 86400 IN AAAA 2606:4700:58::adf5:3bcd ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+merlin.ns.cloudflare.com. 86400 86400 IN AAAA 2803:f800:50::6ca2:c1cd ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+merlin.ns.cloudflare.com. 86400 86400 IN AAAA 2a06:98c1:50::ac40:21cd ; (Indeterminate) auth=0 zone=com from=192.54.112.30  
+b.root-servers.net. 86400 86395 IN AAAA 2801:1b8:10::b ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+b.root-servers.net. 86400 86395 IN A 170.247.170.2 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+h.gtld-servers.net. 86400 86395 IN AAAA 2001:502:8cc::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+h.gtld-servers.net. 86400 86395 IN A 192.54.112.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+l.root-servers.net. 86400 86395 IN AAAA 2001:500:9f::42 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+l.root-servers.net. 86400 86395 IN A 199.7.83.42 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+pdns-public-ns1.powerdns.com. 86400 86395 IN AAAA 2a03:b0c0:2:d0::4af:b001 ; (Indeterminate) auth=0 zone=com from=192.43.172.30  
+pdns-public-ns1.powerdns.com. 86400 86395 IN A 188.166.104.87 ; (Indeterminate) auth=0 zone=com from=192.43.172.30  
+g.gtld-servers.net. 86400 86395 IN A 192.42.93.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+l.gtld-servers.net. 86400 86395 IN A 192.41.162.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+g.gtld-servers.net. 86400 86395 IN AAAA 2001:503:eea3::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+l.gtld-servers.net. 86400 86395 IN AAAA 2001:500:d937::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+f.root-servers.net. 86400 86395 IN AAAA 2001:500:2f::f ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+f.root-servers.net. 86400 86395 IN A 192.5.5.241 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+i.gtld-servers.net. 86400 86395 IN AAAA 2001:503:39c1::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+i.gtld-servers.net. 86400 86395 IN A 192.43.172.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+net. 86400 86395 IN NS a.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS e.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS f.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS b.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS m.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS l.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS d.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS i.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS k.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS j.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS c.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS g.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+net. 86400 86395 IN NS h.gtld-servers.net. ; (Indeterminate) auth=1 zone=net from=192.12.94.30  
+e.gtld-servers.net. 86400 86395 IN A 192.12.94.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+e.gtld-servers.net. 86400 86395 IN AAAA 2001:502:1ca1::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+k.root-servers.net. 86400 86395 IN AAAA 2001:7fd::1 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+k.root-servers.net. 86400 86395 IN A 193.0.14.129 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+d.gtld-servers.net. 86400 86395 IN A 192.31.80.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+d.gtld-servers.net. 86400 86395 IN AAAA 2001:500:856e::30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+powerdns.com. 86400 86395 IN NS pdns-public-ns1.powerdns.com. ; (Indeterminate) auth=0 zone=com from=192.43.172.30  
+powerdns.com. 86400 86395 IN NS pdns-public-ns2.powerdns.com. ; (Indeterminate) auth=0 zone=com from=192.43.172.30  
+pdns-public-ns2.powerdns.com. 86400 86395 IN AAAA 2604:a880:1:20::132:5001 ; (Indeterminate) auth=0 zone=com from=192.43.172.30  
+pdns-public-ns2.powerdns.com. 86400 86395 IN A 45.55.10.200 ; (Indeterminate) auth=0 zone=com from=192.43.172.30  
+h.root-servers.net. 86400 86395 IN AAAA 2001:500:1::53 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+h.root-servers.net. 86400 86395 IN A 198.97.190.53 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+a.gtld-servers.net. 86400 86395 IN A 192.5.6.30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+a.gtld-servers.net. 86400 86395 IN AAAA 2001:503:a83e::2:30 ; (Indeterminate) auth=0 zone=. from=192.5.5.241  
+m.root-servers.net. 86400 86395 IN AAAA 2001:dc3::35 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+m.root-servers.net. 86400 86395 IN A 202.12.27.33 ; (Indeterminate) auth=0 zone=. from=199.9.14.201  
+; negcache dump follows
+;
+secpoll.powerdns.com. 3596 IN A VIA secpoll.powerdns.com. ; (Indeterminate)
+secpoll.powerdns.com. 3596 IN SOA pdns-public-ns1.powerdns.com. peter\.van\.dijk.powerdns.com. 2026110501 10800 3600 604800 10800 ; (Indeterminate)
+0.security-status.secpoll.powerdns.com. 3596 IN A VIA secpoll.powerdns.com. ; (Indeterminate)
+secpoll.powerdns.com. 3596 IN SOA pdns-public-ns1.powerdns.com. peter\.van\.dijk.powerdns.com. 2026110501 10800 3600 604800 10800 ; (Indeterminate)
+security-status.secpoll.powerdns.com. 3596 IN A VIA secpoll.powerdns.com. ; (Indeterminate)
+secpoll.powerdns.com. 3596 IN SOA pdns-public-ns1.powerdns.com. peter\.van\.dijk.powerdns.com. 2026110501 10800 3600 604800 10800 ; (Indeterminate)
+7.0.security-status.secpoll.powerdns.com. 3596 IN A VIA secpoll.powerdns.com. ; (Indeterminate)
+secpoll.powerdns.com. 3596 IN SOA pdns-public-ns1.powerdns.com. peter\.van\.dijk.powerdns.com. 2026110501 10800 3600 604800 10800 ; (Indeterminate)
+; main packet cache dump from thread follows
+;
+!&gd{,z=cp-m1iy4(r+a$q~e]2t_jvl/9%.test0-recursive.qifanzhang.com. 60 SPF  ; tag 0 udp

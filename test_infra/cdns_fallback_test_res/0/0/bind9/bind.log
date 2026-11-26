@@ -1,0 +1,12 @@
+08-Nov-2026 18:47:27.597 zoneload: info: managed-keys-zone: loaded serial 0
+08-Nov-2026 18:47:27.597 zoneload: info: zone 0.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:27.599 zoneload: info: zone 255.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:27.600 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:47:27.600 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:47:27.600 zoneload: info: zone 127.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:47:27.600 general: notice: all zones loaded
+08-Nov-2026 18:47:27.600 general: notice: running
+08-Nov-2026 18:47:33.414 queries: info: client @0x7eab300477b0 172.22.101.0#11000 (?\)pb1v{ghw3le=i\(9\$s>[u!my#.test0.qifanzhang.com): query: ?\)pb1v{ghw3le=i\(9\$s>[u!my#.test0.qifanzhang.com IN SPF - (172.22.1.0)
+08-Nov-2026 18:47:33.568 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:47:33.568 general: info: dumpdb started
+08-Nov-2026 18:47:33.577 general: info: dumpdb complete

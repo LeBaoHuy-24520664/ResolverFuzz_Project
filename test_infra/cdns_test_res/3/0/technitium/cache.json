@@ -1,0 +1,1 @@
+{"test3.qifanzhang.com": [{"name": "test3.qifanzhang.com", "type": "SOA", "ttl": "60 (1 min)", "rData": {"dataType": "DnsSpecialCacheRecordData", "data": "FailureCache: ServerFailure; NetworkError: 172.22.201.3 returned RCODE=ServerFailure for test3.qifanzhang.com. SOA IN"}, "dnssecStatus": "Unknown", "lastUsedOn": "2026-11-08T18:44:41.2993837Z"}]}

@@ -1,0 +1,34 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => id: '31954' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65536.01]   => connecting to: '172.22.201.2#00053'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65537.01]   => id: '26975' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker] => connected to '172.22.201.2#00053'
+[io    ] => connection to '172.22.201.2#00053' closed by peer (end of file)
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65537.02]   => id: '06816' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker][65537.02]   => connecting to: '172.22.201.2#00053'
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65536.02]   => id: '59787' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'tcp'
+[worker] => connection to '172.22.201.2#00053' failed (connection refused), flagged as 'bad'
+[select][65537.02]   => id: '06816' noting selection error: '.'@'172.22.201.2#00053' zone cut: '.' error: 3 TCP_CONNECT_FAILED
+[iterat][65537.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[iterat][65537.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65537.04]   AD: request NOT classified as SECURE
+[resolv][65537.04]   finished in state: 8, queries: 1, mempool: 81952 B
+[timesk] cannot resolve '.' NS
+[iterat][65536.02]   '.' type 'NS' new uid was assigned .03, parent uid .00
+[iterat][65536.03]   '.' type 'NS' new uid was assigned .04, parent uid .00
+[resolv][65536.04]   AD: request NOT classified as SECURE
+[resolv][65536.04]   finished in state: 8, queries: 1, mempool: 81952 B
+[primin] cannot resolve '.' NS, next priming query in 10 seconds
+[plan  ][00000.00] plan 'p\|x\)\'\@\:_5\}/4m\+\~y78ie\=f\[o\\nc\{\,*0\(ba\%\<\>u2\!\`q9vj-\"sd\?\035\]rg6w\;3z.test2-recursive.qifanzhang.com.' type 'NS' uid [01078.00]
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[iterat][01078.00]   'p\|x\)\'\@\:_5\}/4m\+\~y78ie\=f\[o\\nc\{\,*0\(ba\%\<\>u2\!\`q9vj-\"sd\?\035\]rg6w\;3z.test2-recursive.qifanzhang.com.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][01078.01]   => id: '46330' querying: '.'@'172.22.201.2#00053' zone cut: '.' qname: 'p\|X\)\'\@\:_5\}/4m\+\~y78iE\=f\[O\\nC\{\,*0\(bA\%\<\>u2\!\`q9vj-\"sd\?\035\]rg6W\;3Z.TEST2-RECuRsIvE.qIfanZhAng.COm.' qtype: 'NS' proto: 'tcp'
+[worker][01078.01]   => connecting to: '172.22.201.2#00053'
+[worker] => connected to '172.22.201.2#00053'

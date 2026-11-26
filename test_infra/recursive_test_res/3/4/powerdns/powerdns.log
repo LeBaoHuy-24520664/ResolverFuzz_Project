@@ -1,0 +1,789 @@
+Nov 08 18:52:30 PowerDNS Recursor 4.7.0 (C) 2001-2022 PowerDNS.COM BV
+Nov 08 18:52:30 Using 64-bits mode. Built using gcc 11.2.0 on Jul  1 2022 06:27:27 by root@b8a818f29092.
+Nov 08 18:52:30 PowerDNS comes with ABSOLUTELY NO WARRANTY. This is free software, and you are welcome to redistribute it according to the terms of the GPL version 2.
+Nov 08 18:52:30 Enabling IPv4 transport for outgoing queries
+Nov 08 18:52:30 NOT using IPv6 for outgoing queries - add an IPv6 address (like '::') to query-local-address to enable
+Nov 08 18:52:30 allow-from: 172.0.0.0/8
+Nov 08 18:52:30 Will not send queries to: ::1/128, 0.0.0.0, ::
+Nov 08 18:52:30 Inserting rfc 1918 private space zones
+Nov 08 18:52:30 Aggressive NSEC/NSEC3 caching is enabled but DNSSEC validation is not set to 'validate', 'log-fail' or 'process', ignoring
+Nov 08 18:52:30 Listening for UDP queries on 0.0.0.0:53
+Nov 08 18:52:30 Enabled TCP data-ready filter for (slight) DoS protection
+Nov 08 18:52:30 Listening for TCP queries on 0.0.0.0:53
+Nov 08 18:52:30 Raised soft limit on number of filedescriptors to 2173 to match max-mthreads and threads settings
+Nov 08 18:52:30 Operating with single distributor/worker thread
+Nov 08 18:52:30 Done priming cache with root hints
+Nov 08 18:52:30 Enabled 'epoll' multiplexer
+Nov 08 18:52:30 Received rec_control command 'wipe-cache $' via controlsocket
+Nov 08 18:52:30 : got TA for '.'
+Nov 08 18:52:30  QM .|NS child=(empty): doResolve
+Nov 08 18:52:30  .: Wants NO DNSSEC processing, auth data in query for NS
+Nov 08 18:52:30  QM .|NS child=(empty): Step0 Not cached
+Nov 08 18:52:30  .: Checking if we have NS in cache for '.'
+Nov 08 18:52:30  .: no valid/useful NS in cache for '.'
+Nov 08 18:52:30  .: reprimed the root
+Nov 08 18:52:30  .: Checking if we have NS in cache for '.'
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:52:30  QM .|NS child=(empty): Step1 Ancestor from cache is .
+Nov 08 18:52:30  QM .|NS child=.: Step2 New child
+Nov 08 18:52:30  QM .|NS child=.: Step3 Going to do final resolve
+Nov 08 18:52:30  .: Wants NO DNSSEC processing, auth data in query for NS
+Nov 08 18:52:30  .: No cache hit for '.|NS', trying to find an appropriate NS record
+Nov 08 18:52:30  .: Checking if we have NS in cache for '.'
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:52:30  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:52:30  .: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:52:30  .: Cache consultations done, have 13 NS to contact
+Nov 08 18:52:30  .: Nameservers: h.root-servers.net(0.00ms), d.root-servers.net(0.00ms), b.root-servers.net(0.00ms), 
+Nov 08 18:52:30  .:              g.root-servers.net(0.00ms), i.root-servers.net(0.00ms), m.root-servers.net(0.00ms), 
+Nov 08 18:52:30  .:              k.root-servers.net(0.00ms), j.root-servers.net(0.00ms), c.root-servers.net(0.00ms), 
+Nov 08 18:52:30  .:              f.root-servers.net(0.00ms), a.root-servers.net(0.00ms), l.root-servers.net(0.00ms), 
+Nov 08 18:52:30  .:              e.root-servers.net(0.00ms)
+Nov 08 18:52:30  .: Trying to resolve NS 'h.root-servers.net' (1/13)
+Nov 08 18:52:30  Nameserver h.root-servers.net IPs: 198.97.190.53(0.00ms)
+Nov 08 18:52:30  .: Resolved '.' NS h.root-servers.net to: 198.97.190.53
+Nov 08 18:52:30  .: Trying IP 198.97.190.53:53, asking '.|NS'
+Nov 08 18:52:30  .: Got 40 answers from h.root-servers.net (198.97.190.53), rcode=0 (No Error), aa=1, in 48ms
+Nov 08 18:52:30  .: accept answer '.|NS|a.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|b.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|c.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|d.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|e.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|f.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|g.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|h.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|i.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|j.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|k.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|l.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer '.|NS|m.root-servers.net.' from '.' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  .: accept answer 'a.root-servers.net|A|198.41.0.4' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'b.root-servers.net|A|170.247.170.2' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'c.root-servers.net|A|192.33.4.12' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'd.root-servers.net|A|199.7.91.13' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'e.root-servers.net|A|192.203.230.10' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'f.root-servers.net|A|192.5.5.241' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'g.root-servers.net|A|192.112.36.4' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'h.root-servers.net|A|198.97.190.53' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'i.root-servers.net|A|192.36.148.17' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'j.root-servers.net|A|192.58.128.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'k.root-servers.net|A|193.0.14.129' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'l.root-servers.net|A|199.7.83.42' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'm.root-servers.net|A|202.12.27.33' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'a.root-servers.net|AAAA|2001:503:ba3e::2:30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'b.root-servers.net|AAAA|2801:1b8:10::b' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'c.root-servers.net|AAAA|2001:500:2::c' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'd.root-servers.net|AAAA|2001:500:2d::d' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'e.root-servers.net|AAAA|2001:500:a8::e' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'f.root-servers.net|AAAA|2001:500:2f::f' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'g.root-servers.net|AAAA|2001:500:12::d0d' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'h.root-servers.net|AAAA|2001:500:1::53' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'i.root-servers.net|AAAA|2001:7fe::53' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'j.root-servers.net|AAAA|2001:503:c27::2:30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'k.root-servers.net|AAAA|2001:7fd::1' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'l.root-servers.net|AAAA|2001:500:9f::42' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: accept answer 'm.root-servers.net|AAAA|2001:dc3::35' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  .: OPT answer '.' from '.' nameservers
+Nov 08 18:52:30  .: determining status after receiving this packet
+Nov 08 18:52:30  .: answer is in: resolved to 'a.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'b.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'c.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'd.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'e.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'f.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'g.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'h.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'i.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'j.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'k.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'l.root-servers.net.|NS'
+Nov 08 18:52:30  .: answer is in: resolved to 'm.root-servers.net.|NS'
+Nov 08 18:52:30  .: status=got results, this level of recursion done
+Nov 08 18:52:30  .: validation status is Indeterminate
+Nov 08 18:52:30  QM .|NS child=.: Step3 Final resolve: No Error/13
+Nov 08 18:52:30 Refreshed . records
+Nov 08 18:52:30 : no TA found for 'net' among 1
+Nov 08 18:52:30 : got TA for '.'
+Nov 08 18:52:30  QM net.|NS child=(empty): doResolve
+Nov 08 18:52:30  net: Wants NO DNSSEC processing, auth data in query for NS
+Nov 08 18:52:30  net: Recursion not requested for 'net|NS', peeking at auth/forward zones
+Nov 08 18:52:30  QM net.|NS child=(empty): Step0 Not cached
+Nov 08 18:52:30  net: Checking if we have NS in cache for 'net'
+Nov 08 18:52:30  net: no valid/useful NS in cache for 'net'
+Nov 08 18:52:30  net: Checking if we have NS in cache for '.'
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:52:30  QM net.|NS child=(empty): Step1 Ancestor from cache is .
+Nov 08 18:52:30  QM net.|NS child=net: Step2 New child
+Nov 08 18:52:30  QM net.|NS child=net: Step3 Going to do final resolve
+Nov 08 18:52:30  net: Wants NO DNSSEC processing, auth data in query for NS
+Nov 08 18:52:30  net: No cache hit for 'net|NS', trying to find an appropriate NS record
+Nov 08 18:52:30  net: Checking if we have NS in cache for 'net'
+Nov 08 18:52:30  net: no valid/useful NS in cache for 'net'
+Nov 08 18:52:30  net: Checking if we have NS in cache for '.'
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:52:30  net: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30  net: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:52:30  net: Cache consultations done, have 13 NS to contact
+Nov 08 18:52:30  net.: Nameservers: k.root-servers.net(0.00ms), g.root-servers.net(0.00ms), c.root-servers.net(0.00ms), 
+Nov 08 18:52:30  net.:              a.root-servers.net(0.00ms), f.root-servers.net(0.00ms), i.root-servers.net(0.00ms), 
+Nov 08 18:52:30  net.:              m.root-servers.net(0.00ms), d.root-servers.net(0.00ms), j.root-servers.net(0.00ms), 
+Nov 08 18:52:30  net.:              b.root-servers.net(0.00ms), e.root-servers.net(0.00ms), l.root-servers.net(0.00ms), 
+Nov 08 18:52:30  net.:              h.root-servers.net(48.65ms)
+Nov 08 18:52:30  net: Trying to resolve NS 'k.root-servers.net' (1/13)
+Nov 08 18:52:30  Nameserver k.root-servers.net IPs: 193.0.14.129(0.00ms)
+Nov 08 18:52:30  net: Resolved '.' NS k.root-servers.net to: 193.0.14.129
+Nov 08 18:52:30  net: Trying IP 193.0.14.129:53, asking 'net|NS'
+Nov 08 18:52:30  net: Got 40 answers from k.root-servers.net (193.0.14.129), rcode=0 (No Error), aa=0, in 9ms
+Nov 08 18:52:30  net: accept answer 'net|NS|a.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|b.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|c.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|d.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|e.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|f.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|g.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|h.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|i.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|j.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|k.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|l.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|m.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30  net: accept answer 'a.gtld-servers.net|A|192.5.6.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'a.gtld-servers.net|AAAA|2001:503:a83e::2:30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'b.gtld-servers.net|A|192.33.14.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'b.gtld-servers.net|AAAA|2001:503:231d::2:30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'c.gtld-servers.net|A|192.26.92.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'c.gtld-servers.net|AAAA|2001:503:83eb::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'd.gtld-servers.net|A|192.31.80.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'd.gtld-servers.net|AAAA|2001:500:856e::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'e.gtld-servers.net|A|192.12.94.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'e.gtld-servers.net|AAAA|2001:502:1ca1::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'f.gtld-servers.net|A|192.35.51.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'f.gtld-servers.net|AAAA|2001:503:d414::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'g.gtld-servers.net|A|192.42.93.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'g.gtld-servers.net|AAAA|2001:503:eea3::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'h.gtld-servers.net|A|192.54.112.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'h.gtld-servers.net|AAAA|2001:502:8cc::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'i.gtld-servers.net|A|192.43.172.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'i.gtld-servers.net|AAAA|2001:503:39c1::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'j.gtld-servers.net|A|192.48.79.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'j.gtld-servers.net|AAAA|2001:502:7094::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'k.gtld-servers.net|A|192.52.178.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'k.gtld-servers.net|AAAA|2001:503:d2d::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'l.gtld-servers.net|A|192.41.162.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'l.gtld-servers.net|AAAA|2001:500:d937::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'm.gtld-servers.net|A|192.55.83.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'm.gtld-servers.net|AAAA|2001:501:b1f9::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: OPT answer '.' from '.' nameservers
+Nov 08 18:52:30  net: determining status after receiving this packet
+Nov 08 18:52:30  net: got NS record 'net' -> 'a.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'b.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'c.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'd.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'e.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'f.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'g.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'h.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'i.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'j.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'k.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'l.gtld-servers.net.'
+Nov 08 18:52:30  net: got NS record 'net' -> 'm.gtld-servers.net.'
+Nov 08 18:52:30  net: status=did not resolve, got 13 NS, looping to them
+Nov 08 18:52:30  net.: Nameservers: e.gtld-servers.net(0.00ms), g.gtld-servers.net(0.00ms), l.gtld-servers.net(0.00ms), 
+Nov 08 18:52:30  net.:              m.gtld-servers.net(0.00ms), a.gtld-servers.net(0.00ms), j.gtld-servers.net(0.00ms), 
+Nov 08 18:52:30  net.:              b.gtld-servers.net(0.00ms), f.gtld-servers.net(0.00ms), c.gtld-servers.net(0.00ms), 
+Nov 08 18:52:30  net.:              k.gtld-servers.net(0.00ms), i.gtld-servers.net(0.00ms), d.gtld-servers.net(0.00ms), 
+Nov 08 18:52:30  net.:              h.gtld-servers.net(0.00ms)
+Nov 08 18:52:30  net: Trying to resolve NS 'e.gtld-servers.net' (1/13)
+Nov 08 18:52:30  Nameserver e.gtld-servers.net IPs: 192.12.94.30(0.00ms)
+Nov 08 18:52:30  net: Resolved 'net' NS e.gtld-servers.net to: 192.12.94.30
+Nov 08 18:52:30  net: Trying IP 192.12.94.30:53, asking 'net|NS'
+Nov 08 18:52:30  net: Got 40 answers from e.gtld-servers.net (192.12.94.30), rcode=0 (No Error), aa=1, in 50ms
+Nov 08 18:52:30  net: accept answer 'net|NS|k.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|j.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|d.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|a.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|i.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|g.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|m.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|b.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|l.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|c.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|e.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|h.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'net|NS|f.gtld-servers.net.' from 'net' nameservers? ttl=86400, place=1 YES!
+Nov 08 18:52:30  net: accept answer 'k.gtld-servers.net|A|192.52.178.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'k.gtld-servers.net|AAAA|2001:503:d2d::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'j.gtld-servers.net|A|192.48.79.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'j.gtld-servers.net|AAAA|2001:502:7094::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'd.gtld-servers.net|A|192.31.80.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'd.gtld-servers.net|AAAA|2001:500:856e::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'a.gtld-servers.net|A|192.5.6.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'a.gtld-servers.net|AAAA|2001:503:a83e::2:30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'i.gtld-servers.net|A|192.43.172.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'i.gtld-servers.net|AAAA|2001:503:39c1::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'g.gtld-servers.net|A|192.42.93.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'g.gtld-servers.net|AAAA|2001:503:eea3::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'm.gtld-servers.net|A|192.55.83.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'm.gtld-servers.net|AAAA|2001:501:b1f9::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'b.gtld-servers.net|A|192.33.14.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'b.gtld-servers.net|AAAA|2001:503:231d::2:30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'l.gtld-servers.net|A|192.41.162.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'l.gtld-servers.net|AAAA|2001:500:d937::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'c.gtld-servers.net|A|192.26.92.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'c.gtld-servers.net|AAAA|2001:503:83eb::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'e.gtld-servers.net|A|192.12.94.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'e.gtld-servers.net|AAAA|2001:502:1ca1::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'h.gtld-servers.net|A|192.54.112.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'h.gtld-servers.net|AAAA|2001:502:8cc::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'f.gtld-servers.net|A|192.35.51.30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: accept answer 'f.gtld-servers.net|AAAA|2001:503:d414::30' from 'net' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30  net: OPT answer '.' from 'net' nameservers
+Nov 08 18:52:30  net: determining status after receiving this packet
+Nov 08 18:52:30  net: answer is in: resolved to 'k.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'j.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'd.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'a.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'i.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'g.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'm.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'b.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'l.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'c.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'e.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'h.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: answer is in: resolved to 'f.gtld-servers.net.|NS'
+Nov 08 18:52:30  net: status=got results, this level of recursion done
+Nov 08 18:52:30  net: validation status is Indeterminate
+Nov 08 18:52:30  QM net.|NS child=net: Step3 Final resolve: No Error/13
+Nov 08 18:52:30 : no TA found for 'recursor-4.7.0.security-status.secpoll.powerdns.com' among 1
+Nov 08 18:52:30 : no TA found for '7.0.security-status.secpoll.powerdns.com' among 1
+Nov 08 18:52:30 : no TA found for '0.security-status.secpoll.powerdns.com' among 1
+Nov 08 18:52:30 : no TA found for 'security-status.secpoll.powerdns.com' among 1
+Nov 08 18:52:30 : no TA found for 'secpoll.powerdns.com' among 1
+Nov 08 18:52:30 : no TA found for 'powerdns.com' among 1
+Nov 08 18:52:30 : no TA found for 'com' among 1
+Nov 08 18:52:30 : got TA for '.'
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=(empty): doResolve
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for TXT
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Recursion not requested for 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT', peeking at auth/forward zones
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=(empty): Step0 Not cached
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '.'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=(empty): Step1 Ancestor from cache is .
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step2 New child
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step4 Resolve A for child
+Nov 08 18:52:30 com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:52:30 com: No cache hit for 'com|A', trying to find an appropriate NS record
+Nov 08 18:52:30 com: Checking if we have NS in cache for 'com'
+Nov 08 18:52:30 com: no valid/useful NS in cache for 'com'
+Nov 08 18:52:30 com: Checking if we have NS in cache for '.'
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:52:30 com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 com: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:52:30 com: Cache consultations done, have 13 NS to contact
+Nov 08 18:52:30 com.: Nameservers: g.root-servers.net(0.00ms), j.root-servers.net(0.00ms), c.root-servers.net(0.00ms), 
+Nov 08 18:52:30 com.:              b.root-servers.net(0.00ms), m.root-servers.net(0.00ms), d.root-servers.net(0.00ms), 
+Nov 08 18:52:30 com.:              f.root-servers.net(0.00ms), l.root-servers.net(0.00ms), a.root-servers.net(0.00ms), 
+Nov 08 18:52:30 com.:              i.root-servers.net(0.00ms), e.root-servers.net(0.00ms), k.root-servers.net(9.38ms), 
+Nov 08 18:52:30 com.:              h.root-servers.net(48.60ms)
+Nov 08 18:52:30 com: Trying to resolve NS 'g.root-servers.net' (1/13)
+Nov 08 18:52:30 Nameserver g.root-servers.net IPs: 192.112.36.4(0.00ms)
+Nov 08 18:52:30 com: Resolved '.' NS g.root-servers.net to: 192.112.36.4
+Nov 08 18:52:30 com: Trying IP 192.112.36.4:53, asking 'com|A'
+Nov 08 18:52:30 com: Got 40 answers from g.root-servers.net (192.112.36.4), rcode=0 (No Error), aa=0, in 104ms
+Nov 08 18:52:30 com: accept answer 'com|NS|g.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|a.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|k.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|i.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|j.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|b.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|d.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|m.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|f.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|c.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|h.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|e.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'com|NS|l.gtld-servers.net.' from '.' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 com: accept answer 'm.gtld-servers.net|A|192.55.83.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'l.gtld-servers.net|A|192.41.162.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'k.gtld-servers.net|A|192.52.178.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'j.gtld-servers.net|A|192.48.79.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'i.gtld-servers.net|A|192.43.172.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'h.gtld-servers.net|A|192.54.112.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'g.gtld-servers.net|A|192.42.93.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'f.gtld-servers.net|A|192.35.51.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'e.gtld-servers.net|A|192.12.94.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'd.gtld-servers.net|A|192.31.80.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'c.gtld-servers.net|A|192.26.92.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'b.gtld-servers.net|A|192.33.14.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'a.gtld-servers.net|A|192.5.6.30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'm.gtld-servers.net|AAAA|2001:501:b1f9::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'l.gtld-servers.net|AAAA|2001:500:d937::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'k.gtld-servers.net|AAAA|2001:503:d2d::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'j.gtld-servers.net|AAAA|2001:502:7094::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'i.gtld-servers.net|AAAA|2001:503:39c1::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'h.gtld-servers.net|AAAA|2001:502:8cc::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'g.gtld-servers.net|AAAA|2001:503:eea3::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'f.gtld-servers.net|AAAA|2001:503:d414::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'e.gtld-servers.net|AAAA|2001:502:1ca1::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'd.gtld-servers.net|AAAA|2001:500:856e::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'c.gtld-servers.net|AAAA|2001:503:83eb::30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'b.gtld-servers.net|AAAA|2001:503:231d::2:30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: accept answer 'a.gtld-servers.net|AAAA|2001:503:a83e::2:30' from '.' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 com: OPT answer '.' from '.' nameservers
+Nov 08 18:52:30 com: determining status after receiving this packet
+Nov 08 18:52:30 com: got NS record 'com' -> 'g.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'a.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'k.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'i.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'j.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'b.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'd.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'm.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'f.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'c.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'h.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'e.gtld-servers.net.'
+Nov 08 18:52:30 com: got NS record 'com' -> 'l.gtld-servers.net.'
+Nov 08 18:52:30 com: status=did not resolve, got 13 NS, looping to them
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step4 Resolve A result is No Error/0/2
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Delegation seen, continue at step 1
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'g.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'a.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'k.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'i.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'j.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'b.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'd.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'm.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'f.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'c.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'h.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'e.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'l.gtld-servers.net'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: We have NS in cache for 'com' (flawedNSSet=0)
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step1 Ancestor from cache is com
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=powerdns.com: Step2 New child
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=powerdns.com: Step4 Resolve A for child
+Nov 08 18:52:30 powerdns.com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:52:30 powerdns.com: No cache hit for 'powerdns.com|A', trying to find an appropriate NS record
+Nov 08 18:52:30 powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:52:30 powerdns.com: no valid/useful NS in cache for 'powerdns.com'
+Nov 08 18:52:30 powerdns.com: Checking if we have NS in cache for 'com'
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'g.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'a.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'k.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'i.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'j.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'b.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'd.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'm.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'f.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'c.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'h.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'e.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: NS (with ip, or non-glue) in cache for 'com' -> 'l.gtld-servers.net'
+Nov 08 18:52:30 powerdns.com: within bailiwick: 0, not in cache / did not look at cache
+Nov 08 18:52:30 powerdns.com: We have NS in cache for 'com' (flawedNSSet=0)
+Nov 08 18:52:30 powerdns.com: Cache consultations done, have 13 NS to contact
+Nov 08 18:52:30 powerdns.com.: Nameservers: b.gtld-servers.net(0.00ms), m.gtld-servers.net(0.00ms), k.gtld-servers.net(0.00ms), 
+Nov 08 18:52:30 powerdns.com.:              c.gtld-servers.net(0.00ms), l.gtld-servers.net(0.00ms), d.gtld-servers.net(0.00ms), 
+Nov 08 18:52:30 powerdns.com.:              i.gtld-servers.net(0.00ms), g.gtld-servers.net(0.00ms), a.gtld-servers.net(0.00ms), 
+Nov 08 18:52:30 powerdns.com.:              j.gtld-servers.net(0.00ms), h.gtld-servers.net(0.00ms), f.gtld-servers.net(0.00ms), 
+Nov 08 18:52:30 powerdns.com.:              e.gtld-servers.net(50.78ms)
+Nov 08 18:52:30 powerdns.com: Trying to resolve NS 'b.gtld-servers.net' (1/13)
+Nov 08 18:52:30 Nameserver b.gtld-servers.net IPs: 192.33.14.30(0.00ms)
+Nov 08 18:52:30 powerdns.com: Resolved 'com' NS b.gtld-servers.net to: 192.33.14.30
+Nov 08 18:52:30 powerdns.com: Trying IP 192.33.14.30:53, asking 'powerdns.com|A'
+Nov 08 18:52:30 powerdns.com: Got 7 answers from b.gtld-servers.net (192.33.14.30), rcode=0 (No Error), aa=0, in 52ms
+Nov 08 18:52:30 powerdns.com: accept answer 'powerdns.com|NS|pdns-public-ns1.powerdns.com.' from 'com' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 powerdns.com: accept answer 'powerdns.com|NS|pdns-public-ns2.powerdns.com.' from 'com' nameservers? ttl=86400, place=2 YES!
+Nov 08 18:52:30 powerdns.com: accept answer 'pdns-public-ns1.powerdns.com|A|188.166.104.87' from 'com' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 powerdns.com: accept answer 'pdns-public-ns1.powerdns.com|AAAA|2a03:b0c0:2:d0::4af:b001' from 'com' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 powerdns.com: accept answer 'pdns-public-ns2.powerdns.com|AAAA|2604:a880:1:20::132:5001' from 'com' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 powerdns.com: accept answer 'pdns-public-ns2.powerdns.com|A|45.55.10.200' from 'com' nameservers? ttl=86400, place=3 YES!
+Nov 08 18:52:30 powerdns.com: OPT answer '.' from 'com' nameservers
+Nov 08 18:52:30 powerdns.com: determining status after receiving this packet
+Nov 08 18:52:30 powerdns.com: got NS record 'powerdns.com' -> 'pdns-public-ns1.powerdns.com.'
+Nov 08 18:52:30 powerdns.com: got NS record 'powerdns.com' -> 'pdns-public-ns2.powerdns.com.'
+Nov 08 18:52:30 powerdns.com: status=did not resolve, got 2 NS, looping to them
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=powerdns.com: Step4 Resolve A result is No Error/0/2
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=powerdns.com: Delegation seen, continue at step 1
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns1.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns2.powerdns.com'
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 recursor-4.7.0.security-status.secpoll.powerdns.com: We have NS in cache for 'powerdns.com' (flawedNSSet=0)
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=powerdns.com: Step1 Ancestor from cache is powerdns.com
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=secpoll.powerdns.com: Step2 New child
+Nov 08 18:52:30 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=secpoll.powerdns.com: Step4 Resolve A for child
+Nov 08 18:52:30 secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:52:30 secpoll.powerdns.com: No cache hit for 'secpoll.powerdns.com|A', trying to find an appropriate NS record
+Nov 08 18:52:30 secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:30 secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:30 secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:52:30 secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns1.powerdns.com'
+Nov 08 18:52:30 secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns2.powerdns.com'
+Nov 08 18:52:30 secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86400
+Nov 08 18:52:30 secpoll.powerdns.com: We have NS in cache for 'powerdns.com' (flawedNSSet=0)
+Nov 08 18:52:30 secpoll.powerdns.com: Cache consultations done, have 2 NS to contact
+Nov 08 18:52:30 secpoll.powerdns.com.: Nameservers: pdns-public-ns2.powerdns.com(0.00ms), pdns-public-ns1.powerdns.com(0.00ms)
+Nov 08 18:52:30 secpoll.powerdns.com: Trying to resolve NS 'pdns-public-ns2.powerdns.com' (1/2)
+Nov 08 18:52:30 Nameserver pdns-public-ns2.powerdns.com IPs: 45.55.10.200(0.00ms)
+Nov 08 18:52:30 secpoll.powerdns.com: Resolved 'powerdns.com' NS pdns-public-ns2.powerdns.com to: 45.55.10.200
+Nov 08 18:52:30 secpoll.powerdns.com: Trying IP 45.55.10.200:53, asking 'secpoll.powerdns.com|A'
+Nov 08 18:52:31 secpoll.powerdns.com: Got 2 answers from pdns-public-ns2.powerdns.com (45.55.10.200), rcode=0 (No Error), aa=1, in 205ms
+Nov 08 18:52:31 secpoll.powerdns.com: accept answer 'secpoll.powerdns.com|SOA|pdns-public-ns1.powerdns.com. peter\.van\.dijk.powerdns.com. 2026110501 10800 3600 604800 10800' from 'powerdns.com' nameservers? ttl=10800, place=2 YES!
+Nov 08 18:52:31 secpoll.powerdns.com: OPT answer '.' from 'powerdns.com' nameservers
+Nov 08 18:52:31 secpoll.powerdns.com: determining status after receiving this packet
+Nov 08 18:52:31 secpoll.powerdns.com: got negative caching indication for 'secpoll.powerdns.com|A'
+Nov 08 18:52:31 validation state was Indeterminate, state update is Indeterminate, validation state is now Indeterminate
+Nov 08 18:52:31 secpoll.powerdns.com: status=noerror, other types may exist, but we are done (have negative SOA) (have aa bit) 
+Nov 08 18:52:31 validation state was Indeterminate, state update is Indeterminate, validation state is now Indeterminate
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=secpoll.powerdns.com: Step4 Resolve A result is No Error/1/1
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=security-status.secpoll.powerdns.com: Step2 New child
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=security-status.secpoll.powerdns.com: Step4 Resolve A for child
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: No cache hit for 'security-status.secpoll.powerdns.com|A', trying to find an appropriate NS record
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns1.powerdns.com'
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86399
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns2.powerdns.com'
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86399
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: We have NS in cache for 'powerdns.com' (flawedNSSet=0)
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: Cache consultations done, have 2 NS to contact
+Nov 08 18:52:31 security-status.secpoll.powerdns.com.: Nameservers: pdns-public-ns1.powerdns.com(0.00ms), pdns-public-ns2.powerdns.com(204.70ms)
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: Trying to resolve NS 'pdns-public-ns1.powerdns.com' (1/2)
+Nov 08 18:52:31 Nameserver pdns-public-ns1.powerdns.com IPs: 188.166.104.87(0.00ms)
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: Resolved 'powerdns.com' NS pdns-public-ns1.powerdns.com to: 188.166.104.87
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: Trying IP 188.166.104.87:53, asking 'security-status.secpoll.powerdns.com|A'
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: Got 2 answers from pdns-public-ns1.powerdns.com (188.166.104.87), rcode=0 (No Error), aa=1, in 178ms
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: accept answer 'secpoll.powerdns.com|SOA|pdns-public-ns1.powerdns.com. peter\.van\.dijk.powerdns.com. 2026110501 10800 3600 604800 10800' from 'powerdns.com' nameservers? ttl=10800, place=2 YES!
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: OPT answer '.' from 'powerdns.com' nameservers
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: determining status after receiving this packet
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: got negative caching indication for 'security-status.secpoll.powerdns.com|A'
+Nov 08 18:52:31 validation state was Indeterminate, state update is Indeterminate, validation state is now Indeterminate
+Nov 08 18:52:31 security-status.secpoll.powerdns.com: status=noerror, other types may exist, but we are done (have negative SOA) (have aa bit) 
+Nov 08 18:52:31 validation state was Indeterminate, state update is Indeterminate, validation state is now Indeterminate
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=security-status.secpoll.powerdns.com: Step4 Resolve A result is No Error/1/1
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=0.security-status.secpoll.powerdns.com: Step2 New child
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=0.security-status.secpoll.powerdns.com: Step4 Resolve A for child
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: No cache hit for '0.security-status.secpoll.powerdns.com|A', trying to find an appropriate NS record
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns1.powerdns.com'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86399
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns2.powerdns.com'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86399
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: We have NS in cache for 'powerdns.com' (flawedNSSet=0)
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Cache consultations done, have 2 NS to contact
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com.: Nameservers: pdns-public-ns1.powerdns.com(177.75ms), pdns-public-ns2.powerdns.com(204.09ms)
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Trying to resolve NS 'pdns-public-ns1.powerdns.com' (1/2)
+Nov 08 18:52:31 Nameserver pdns-public-ns1.powerdns.com IPs: 188.166.104.87(177.75ms)
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Resolved 'powerdns.com' NS pdns-public-ns1.powerdns.com to: 188.166.104.87
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Trying IP 188.166.104.87:53, asking '0.security-status.secpoll.powerdns.com|A'
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: Got 2 answers from pdns-public-ns1.powerdns.com (188.166.104.87), rcode=0 (No Error), aa=1, in 179ms
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: accept answer 'secpoll.powerdns.com|SOA|pdns-public-ns1.powerdns.com. peter\.van\.dijk.powerdns.com. 2026110501 10800 3600 604800 10800' from 'powerdns.com' nameservers? ttl=10800, place=2 YES!
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: OPT answer '.' from 'powerdns.com' nameservers
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: determining status after receiving this packet
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: got negative caching indication for '0.security-status.secpoll.powerdns.com|A'
+Nov 08 18:52:31 validation state was Indeterminate, state update is Indeterminate, validation state is now Indeterminate
+Nov 08 18:52:31 0.security-status.secpoll.powerdns.com: status=noerror, other types may exist, but we are done (have negative SOA) (have aa bit) 
+Nov 08 18:52:31 validation state was Indeterminate, state update is Indeterminate, validation state is now Indeterminate
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=0.security-status.secpoll.powerdns.com: Step4 Resolve A result is No Error/1/1
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=7.0.security-status.secpoll.powerdns.com: Step2 New child
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=7.0.security-status.secpoll.powerdns.com: Step4 Resolve A for child
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: No cache hit for '7.0.security-status.secpoll.powerdns.com|A', trying to find an appropriate NS record
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns1.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86399
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns2.powerdns.com'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86399
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: We have NS in cache for 'powerdns.com' (flawedNSSet=0)
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Cache consultations done, have 2 NS to contact
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com.: Nameservers: pdns-public-ns1.powerdns.com(178.08ms), pdns-public-ns2.powerdns.com(203.48ms)
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Trying to resolve NS 'pdns-public-ns1.powerdns.com' (1/2)
+Nov 08 18:52:31 Nameserver pdns-public-ns1.powerdns.com IPs: 188.166.104.87(178.08ms)
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Resolved 'powerdns.com' NS pdns-public-ns1.powerdns.com to: 188.166.104.87
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Trying IP 188.166.104.87:53, asking '7.0.security-status.secpoll.powerdns.com|A'
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: Got 2 answers from pdns-public-ns1.powerdns.com (188.166.104.87), rcode=0 (No Error), aa=1, in 175ms
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: accept answer 'secpoll.powerdns.com|SOA|pdns-public-ns1.powerdns.com. peter\.van\.dijk.powerdns.com. 2026110501 10800 3600 604800 10800' from 'powerdns.com' nameservers? ttl=10800, place=2 YES!
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: OPT answer '.' from 'powerdns.com' nameservers
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: determining status after receiving this packet
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: got negative caching indication for '7.0.security-status.secpoll.powerdns.com|A'
+Nov 08 18:52:31 validation state was Indeterminate, state update is Indeterminate, validation state is now Indeterminate
+Nov 08 18:52:31 7.0.security-status.secpoll.powerdns.com: status=noerror, other types may exist, but we are done (have negative SOA) (have aa bit) 
+Nov 08 18:52:31 validation state was Indeterminate, state update is Indeterminate, validation state is now Indeterminate
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=7.0.security-status.secpoll.powerdns.com: Step4 Resolve A result is No Error/1/1
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=recursor-4.7.0.security-status.secpoll.powerdns.com: Step2 New child
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=recursor-4.7.0.security-status.secpoll.powerdns.com: Step3 Going to do final resolve
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for TXT
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: No cache hit for 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT', trying to find an appropriate NS record
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns1.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86399
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for 'powerdns.com' -> 'pdns-public-ns2.powerdns.com'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=86399
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: We have NS in cache for 'powerdns.com' (flawedNSSet=0)
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Cache consultations done, have 2 NS to contact
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com.: Nameservers: pdns-public-ns1.powerdns.com(176.32ms), pdns-public-ns2.powerdns.com(202.88ms)
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Trying to resolve NS 'pdns-public-ns1.powerdns.com' (1/2)
+Nov 08 18:52:31 Nameserver pdns-public-ns1.powerdns.com IPs: 188.166.104.87(176.32ms)
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Resolved 'powerdns.com' NS pdns-public-ns1.powerdns.com to: 188.166.104.87
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Trying IP 188.166.104.87:53, asking 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: Got 2 answers from pdns-public-ns1.powerdns.com (188.166.104.87), rcode=0 (No Error), aa=1, in 174ms
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: accept answer 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT|"3 Upgrade now, see https://doc.powerdns.com/recursor/security-advisories/powerdns-advisory-2022-02.html"' from 'powerdns.com' nameservers? ttl=60, place=1 YES!
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: OPT answer '.' from 'powerdns.com' nameservers
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: determining status after receiving this packet
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: answer is in: resolved to '"3 Upgrade now, see https://doc.powerdns.com/recursor/security-advisories/powerdns-advisory-2022-02.html"|TXT'
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: status=got results, this level of recursion done
+Nov 08 18:52:31 recursor-4.7.0.security-status.secpoll.powerdns.com: validation status is Indeterminate
+Nov 08 18:52:31 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=recursor-4.7.0.security-status.secpoll.powerdns.com: Step3 Final resolve: No Error/1
+Nov 08 18:52:31 PowerDNS Security Update Mandatory: Upgrade now, see https://doc.powerdns.com/recursor/security-advisories/powerdns-advisory-2022-02.html
+Nov 08 18:52:36 1 [1/1] question for 'test3-fwd-fallback.qifanzhang.com|RRSIG' from 172.22.101.3:13000
+Nov 08 18:52:36 1 [1/1] answer to non-rd question 'test3-fwd-fallback.qifanzhang.com|RRSIG': 0 answers, 0 additional, took 0 packets, 0 netw ms, 0 tot ms, 0 throttled, 0 timeouts, 0/0 tcp/dot connections, rcode=-1
+Nov 08 18:52:36 Received rec_control command 'dump-cache' via controlsocket

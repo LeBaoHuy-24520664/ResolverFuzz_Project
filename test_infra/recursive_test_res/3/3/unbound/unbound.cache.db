@@ -1,0 +1,100 @@
+START_RRSET_CACHE
+;rrset 86400 1 0 3 0
+c.root-servers.net.	86400	IN	AAAA	2001:500:2::c
+;rrset 86400 1 0 3 0
+m.root-servers.net.	86400	IN	AAAA	2001:dc3::35
+;rrset 86400 1 0 3 0
+k.root-servers.net.	86400	IN	A	193.0.14.129
+;rrset 86400 1 0 3 0
+f.root-servers.net.	86400	IN	AAAA	2001:500:2f::f
+;rrset 86400 1 0 3 0
+j.root-servers.net.	86400	IN	A	192.58.128.30
+;rrset 86400 1 0 3 0
+e.root-servers.net.	86400	IN	A	192.203.230.10
+;rrset 86400 1 0 3 0
+k.root-servers.net.	86400	IN	AAAA	2001:7fd::1
+;rrset 86400 1 0 3 0
+d.root-servers.net.	86400	IN	A	199.7.91.13
+;rrset 86400 1 0 3 0
+h.root-servers.net.	86400	IN	AAAA	2001:500:1::53
+;rrset 86400 1 0 3 0
+h.root-servers.net.	86400	IN	A	198.97.190.53
+;rrset 86400 1 0 3 0
+f.root-servers.net.	86400	IN	A	192.5.5.241
+;rrset 86400 1 0 3 0
+j.root-servers.net.	86400	IN	AAAA	2001:503:c27::2:30
+;rrset 86400 1 0 3 0
+l.root-servers.net.	86400	IN	A	199.7.83.42
+;rrset 86400 1 0 3 0
+a.root-servers.net.	86400	IN	AAAA	2001:503:ba3e::2:30
+;rrset 86400 1 0 3 0
+a.root-servers.net.	86400	IN	A	198.41.0.4
+;rrset 86400 1 0 3 0
+c.root-servers.net.	86400	IN	A	192.33.4.12
+;rrset 86400 1 0 3 0
+g.root-servers.net.	86400	IN	AAAA	2001:500:12::d0d
+;rrset 86400 1 0 3 0
+e.root-servers.net.	86400	IN	AAAA	2001:500:a8::e
+;rrset 86400 1 0 3 0
+m.root-servers.net.	86400	IN	A	202.12.27.33
+;rrset 86400 1 0 3 0
+l.root-servers.net.	86400	IN	AAAA	2001:500:9f::42
+;rrset 86400 13 1 8 0
+.	86400	IN	NS	l.root-servers.net.
+.	86400	IN	NS	j.root-servers.net.
+.	86400	IN	NS	f.root-servers.net.
+.	86400	IN	NS	h.root-servers.net.
+.	86400	IN	NS	d.root-servers.net.
+.	86400	IN	NS	b.root-servers.net.
+.	86400	IN	NS	k.root-servers.net.
+.	86400	IN	NS	i.root-servers.net.
+.	86400	IN	NS	m.root-servers.net.
+.	86400	IN	NS	e.root-servers.net.
+.	86400	IN	NS	g.root-servers.net.
+.	86400	IN	NS	c.root-servers.net.
+.	86400	IN	NS	a.root-servers.net.
+.	86400	IN	RRSIG	NS 8 0 518400 20261121170000 20261108160000 8763 . FCkzV+WWh559fWzQJFlvoo95Y9u7cVXQGctV5i0E/Psjy/zqCb/VhDB0Zyj1CjN3dfNwOdp6iF7ZJxi+kreHLWAIQyeAZTz7nlw2TKisQlsXmMWl7llH0nOc8PkdcMpgFxw8GX2HLgymv8qpyNjdMHWlG96j7/CHfXv9B3Qzngz2i8Tkc1BBHZxMRcnk71hQ7XWZF+wcYk9MGti72MqhcZX272R5b1gqP7bcQmSmGCon2gHYmgZ5VvYInzUc8z7Xl7jhObyCjuUII7LkbOC+qpNgJQ9errgGRDZr33+6n6c2GZ/6gaJYDX0QBi8hZ+wZPhxiSyw5KLDlMqgoBG+YkQ== ;{id = 8763}
+;rrset 86400 1 0 3 0
+g.root-servers.net.	86400	IN	A	192.112.36.4
+;rrset 86400 1 0 3 0
+i.root-servers.net.	86400	IN	AAAA	2001:7fe::53
+;rrset 86400 1 0 3 0
+i.root-servers.net.	86400	IN	A	192.36.148.17
+;rrset 86400 1 0 3 0
+b.root-servers.net.	86400	IN	AAAA	2801:1b8:10::b
+;rrset 86400 1 0 3 0
+b.root-servers.net.	86400	IN	A	170.247.170.2
+;rrset 86400 1 0 3 0
+d.root-servers.net.	86400	IN	AAAA	2001:500:2d::d
+END_RRSET_CACHE
+START_MSG_CACHE
+msg . IN NS 32896 1 86400 0 1 0 26
+. IN NS 0
+l.root-servers.net. IN A 0
+l.root-servers.net. IN AAAA 0
+j.root-servers.net. IN A 0
+j.root-servers.net. IN AAAA 0
+f.root-servers.net. IN A 0
+f.root-servers.net. IN AAAA 0
+h.root-servers.net. IN A 0
+h.root-servers.net. IN AAAA 0
+d.root-servers.net. IN A 0
+d.root-servers.net. IN AAAA 0
+b.root-servers.net. IN A 0
+b.root-servers.net. IN AAAA 0
+k.root-servers.net. IN A 0
+k.root-servers.net. IN AAAA 0
+i.root-servers.net. IN A 0
+i.root-servers.net. IN AAAA 0
+m.root-servers.net. IN A 0
+m.root-servers.net. IN AAAA 0
+e.root-servers.net. IN A 0
+e.root-servers.net. IN AAAA 0
+g.root-servers.net. IN A 0
+g.root-servers.net. IN AAAA 0
+c.root-servers.net. IN A 0
+c.root-servers.net. IN AAAA 0
+a.root-servers.net. IN A 0
+a.root-servers.net. IN AAAA 0
+END_MSG_CACHE
+EOF

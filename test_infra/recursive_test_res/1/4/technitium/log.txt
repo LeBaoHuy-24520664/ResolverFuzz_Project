@@ -1,0 +1,15 @@
+[2026-11-08 18:52:31 UTC] Logging started.
+[2026-11-08 18:52:31 UTC] [172.22.0.1:43810] [admin] All log files were deleted.
+[2026-11-08 18:52:37 UTC] [172.22.101.1:16000] [UDP] QNAME: \`.7;5_.=x8y.[9.pd~\4.i'8o.\72k~.^9fop.w.'p.e.2_p[.m69r;.5?c.~=in.'yd&).5=."i^.!0~}.x.cm.0u.q+z].:m5.^jm.@_|#^.m&qj1.@uw4.c&.p5.<tem].vm_0.yaq1x.w>[.z].!.#la&e.<\+dh.3.zn+!~.".?3.b38.!.8?.test1-recursive.qifanzhang.com; QTYPE: RRSIG; QCLASS: IN; NO RESPONSE FROM SERVER!
+[2026-11-08 18:52:37 UTC] [172.22.101.1:16000] [UDP] DnsServerCore.Dns.Trees.InvalidDomainNameException: Invalid domain name [\`.7;5_.=x8y.[9.pd~\4.i'8o.\72k~.^9fop.w.'p.e.2_p[.m69r;.5?c.~=in.'yd&).5=."i^.!0~}.x.cm.0u.q+z].:m5.^jm.@_|#^.m&qj1.@uw4.c&.p5.<tem].vm_0.yaq1x.w>[.z].!.#la&e.<\+dh.3.zn+!~.".?3.b38.!.8?.test1-recursive.qifanzhang.com]: invalid character [63] was found.
+   at DnsServerCore.Dns.Trees.DomainTree`1.ConvertToByteKey(String domain) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\Trees\DomainTree.cs:line 110
+   at TechnitiumLibrary.ByteTree.ByteTree`2.TryGet(TKey key, TValue& value, Node& currentNode) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.ByteTree\ByteTree.cs:line 89
+   at TechnitiumLibrary.ByteTree.ByteTree`2.TryGet(TKey key, TValue& value) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.ByteTree\ByteTree.cs:line 166
+   at DnsServerCore.Dns.ZoneManagers.AuthZoneManager.GetAuthZoneInfo(String zoneName, Boolean loadHistory) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\ZoneManagers\AuthZoneManager.cs:line 959
+   at DnsServerCore.Dns.DnsServer.ProcessNotifyQueryAsync(DnsDatagram request, IPEndPoint remoteEP, DnsTransportProtocol protocol) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 1218
+   at DnsServerCore.Dns.DnsServer.ProcessQueryAsync(DnsDatagram request, IPEndPoint remoteEP, DnsTransportProtocol protocol, Boolean isRecursionAllowed, Boolean skipDnsAppAuthoritativeRequestHandlers, String tsigAuthenticatedKeyName) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 1206
+   at DnsServerCore.Dns.DnsServer.PreProcessQueryAsync(DnsDatagram request, IPEndPoint remoteEP, DnsTransportProtocol protocol, Boolean isRecursionAllowed) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 1086
+   at DnsServerCore.Dns.DnsServer.ProcessUdpRequestAsync(Socket udpListener, IPEndPoint remoteEP, DnsDatagram request) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 395
+[2026-11-08 18:52:39 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2026-11-08 18:52:42 UTC] [172.22.0.1:48256] [admin] User logged in.
+[2026-11-08 18:52:44 UTC] [172.22.0.1:48284] [admin] User logged in.

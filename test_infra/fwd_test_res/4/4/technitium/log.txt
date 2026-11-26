@@ -1,0 +1,5 @@
+[2026-11-08 18:49:51 UTC] Logging started.
+[2026-11-08 18:49:51 UTC] [172.22.0.1:59016] [admin] All log files were deleted.
+[2026-11-08 18:49:57 UTC] [172.22.101.4:16000] [UDP] QNAME: ]>;+#y/%<.v[+.)j<5#b[.za-&+2t.ik[4;"s,@2):.]8f,.e*\)cgh?0$q.'1vb,7.[7!~}.+dafp$c=o%.`g-i])72e./k3w+a(n.qar`v@4x(.^64[`9{.\r?.}$<,;.*!j8&.i.test4-fwd-only.qifanzhang.com; QTYPE: SPF; QCLASS: IN; RCODE: FormatError; ANSWER: []
+[2026-11-08 18:49:57 UTC] [172.22.0.1:57524] [admin] User logged in.
+[2026-11-08 18:49:59 UTC] [172.22.0.1:57542] [admin] User logged in.

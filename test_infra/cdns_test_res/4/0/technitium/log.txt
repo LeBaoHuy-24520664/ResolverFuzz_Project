@@ -1,0 +1,61 @@
+[2022-12-20 21:09:25 UTC] Logging started.
+[2022-12-20 21:09:25 UTC] DNS Server auth config file was loaded: /etc/technitium/config/auth.config
+[2022-12-20 21:09:25 UTC] DNS Server config file was loaded: /etc/technitium/config/dns.config
+[2022-12-20 21:09:25 UTC] DNS Server successfully loaded zone file: /etc/technitium/config/zones/ntp.org.zone
+[2022-12-20 21:09:25 UTC] DNS Server is loading allowed zone file: /etc/technitium/config/allowed.config
+[2022-12-20 21:09:25 UTC] DNS Server is loading blocked zone file: /etc/technitium/config/blocked.config
+[2022-12-20 21:09:25 UTC] [0.0.0.0:53] [UDP] DNS Server was bound successfully.
+[2022-12-20 21:09:25 UTC] [0.0.0.0:53] [TCP] DNS Server was bound successfully.
+[2022-12-20 21:09:25 UTC] [[::]:53] [UDP] DNS Server was bound successfully.
+[2022-12-20 21:09:25 UTC] [[::]:53] [TCP] DNS Server was bound successfully.
+[2022-12-20 21:09:25 UTC] DHCP Server successfully loaded scope: Default
+[2022-12-20 21:09:25 UTC] DHCP Server successfully loaded scope file: /etc/technitium/config/scopes/Default.scope
+[2022-12-20 21:09:25 UTC] [0.0.0.0:5380] HTTP Web Service was started successfully.
+[2022-12-20 21:09:25 UTC] DNS Server (v10.0.1.0) was started successfully.
+[2022-12-20 21:09:35 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2022-12-20 21:10:15 UTC] DHCP Server successfully unloaded scope: Default
+[2022-12-20 21:10:15 UTC] DNS Server (v10.0.1.0) was stopped successfully.
+[2022-12-20 21:10:15 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2022-12-20 21:10:15 UTC] Logging stopped.
+[2022-12-20 21:10:26 UTC] Logging started.
+[2022-12-20 21:10:26 UTC] DNS Server auth config file was loaded: /etc/technitium/config/auth.config
+[2022-12-20 21:10:26 UTC] DNS Server config file was loaded: /etc/technitium/config/dns.config
+[2022-12-20 21:10:26 UTC] DNS Server successfully loaded zone file: /etc/technitium/config/zones/ntp.org.zone
+[2022-12-20 21:10:26 UTC] DNS Server is loading allowed zone file: /etc/technitium/config/allowed.config
+[2022-12-20 21:10:26 UTC] DNS Server is loading blocked zone file: /etc/technitium/config/blocked.config
+[2022-12-20 21:10:26 UTC] [0.0.0.0:53] [UDP] DNS Server was bound successfully.
+[2022-12-20 21:10:26 UTC] [0.0.0.0:53] [TCP] DNS Server was bound successfully.
+[2022-12-20 21:10:26 UTC] [[::]:53] [UDP] DNS Server was bound successfully.
+[2022-12-20 21:10:26 UTC] [[::]:53] [TCP] DNS Server was bound successfully.
+[2022-12-20 21:10:26 UTC] DHCP Server successfully loaded scope: Default
+[2022-12-20 21:10:26 UTC] DHCP Server successfully loaded scope file: /etc/technitium/config/scopes/Default.scope
+[2022-12-20 21:10:26 UTC] [0.0.0.0:5380] HTTP Web Service was started successfully.
+[2022-12-20 21:10:26 UTC] DNS Server (v10.0.1.0) was started successfully.
+[2022-12-20 21:10:36 UTC] DHCP Server successfully unloaded scope: Default
+[2022-12-20 21:10:36 UTC] DNS Server (v10.0.1.0) was stopped successfully.
+[2022-12-20 21:10:36 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2022-12-20 21:10:36 UTC] Logging stopped.
+
+[2026-11-08 18:44:37 UTC] Logging started.
+[2026-11-08 18:44:37 UTC] DNS Server auth config file was loaded: /etc/technitium/config/auth.config
+[2026-11-08 18:44:37 UTC] DNS Server config file was loaded: /etc/technitium/config/dns.config
+[2026-11-08 18:44:37 UTC] DNS Server successfully loaded zone file: /etc/technitium/config/zones/ntp.org.zone
+[2026-11-08 18:44:37 UTC] DNS Server is loading allowed zone file: /etc/technitium/config/allowed.config
+[2026-11-08 18:44:37 UTC] DNS Server is loading blocked zone file: /etc/technitium/config/blocked.config
+[2026-11-08 18:44:37 UTC] [0.0.0.0:53] [UDP] DNS Server was bound successfully.
+[2026-11-08 18:44:37 UTC] [0.0.0.0:53] [TCP] DNS Server was bound successfully.
+[2026-11-08 18:44:37 UTC] [[::]:53] [UDP] DNS Server was bound successfully.
+[2026-11-08 18:44:37 UTC] [[::]:53] [TCP] DNS Server was bound successfully.
+[2026-11-08 18:44:37 UTC] DHCP Server successfully loaded scope: Default
+[2026-11-08 18:44:37 UTC] DHCP Server successfully loaded scope file: /etc/technitium/config/scopes/Default.scope
+[2026-11-08 18:44:37 UTC] [0.0.0.0:5380] HTTP Web Service was started successfully.
+[2026-11-08 18:44:37 UTC] DNS Server (v10.0.1.0) was started successfully.
+[2026-11-08 18:44:38 UTC] [172.22.0.1:53018] [admin] User logged in.
+[2026-11-08 18:44:38 UTC] DNS Server config file was saved: /etc/technitium/config/dns.config
+[2026-11-08 18:44:38 UTC] [172.22.0.1:53028] [admin] DNS Settings were updated {dnsServerDomain: fb30724916d5; dnsServerLocalEndPoints: ; webServiceLocalAddresses: ; webServiceHttpPort: 5380; webServiceEnableTls: ; webServiceHttpToTlsRedirect: ; webServiceTlsPort: ; webServiceUseSelfSignedTlsCertificate: False; webServiceTlsCertificatePath: ; enableDnsOverHttp: False; enableDnsOverTls: False; enableDnsOverHttps: False; dnsTlsCertificatePath: ; defaultRecordTtl: 3600; preferIPv6: False; enableLogging: ; logQueries: True; useLocalTime: ; logFolder: ; maxLogFileDays: ; recursion: AllowOnlyForPrivateNetworks; randomizeName: ; qnameMinimization: ; serveStale: ; serveStaleTtl: ; cachePrefetchEligibility: ; cachePrefetchTrigger: ; cachePrefetchSampleIntervalInMinutes: ; cachePrefetchSampleEligibilityHitsPerHour: ; proxyType: ; forwarders: ; forwarderProtocol: ; enableBlocking: True; allowTxtBlockingReport: True; blockingType: AnyAddress; blockListUrl: ; blockListUpdateIntervalHours: ;}
+[2026-11-08 18:44:38 UTC] [172.22.0.1:53042] [admin] User logged in.
+[2026-11-08 18:44:38 UTC] [172.22.0.1:53052] [admin] Forwarder zone was created: test4.qifanzhang.com
+[2026-11-08 18:44:38 UTC] Saved zone file for domain: test4.qifanzhang.com
+[2026-11-08 18:44:41 UTC] [172.22.101.4:16000] [UDP] QNAME: -6@9%hzd2k80ragw7s:#+(]f}q_/?e!);*.test4.qifanzhang.com; QTYPE: NS; QCLASS: IN; RCODE: FormatError; ANSWER: []
+[2026-11-08 18:44:41 UTC] [172.22.0.1:53056] [admin] User logged in.
+[2026-11-08 18:44:43 UTC] [172.22.0.1:53066] [admin] User logged in.

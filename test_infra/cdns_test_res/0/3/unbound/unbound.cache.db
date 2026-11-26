@@ -1,0 +1,13 @@
+START_RRSET_CACHE
+;rrset 60 1 0 1 0
+test0.qifanzhang.com.	60	IN	SOA	qifanzhang.com. qifanzhang.com. 0 0 0 0 0
+;rrset 60 2 0 2 0
+sub.test0.qifanzhang.com.	60	IN	TXT	"sub.sub.test0.qifanzhang.com"
+sub.test0.qifanzhang.com.	60	IN	TXT	"sub.test0.qifanzhang.com"
+END_RRSET_CACHE
+START_MSG_CACHE
+msg test0.qifanzhang.com. IN TXT 33664 1 60 0 0 1 1
+sub.test0.qifanzhang.com. IN TXT 0
+test0.qifanzhang.com. IN SOA 0
+END_MSG_CACHE
+EOF

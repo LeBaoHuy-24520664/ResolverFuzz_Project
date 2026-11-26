@@ -1,0 +1,13 @@
+08-Nov-2026 18:49:04.931 zoneload: info: managed-keys-zone: loaded serial 0
+08-Nov-2026 18:49:04.931 zoneload: info: zone 0.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:49:04.931 zoneload: info: zone 127.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:49:04.932 zoneload: info: zone 255.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:49:04.932 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:49:04.932 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:49:04.932 general: notice: all zones loaded
+08-Nov-2026 18:49:04.932 general: notice: running
+08-Nov-2026 18:49:21.254 queries: info: client @0x793f3804c2f0 172.22.101.0#11000 (r_`%a\\.test0-recursive.qifanzhang.com): query: r_`%a\\.test0-recursive.qifanzhang.com IN SOA -C (172.22.1.0)
+08-Nov-2026 18:49:21.255 query-errors: info: client @0x793f3804c2f0 172.22.101.0#11000 (r_`%a\\.test0-recursive.qifanzhang.com): query failed (REFUSED) for r_`%a\\.test0-recursive.qifanzhang.com/IN/SOA at query.c:5577
+08-Nov-2026 18:49:21.458 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:49:21.458 general: info: dumpdb started
+08-Nov-2026 18:49:21.497 general: info: dumpdb complete

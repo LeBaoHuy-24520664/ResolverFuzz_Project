@@ -1,0 +1,70 @@
+[2022-12-20 21:09:25 UTC] Logging started.
+[2022-12-20 21:09:25 UTC] DNS Server auth config file was loaded: /etc/technitium/config/auth.config
+[2022-12-20 21:09:25 UTC] DNS Server config file was loaded: /etc/technitium/config/dns.config
+[2022-12-20 21:09:25 UTC] DNS Server successfully loaded zone file: /etc/technitium/config/zones/ntp.org.zone
+[2022-12-20 21:09:25 UTC] DNS Server is loading allowed zone file: /etc/technitium/config/allowed.config
+[2022-12-20 21:09:25 UTC] DNS Server is loading blocked zone file: /etc/technitium/config/blocked.config
+[2022-12-20 21:09:25 UTC] [0.0.0.0:53] [UDP] DNS Server was bound successfully.
+[2022-12-20 21:09:25 UTC] [0.0.0.0:53] [TCP] DNS Server was bound successfully.
+[2022-12-20 21:09:25 UTC] [[::]:53] [UDP] DNS Server was bound successfully.
+[2022-12-20 21:09:25 UTC] [[::]:53] [TCP] DNS Server was bound successfully.
+[2022-12-20 21:09:25 UTC] DHCP Server successfully loaded scope: Default
+[2022-12-20 21:09:25 UTC] DHCP Server successfully loaded scope file: /etc/technitium/config/scopes/Default.scope
+[2022-12-20 21:09:25 UTC] [0.0.0.0:5380] HTTP Web Service was started successfully.
+[2022-12-20 21:09:25 UTC] DNS Server (v10.0.1.0) was started successfully.
+[2022-12-20 21:09:35 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2022-12-20 21:10:15 UTC] DHCP Server successfully unloaded scope: Default
+[2022-12-20 21:10:15 UTC] DNS Server (v10.0.1.0) was stopped successfully.
+[2022-12-20 21:10:15 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2022-12-20 21:10:15 UTC] Logging stopped.
+[2022-12-20 21:10:26 UTC] Logging started.
+[2022-12-20 21:10:26 UTC] DNS Server auth config file was loaded: /etc/technitium/config/auth.config
+[2022-12-20 21:10:26 UTC] DNS Server config file was loaded: /etc/technitium/config/dns.config
+[2022-12-20 21:10:26 UTC] DNS Server successfully loaded zone file: /etc/technitium/config/zones/ntp.org.zone
+[2022-12-20 21:10:26 UTC] DNS Server is loading allowed zone file: /etc/technitium/config/allowed.config
+[2022-12-20 21:10:26 UTC] DNS Server is loading blocked zone file: /etc/technitium/config/blocked.config
+[2022-12-20 21:10:26 UTC] [0.0.0.0:53] [UDP] DNS Server was bound successfully.
+[2022-12-20 21:10:26 UTC] [0.0.0.0:53] [TCP] DNS Server was bound successfully.
+[2022-12-20 21:10:26 UTC] [[::]:53] [UDP] DNS Server was bound successfully.
+[2022-12-20 21:10:26 UTC] [[::]:53] [TCP] DNS Server was bound successfully.
+[2022-12-20 21:10:26 UTC] DHCP Server successfully loaded scope: Default
+[2022-12-20 21:10:26 UTC] DHCP Server successfully loaded scope file: /etc/technitium/config/scopes/Default.scope
+[2022-12-20 21:10:26 UTC] [0.0.0.0:5380] HTTP Web Service was started successfully.
+[2022-12-20 21:10:26 UTC] DNS Server (v10.0.1.0) was started successfully.
+[2022-12-20 21:10:36 UTC] DHCP Server successfully unloaded scope: Default
+[2022-12-20 21:10:36 UTC] DNS Server (v10.0.1.0) was stopped successfully.
+[2022-12-20 21:10:36 UTC] DNS Server auth config file was saved: /etc/technitium/config/auth.config
+[2022-12-20 21:10:36 UTC] Logging stopped.
+
+[2026-11-08 18:49:18 UTC] Logging started.
+[2026-11-08 18:49:19 UTC] DNS Server auth config file was loaded: /etc/technitium/config/auth.config
+[2026-11-08 18:49:19 UTC] DNS Server config file was loaded: /etc/technitium/config/dns.config
+[2026-11-08 18:49:19 UTC] DNS Server successfully loaded zone file: /etc/technitium/config/zones/ntp.org.zone
+[2026-11-08 18:49:19 UTC] DNS Server is loading allowed zone file: /etc/technitium/config/allowed.config
+[2026-11-08 18:49:19 UTC] DNS Server is loading blocked zone file: /etc/technitium/config/blocked.config
+[2026-11-08 18:49:19 UTC] [0.0.0.0:53] [UDP] DNS Server was bound successfully.
+[2026-11-08 18:49:19 UTC] [0.0.0.0:53] [TCP] DNS Server was bound successfully.
+[2026-11-08 18:49:19 UTC] [[::]:53] [UDP] DNS Server was bound successfully.
+[2026-11-08 18:49:19 UTC] [[::]:53] [TCP] DNS Server was bound successfully.
+[2026-11-08 18:49:19 UTC] DHCP Server successfully loaded scope: Default
+[2026-11-08 18:49:19 UTC] DHCP Server successfully loaded scope file: /etc/technitium/config/scopes/Default.scope
+[2026-11-08 18:49:19 UTC] [0.0.0.0:5380] HTTP Web Service was started successfully.
+[2026-11-08 18:49:19 UTC] DNS Server (v10.0.1.0) was started successfully.
+[2026-11-08 18:49:19 UTC] [172.22.0.1:57030] [admin] User logged in.
+[2026-11-08 18:49:20 UTC] DNS Server config file was saved: /etc/technitium/config/dns.config
+[2026-11-08 18:49:20 UTC] [172.22.0.1:57044] [admin] DNS Settings were updated {dnsServerDomain: fb30724916d5; dnsServerLocalEndPoints: ; webServiceLocalAddresses: ; webServiceHttpPort: 5380; webServiceEnableTls: ; webServiceHttpToTlsRedirect: ; webServiceTlsPort: ; webServiceUseSelfSignedTlsCertificate: False; webServiceTlsCertificatePath: ; enableDnsOverHttp: False; enableDnsOverTls: False; enableDnsOverHttps: False; dnsTlsCertificatePath: ; defaultRecordTtl: 3600; preferIPv6: False; enableLogging: ; logQueries: True; useLocalTime: ; logFolder: ; maxLogFileDays: ; recursion: AllowOnlyForPrivateNetworks; randomizeName: ; qnameMinimization: ; serveStale: ; serveStaleTtl: ; cachePrefetchEligibility: ; cachePrefetchTrigger: ; cachePrefetchSampleIntervalInMinutes: ; cachePrefetchSampleEligibilityHitsPerHour: ; proxyType: ; forwarders: ; forwarderProtocol: ; enableBlocking: True; allowTxtBlockingReport: True; blockingType: AnyAddress; blockListUrl: ; blockListUpdateIntervalHours: ;}
+[2026-11-08 18:49:20 UTC] [172.22.0.1:57058] [admin] User logged in.
+[2026-11-08 18:49:20 UTC] DNS Server config file was saved: /etc/technitium/config/dns.config
+[2026-11-08 18:49:20 UTC] [172.22.0.1:57072] [admin] DNS Settings were updated {dnsServerDomain: fb30724916d5; dnsServerLocalEndPoints: ; webServiceLocalAddresses: ; webServiceHttpPort: 5380; webServiceEnableTls: ; webServiceHttpToTlsRedirect: ; webServiceTlsPort: ; webServiceUseSelfSignedTlsCertificate: False; webServiceTlsCertificatePath: ; enableDnsOverHttp: False; enableDnsOverTls: False; enableDnsOverHttps: False; dnsTlsCertificatePath: ; defaultRecordTtl: 3600; preferIPv6: False; enableLogging: ; logQueries: True; useLocalTime: ; logFolder: ; maxLogFileDays: ; recursion: AllowOnlyForPrivateNetworks; randomizeName: ; qnameMinimization: ; serveStale: ; serveStaleTtl: ; cachePrefetchEligibility: ; cachePrefetchTrigger: ; cachePrefetchSampleIntervalInMinutes: ; cachePrefetchSampleEligibilityHitsPerHour: ; proxyType: ; forwarders: 172.22.6.4; forwarderProtocol: Udp; enableBlocking: True; allowTxtBlockingReport: True; blockingType: AnyAddress; blockListUrl: ; blockListUpdateIntervalHours: ;}
+[2026-11-08 18:49:21 UTC] [172.22.101.4:16000] [UDP] QNAME: d,p=_et6ci;8>/m5l]*@.s:@lw>o9"./4[7'3x.ut$4spy.8~o5b7]%p@e0<l:ra),;$!mvi*#1.test4-recursive.qifanzhang.com; QTYPE: A; QCLASS: IN; NO RESPONSE FROM SERVER!
+[2026-11-08 18:49:21 UTC] [172.22.101.4:16000] [UDP] DnsServerCore.Dns.Trees.InvalidDomainNameException: Invalid domain name [d,p=_et6ci;8>/m5l]*@.s:@lw>o9"./4[7'3x.ut$4spy.8~o5b7]%p@e0<l:ra),;$!mvi*#1.test4-recursive.qifanzhang.com]: invalid character [126] was found.
+   at DnsServerCore.Dns.Trees.DomainTree`1.ConvertToByteKey(String domain) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\Trees\DomainTree.cs:line 159
+   at TechnitiumLibrary.ByteTree.ByteTree`2.TryGet(TKey key, TValue& value, Node& currentNode) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.ByteTree\ByteTree.cs:line 91
+   at TechnitiumLibrary.ByteTree.ByteTree`2.TryGet(TKey key, TValue& value) in Z:\Technitium\Projects\TechnitiumLibrary\TechnitiumLibrary.ByteTree\ByteTree.cs:line 166
+   at DnsServerCore.Dns.ZoneManagers.AuthZoneManager.GetAuthZoneInfo(String zoneName, Boolean loadHistory) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\ZoneManagers\AuthZoneManager.cs:line 959
+   at DnsServerCore.Dns.DnsServer.ProcessNotifyQueryAsync(DnsDatagram request, IPEndPoint remoteEP, DnsTransportProtocol protocol) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 1218
+   at DnsServerCore.Dns.DnsServer.ProcessQueryAsync(DnsDatagram request, IPEndPoint remoteEP, DnsTransportProtocol protocol, Boolean isRecursionAllowed, Boolean skipDnsAppAuthoritativeRequestHandlers, String tsigAuthenticatedKeyName) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 1206
+   at DnsServerCore.Dns.DnsServer.PreProcessQueryAsync(DnsDatagram request, IPEndPoint remoteEP, DnsTransportProtocol protocol, Boolean isRecursionAllowed) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 1086
+   at DnsServerCore.Dns.DnsServer.ProcessUdpRequestAsync(Socket udpListener, IPEndPoint remoteEP, DnsDatagram request) in Z:\Technitium\Projects\DnsServer\DnsServerCore\Dns\DnsServer.cs:line 395
+[2026-11-08 18:49:26 UTC] [172.22.0.1:50622] [admin] User logged in.
+[2026-11-08 18:49:29 UTC] [172.22.0.1:50632] [admin] User logged in.

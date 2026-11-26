@@ -1,0 +1,244 @@
+Nov 08 18:49:05 PowerDNS Recursor 4.7.0 (C) 2001-2022 PowerDNS.COM BV
+Nov 08 18:49:05 Using 64-bits mode. Built using gcc 11.2.0 on Jul  1 2022 06:27:27 by root@b8a818f29092.
+Nov 08 18:49:05 PowerDNS comes with ABSOLUTELY NO WARRANTY. This is free software, and you are welcome to redistribute it according to the terms of the GPL version 2.
+Nov 08 18:49:05 Enabling IPv4 transport for outgoing queries
+Nov 08 18:49:05 NOT using IPv6 for outgoing queries - add an IPv6 address (like '::') to query-local-address to enable
+Nov 08 18:49:05 allow-from: 172.0.0.0/8
+Nov 08 18:49:05 Will not send queries to: ::1/128, 0.0.0.0, ::
+Nov 08 18:49:05 Redirecting queries for zone '.' to: 172.22.201.0:53
+Nov 08 18:49:05 Inserting rfc 1918 private space zones
+Nov 08 18:49:05 Aggressive NSEC/NSEC3 caching is enabled but DNSSEC validation is not set to 'validate', 'log-fail' or 'process', ignoring
+Nov 08 18:49:05 Listening for UDP queries on 0.0.0.0:53
+Nov 08 18:49:05 Enabled TCP data-ready filter for (slight) DoS protection
+Nov 08 18:49:05 Listening for TCP queries on 0.0.0.0:53
+Nov 08 18:49:05 Raised soft limit on number of filedescriptors to 2173 to match max-mthreads and threads settings
+Nov 08 18:49:05 Operating with single distributor/worker thread
+Nov 08 18:49:05 Done priming cache with root hints
+Nov 08 18:49:05 Enabled 'epoll' multiplexer
+Nov 08 18:49:05 : got TA for '.'
+Nov 08 18:49:05  QM .|NS child=(empty): doResolve
+Nov 08 18:49:05  .: Wants NO DNSSEC processing, auth data in query for NS
+Nov 08 18:49:05  QM .|NS child=(empty): Step0 Not cached
+Nov 08 18:49:05  QM .|NS child=(empty): Step0 qname is in a forwarded domain .
+Nov 08 18:49:05  QM .|NS child=.: Step2 New child
+Nov 08 18:49:05  QM .|NS child=.: Step3 Going to do final resolve
+Nov 08 18:49:05  .: Wants NO DNSSEC processing, auth data in query for NS
+Nov 08 18:49:05  .: No cache hit for '.|NS', trying to find an appropriate NS record
+Nov 08 18:49:05  .: Checking if we have NS in cache for '.'
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:49:05  .: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05  .: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:49:05  . authOrForwDomain: . nsFromCacheDomain: . isPartof: 1
+Nov 08 18:49:05  .: using forwarder as NS
+Nov 08 18:49:05  .: Cache consultations done, have 1 NS to contact
+Nov 08 18:49:05  .: Domain has hardcoded nameserver
+Nov 08 18:49:05  .: Nameservers: -172.22.201.0:53(0.00ms)
+Nov 08 18:49:05  .: Resolved '.' NS (empty) to: 172.22.201.0
+Nov 08 18:49:05  .: Trying IP 172.22.201.0:53, asking '.|NS'
+Nov 08 18:49:05  .: error resolving from 172.22.201.0, possible error: Connection refused
+Nov 08 18:49:05  .: Failed to resolve via any of the 1 offered NS at level '.'
+Nov 08 18:49:05  .: failed (res=-1)
+Nov 08 18:49:05  QM .|NS child=.: Step3 Final resolve: Server Failure/0
+Nov 08 18:49:05 Failed to update root NS records, RCODE=2
+Nov 08 18:49:05 : no TA found for 'recursor-4.7.0.security-status.secpoll.powerdns.com' among 1
+Nov 08 18:49:05 : no TA found for '7.0.security-status.secpoll.powerdns.com' among 1
+Nov 08 18:49:05 : no TA found for '0.security-status.secpoll.powerdns.com' among 1
+Nov 08 18:49:05 : no TA found for 'security-status.secpoll.powerdns.com' among 1
+Nov 08 18:49:05 : no TA found for 'secpoll.powerdns.com' among 1
+Nov 08 18:49:05 : no TA found for 'powerdns.com' among 1
+Nov 08 18:49:05 : no TA found for 'com' among 1
+Nov 08 18:49:05 : got TA for '.'
+Nov 08 18:49:05 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=(empty): doResolve
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for TXT
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Recursion not requested for 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT', peeking at auth/forward zones
+Nov 08 18:49:05 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=(empty): Step0 Not cached
+Nov 08 18:49:05 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=(empty): Step0 qname is in a forwarded domain .
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:05 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step2 New child
+Nov 08 18:49:05 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step4 Resolve A for child
+Nov 08 18:49:05 com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:49:05 com: No cache hit for 'com|A', trying to find an appropriate NS record
+Nov 08 18:49:05 com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:05 com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:05 com: Checking if we have NS in cache for '.'
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:49:05 com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 com: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:49:05 com authOrForwDomain: . nsFromCacheDomain: . isPartof: 1
+Nov 08 18:49:05 com: using forwarder as NS
+Nov 08 18:49:05 com: Cache consultations done, have 1 NS to contact
+Nov 08 18:49:05 com: Domain has hardcoded nameserver
+Nov 08 18:49:05 com.: Nameservers: -172.22.201.0:53(999.98ms)
+Nov 08 18:49:05 com: Resolved '.' NS (empty) to: 172.22.201.0
+Nov 08 18:49:05 com: Trying IP 172.22.201.0:53, asking 'com|A'
+Nov 08 18:49:05 com: error resolving from 172.22.201.0, possible error: Connection refused
+Nov 08 18:49:05 com: Failed to resolve via any of the 1 offered NS at level '.'
+Nov 08 18:49:05 com: failed (res=-1)
+Nov 08 18:49:05 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step4 Resolve A result is Server Failure/0/1
+Nov 08 18:49:05 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step5: other rcode, last effort final resolve
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Wants NO DNSSEC processing, auth data in query for TXT
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: No cache hit for 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT', trying to find an appropriate NS record
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'recursor-4.7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '7.0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for '0.security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'security-status.secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'secpoll.powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'powerdns.com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Checking if we have NS in cache for '.'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'a.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'b.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'c.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'd.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'e.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'f.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'g.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'h.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'i.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'j.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'k.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'l.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: NS (with ip, or non-glue) in cache for '.' -> 'm.root-servers.net'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: within bailiwick: 1,  in cache, ttl=3600000
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: We have NS in cache for '.' (flawedNSSet=0)
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com authOrForwDomain: . nsFromCacheDomain: . isPartof: 1
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: using forwarder as NS
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Cache consultations done, have 1 NS to contact
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Domain has hardcoded nameserver
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com.: Nameservers: -172.22.201.0:53(999.98ms)
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Resolved '.' NS (empty) to: 172.22.201.0
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Trying IP 172.22.201.0:53, asking 'recursor-4.7.0.security-status.secpoll.powerdns.com|TXT'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: error resolving from 172.22.201.0, possible error: Connection refused
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: Failed to resolve via any of the 1 offered NS at level '.'
+Nov 08 18:49:05 recursor-4.7.0.security-status.secpoll.powerdns.com: failed (res=-1)
+Nov 08 18:49:05 QM recursor-4.7.0.security-status.secpoll.powerdns.com.|TXT child=com: Step5 End resolve: Server Failure/0
+Nov 08 18:49:05 Failed to retrieve security status update for '4.7.0' on 'recursor-4.7.0.security-status.secpoll.powerdns.com': RCODE was Server Failure
+Nov 08 18:49:21 1 [1/1] question for 'r_`%a\\.test0-recursive.qifanzhang.com|SOA' from 172.22.101.0:13000
+Nov 08 18:49:21 [1] : no TA found for 'r_`%a\\.test0-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'test0-recursive.qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'qifanzhang.com' among 1
+Nov 08 18:49:21 [1] : no TA found for 'com' among 1
+Nov 08 18:49:21 [1] : got TA for '.'
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=(empty): doResolve
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: Wants NO DNSSEC processing, auth data in query for SOA
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: Recursion not requested for 'r_`%a\\.test0-recursive.qifanzhang.com|SOA', peeking at auth/forward zones
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=(empty): Step0 Not cached
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=(empty): Step0 qname is in a forwarded domain .
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: Checking if we have NS in cache for 'r_`%a\\.test0-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: no valid/useful NS in cache for 'r_`%a\\.test0-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: Checking if we have NS in cache for 'test0-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: no valid/useful NS in cache for 'test0-recursive.qifanzhang.com'
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: Checking if we have NS in cache for 'qifanzhang.com'
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: no valid/useful NS in cache for 'qifanzhang.com'
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: Checking if we have NS in cache for 'com'
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: no valid/useful NS in cache for 'com'
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=com: Step2 New child
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=com: Step4 Resolve A for child
+Nov 08 18:49:21 [1] com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:49:21 [1] com: Recursion not requested for 'com|A', peeking at auth/forward zones
+Nov 08 18:49:21 [1] com: forwarding query to hardcoded nameserver '172.22.201.0:53' for zone '.'
+Nov 08 18:49:21 Unable to parse packet from remote server 172.22.201.0: Error parsing packet of 1232 bytes (rd=1), out of bounds: dnsname issue: name too long to append
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=com: Step4 Resolve A result is No Error/0/1
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=qifanzhang.com: Step2 New child
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=qifanzhang.com: Step4 Resolve A for child
+Nov 08 18:49:21 [1] qifanzhang.com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:49:21 [1] qifanzhang.com: Recursion not requested for 'qifanzhang.com|A', peeking at auth/forward zones
+Nov 08 18:49:21 [1] qifanzhang.com: forwarding query to hardcoded nameserver '172.22.201.0:53' for zone '.'
+Nov 08 18:49:21 Unable to parse packet from remote server 172.22.201.0: Error parsing packet of 1232 bytes (rd=1), out of bounds: dnsname issue: name too long to append
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=qifanzhang.com: Step4 Resolve A result is No Error/0/1
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=test0-recursive.qifanzhang.com: Step2 New child
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=test0-recursive.qifanzhang.com: Step4 Resolve A for child
+Nov 08 18:49:21 [1] test0-recursive.qifanzhang.com: Wants NO DNSSEC processing, auth data in query for A
+Nov 08 18:49:21 [1] test0-recursive.qifanzhang.com: Recursion not requested for 'test0-recursive.qifanzhang.com|A', peeking at auth/forward zones
+Nov 08 18:49:21 [1] test0-recursive.qifanzhang.com: forwarding query to hardcoded nameserver '172.22.201.0:53' for zone '.'
+Nov 08 18:49:21 Unable to parse packet from remote server 172.22.201.0: Error parsing packet of 1232 bytes (rd=1), out of bounds: dnsname issue: name too long to append
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=test0-recursive.qifanzhang.com: Step4 Resolve A result is No Error/0/1
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=r_`%a\\.test0-recursive.qifanzhang.com: Step2 New child
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=r_`%a\\.test0-recursive.qifanzhang.com: Step3 Going to do final resolve
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: Wants NO DNSSEC processing, auth data in query for SOA
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: Recursion not requested for 'r_`%a\\.test0-recursive.qifanzhang.com|SOA', peeking at auth/forward zones
+Nov 08 18:49:21 [1] r_`%a\\.test0-recursive.qifanzhang.com: forwarding query to hardcoded nameserver '172.22.201.0:53' for zone '.'
+Nov 08 18:49:21 Unable to parse packet from remote server 172.22.201.0: Error parsing packet of 1232 bytes (rd=1), out of bounds: dnsname issue: name too long to append
+Nov 08 18:49:21 [1] QM r_`%a\\.test0-recursive.qifanzhang.com.|SOA child=r_`%a\\.test0-recursive.qifanzhang.com: Step3 Final resolve: No Error/0
+Nov 08 18:49:21 1 [1/1] answer to non-rd question 'r_`%a\\.test0-recursive.qifanzhang.com|SOA': 0 answers, 0 additional, took 0 packets, 25.286 netw ms, 27.605 tot ms, 0 throttled, 0 timeouts, 0/0 tcp/dot connections, rcode=0
+Nov 08 18:49:21 Received rec_control command 'dump-cache' via controlsocket

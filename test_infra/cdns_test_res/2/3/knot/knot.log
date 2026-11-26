@@ -1,0 +1,117 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[cache ][65536.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65536.01]   <= rcode: NOERROR
+[resolv][65536.01]   AD: request NOT classified as SECURE
+[resolv][65536.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'a.root-servers.net.' type 'A' uid [65537.00]
+[iterat][65537.00]   'a.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65537.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65537.01]   <= rcode: NOERROR
+[resolv][65537.01]   AD: request NOT classified as SECURE
+[resolv][65537.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'b.root-servers.net.' type 'A' uid [65538.00]
+[iterat][65538.00]   'b.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65538.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65538.01]   <= rcode: NOERROR
+[resolv][65538.01]   AD: request NOT classified as SECURE
+[resolv][65538.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'c.root-servers.net.' type 'A' uid [65539.00]
+[iterat][65539.00]   'c.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65539.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65539.01]   <= rcode: NOERROR
+[resolv][65539.01]   AD: request NOT classified as SECURE
+[resolv][65539.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'd.root-servers.net.' type 'A' uid [65540.00]
+[iterat][65540.00]   'd.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65540.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65540.01]   <= rcode: NOERROR
+[resolv][65540.01]   AD: request NOT classified as SECURE
+[resolv][65540.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'e.root-servers.net.' type 'A' uid [65541.00]
+[iterat][65541.00]   'e.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65541.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65541.01]   <= rcode: NOERROR
+[resolv][65541.01]   AD: request NOT classified as SECURE
+[resolv][65541.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'f.root-servers.net.' type 'A' uid [65542.00]
+[iterat][65542.00]   'f.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65542.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65542.01]   <= rcode: NOERROR
+[resolv][65542.01]   AD: request NOT classified as SECURE
+[resolv][65542.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'g.root-servers.net.' type 'A' uid [65543.00]
+[iterat][65543.00]   'g.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65543.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65543.01]   <= rcode: NOERROR
+[resolv][65543.01]   AD: request NOT classified as SECURE
+[resolv][65543.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'h.root-servers.net.' type 'A' uid [65544.00]
+[iterat][65544.00]   'h.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65544.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65544.01]   <= rcode: NOERROR
+[resolv][65544.01]   AD: request NOT classified as SECURE
+[resolv][65544.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'i.root-servers.net.' type 'A' uid [65545.00]
+[iterat][65545.00]   'i.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65545.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65545.01]   <= rcode: NOERROR
+[resolv][65545.01]   AD: request NOT classified as SECURE
+[resolv][65545.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'j.root-servers.net.' type 'A' uid [65546.00]
+[iterat][65546.00]   'j.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65546.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65546.01]   <= rcode: NOERROR
+[resolv][65546.01]   AD: request NOT classified as SECURE
+[resolv][65546.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'k.root-servers.net.' type 'A' uid [65547.00]
+[iterat][65547.00]   'k.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65547.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65547.01]   <= rcode: NOERROR
+[resolv][65547.01]   AD: request NOT classified as SECURE
+[resolv][65547.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'l.root-servers.net.' type 'A' uid [65548.00]
+[iterat][65548.00]   'l.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65548.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65548.01]   <= rcode: NOERROR
+[resolv][65548.01]   AD: request NOT classified as SECURE
+[resolv][65548.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan 'm.root-servers.net.' type 'A' uid [65549.00]
+[iterat][65549.00]   'm.root-servers.net.' type 'A' new uid was assigned .01, parent uid .00
+[cache ][65549.01]   => satisfied by exact RRset: rank 020, new TTL 518369
+[iterat][65549.01]   <= rcode: NOERROR
+[resolv][65549.01]   AD: request NOT classified as SECURE
+[resolv][65549.01]   finished in state: 4, queries: 1, mempool: 81952 B
+[plan  ][00000.00] plan '.' type 'NS' uid [65550.00]
+[iterat][65550.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65550.01]   => going insecure because there's no covering TA
+[zoncut][65550.01]   found cut: . (rank 020 return codes: DS -2, DNSKEY -2)
+[select][65550.01]   => id: '54348' choosing: 'k.root-servers.net.'@'193.0.14.129#00053' with timeout 37 ms zone cut: '.'
+[resolv][65550.01]   => id: '54348' querying: 'k.root-servers.net.'@'193.0.14.129#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[select][65550.01]   => id: '54348' updating: 'k.root-servers.net.'@'193.0.14.129#00053' zone cut: '.' with rtt 9 to srtt: 13 and variance: 6 
+[iterat][65550.01]   <= rcode: NOERROR
+[cache ][65550.01]   => not overwriting NS .
+[resolv][65550.01]   AD: request NOT classified as SECURE
+[resolv][65550.01]   finished in state: 4, queries: 1, mempool: 98352 B
+[timesk] Local system time "Sun Nov  8 18:45:01 2026" is within RRSIG validity interval <"Sun Nov  8 16:00:00 2026","Sat Nov 21 17:00:00 2026">.
+[plan  ][00000.00] plan 'test2.qifanzhang.com.' type 'TXT' uid [62404.00]
+[dnstap] dnstap_dt->iothread or dnstap_dt->ioq is NULL
+[iterat][62404.00]   'test2.qifanzhang.com.' type 'TXT' new uid was assigned .01, parent uid .00
+[cache ][62404.01]   => no NSEC* cached for zone: .
+[cache ][62404.01]   => skipping zone: ., NSEC, hash 0;new TTL -123456789, ret -2
+[cache ][62404.01]   => skipping zone: ., NSEC, hash 0;new TTL -123456789, ret -2
+[resolv][62404.01]   => id: '40814' querying: '.'@'172.20.201.2#00053' zone cut: '.' qname: 'TesT2.qIfAnzhang.COm.' qtype: 'TXT' proto: 'udp'
+[select][62404.01]   => id: '40814' noting selection error: '.'@'172.20.201.2#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][62404.01]   'test2.qifanzhang.com.' type 'TXT' new uid was assigned .02, parent uid .00
+[resolv][62404.02]   => id: '22698' querying: '.'@'172.20.201.2#00053' zone cut: '.' qname: 'Test2.QIFANZHang.COm.' qtype: 'TXT' proto: 'udp'
+[select][62404.02]   => id: '22698' noting selection error: '.'@'172.20.201.2#00053' zone cut: '.' error: 1 QUERY_TIMEOUT
+[iterat][62404.02]   'test2.qifanzhang.com.' type 'TXT' new uid was assigned .03, parent uid .00
+[resolv][62404.03]   => id: '10357' querying: '.'@'172.20.201.2#00053' zone cut: '.' qname: 'tesT2.QIFaNzhANg.coM.' qtype: 'TXT' proto: 'tcp'
+[worker][62404.03]   => connecting to: '172.20.201.2#00053'
+[worker][62404.03]   => connection to '172.20.201.2#00053' failed (internal timeout)
+[select][62404.03]   => id: '10357' noting selection error: '.'@'172.20.201.2#00053' zone cut: '.' error: 4 TCP_CONNECT_TIMEOUT
+[iterat][62404.03]   'test2.qifanzhang.com.' type 'TXT' new uid was assigned .04, parent uid .00
+[resolv][62404.04]   => id: '44038' querying: '.'@'172.20.201.2#00053' zone cut: '.' qname: 'TeSt2.qIFanZhAnG.cOM.' qtype: 'TXT' proto: 'tcp'
+[worker][62404.04]   => connecting to: '172.20.201.2#00053'

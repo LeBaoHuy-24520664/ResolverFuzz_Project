@@ -1,0 +1,5 @@
+[2026-11-08 18:49:45 UTC] Logging started.
+[2026-11-08 18:49:45 UTC] [172.22.0.1:53176] [admin] All log files were deleted.
+[2026-11-08 18:49:47 UTC] [172.22.101.3:16000] [UDP] QNAME: test3-recursive.qifanzhang.com; QTYPE: SOA; QCLASS: IN; RCODE: NotImplemented; ANSWER: []
+[2026-11-08 18:49:47 UTC] [172.22.0.1:58728] [admin] User logged in.
+[2026-11-08 18:49:49 UTC] [172.22.0.1:58736] [admin] User logged in.

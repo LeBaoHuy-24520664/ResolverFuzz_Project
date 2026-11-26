@@ -1,0 +1,12 @@
+START_RRSET_CACHE
+;rrset 60 1 0 7 0
+test3.qifanzhang.com.	60	IN	PTR	test3.qifanzhang.com.
+;rrset 60 1 0 8 0
+$|\)?re~^",\\<_u!*{wb1#6imzc8v%&-yp29t7a3+fg\(xo5lhjd/.test3.qifanzhang.com.	60	IN	PTR	test3.qifanzhang.com.
+END_RRSET_CACHE
+START_MSG_CACHE
+msg $|\)?re~^",\\<_u!*{wb1#6imzc8v%&-yp29t7a3+fg\(xo5lhjd/.test3.qifanzhang.com. IN PTR 32896 1 60 0 1 1 0
+$|\)?re~^",\\<_u!*{wb1#6imzc8v%&-yp29t7a3+fg\(xo5lhjd/.test3.qifanzhang.com. IN PTR 0
+test3.qifanzhang.com. IN PTR 0
+END_MSG_CACHE
+EOF

@@ -1,0 +1,51 @@
+08-Nov-2026 18:49:04.931 zoneload: info: managed-keys-zone: loaded serial 0
+08-Nov-2026 18:49:04.931 zoneload: info: zone 0.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:49:04.931 zoneload: info: zone 127.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:49:04.932 zoneload: info: zone 255.in-addr.arpa/IN: loaded serial 1
+08-Nov-2026 18:49:04.932 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:49:04.932 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:49:04.932 general: notice: all zones loaded
+08-Nov-2026 18:49:04.932 general: notice: running
+08-Nov-2026 18:49:21.254 queries: info: client @0x793f3804c2f0 172.22.101.0#11000 (r_`%a\\.test0-recursive.qifanzhang.com): query: r_`%a\\.test0-recursive.qifanzhang.com IN SOA -C (172.22.1.0)
+08-Nov-2026 18:49:21.255 query-errors: info: client @0x793f3804c2f0 172.22.101.0#11000 (r_`%a\\.test0-recursive.qifanzhang.com): query failed (REFUSED) for r_`%a\\.test0-recursive.qifanzhang.com/IN/SOA at query.c:5577
+08-Nov-2026 18:49:21.458 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:49:21.458 general: info: dumpdb started
+08-Nov-2026 18:49:21.497 general: info: dumpdb complete
+08-Nov-2026 18:49:23.711 general: info: received control channel command 'flush'
+08-Nov-2026 18:49:23.711 general: info: flushing caches in all views succeeded
+08-Nov-2026 18:49:23.726 general: info: received control channel command 'reload'
+08-Nov-2026 18:49:23.726 general: info: loading configuration from '/etc/bind/named.conf'
+08-Nov-2026 18:49:23.727 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+08-Nov-2026 18:49:23.727 general: info: using default UDP/IPv4 port range: [32768, 60999]
+08-Nov-2026 18:49:23.727 general: info: using default UDP/IPv6 port range: [32768, 60999]
+08-Nov-2026 18:49:23.727 general: info: sizing zone task pool based on 5 zones
+08-Nov-2026 18:49:23.728 general: info: reloading configuration succeeded
+08-Nov-2026 18:49:23.728 general: info: reloading zones succeeded
+08-Nov-2026 18:49:23.729 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:49:23.729 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:49:23.729 general: notice: all zones loaded
+08-Nov-2026 18:49:23.729 general: notice: running
+08-Nov-2026 18:49:30.365 queries: info: client @0x793f3804c2f0 172.22.101.0#11000 (w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\\"4\;_.test0-fwd-fallback.qifanzhang.com): query: w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\\"4\;_.test0-fwd-fallback.qifanzhang.com IN MX -C (172.22.1.0)
+08-Nov-2026 18:49:30.365 query-errors: info: client @0x793f3804c2f0 172.22.101.0#11000 (w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\\"4\;_.test0-fwd-fallback.qifanzhang.com): query failed (REFUSED) for w>3\)ldu?g+]oav,mn0|.!-9'.op.70fdck5%1m#q`9[>:/\\\"4\;_.test0-fwd-fallback.qifanzhang.com/IN/MX at query.c:5577
+08-Nov-2026 18:49:30.479 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:49:30.479 general: info: dumpdb started
+08-Nov-2026 18:49:30.486 general: info: dumpdb complete
+08-Nov-2026 18:49:32.643 general: info: received control channel command 'flush'
+08-Nov-2026 18:49:32.644 general: info: flushing caches in all views succeeded
+08-Nov-2026 18:49:32.661 general: info: received control channel command 'reload'
+08-Nov-2026 18:49:32.661 general: info: loading configuration from '/etc/bind/named.conf'
+08-Nov-2026 18:49:32.661 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+08-Nov-2026 18:49:32.661 general: info: using default UDP/IPv4 port range: [32768, 60999]
+08-Nov-2026 18:49:32.661 general: info: using default UDP/IPv6 port range: [32768, 60999]
+08-Nov-2026 18:49:32.662 general: info: sizing zone task pool based on 5 zones
+08-Nov-2026 18:49:32.663 general: info: reloading configuration succeeded
+08-Nov-2026 18:49:32.663 general: info: reloading zones succeeded
+08-Nov-2026 18:49:32.664 zoneload: error: zone localhost/IN: loading from master file /etc/bind/db.local failed: file not found
+08-Nov-2026 18:49:32.664 zoneload: error: zone localhost/IN: not loaded due to errors.
+08-Nov-2026 18:49:32.664 general: notice: all zones loaded
+08-Nov-2026 18:49:32.664 general: notice: running
+08-Nov-2026 18:49:38.938 queries: info: client @0x793f3804c2f0 172.22.101.0#11000 (t+93oa`zc\),\@-8.test0-fwd-fallback.qifanzhang.com): query: t+93oa`zc\),\@-8.test0-fwd-fallback.qifanzhang.com IN SPF - (172.22.1.0)
+08-Nov-2026 18:49:38.938 query-errors: info: client @0x793f3804c2f0 172.22.101.0#11000 (t+93oa`zc\),\@-8.test0-fwd-fallback.qifanzhang.com): query failed (REFUSED) for t+93oa`zc\),\@-8.test0-fwd-fallback.qifanzhang.com/IN/SPF at query.c:5577
+08-Nov-2026 18:49:39.029 general: info: received control channel command 'dumpdb'
+08-Nov-2026 18:49:39.029 general: info: dumpdb started
+08-Nov-2026 18:49:39.032 general: info: dumpdb complete

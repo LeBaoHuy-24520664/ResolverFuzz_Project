@@ -1,0 +1,5 @@
+[2026-11-08 18:49:50 UTC] Logging started.
+[2026-11-08 18:49:50 UTC] [172.22.0.1:48416] [admin] All log files were deleted.
+[2026-11-08 18:49:57 UTC] [172.22.101.2:16000] [UDP] QNAME: a_2v(o`x*$<4ck>=%'lw6e@-g73^fn5{q.test2-fwd-fallback.qifanzhang.com; QTYPE: RRSIG; QCLASS: IN; RCODE: FormatError; ANSWER: []
+[2026-11-08 18:49:57 UTC] [172.22.0.1:36386] [admin] User logged in.
+[2026-11-08 18:49:59 UTC] [172.22.0.1:36396] [admin] User logged in.

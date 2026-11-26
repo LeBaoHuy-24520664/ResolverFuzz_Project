@@ -1,0 +1,208 @@
+[system] loading config '/tmp/kr/lib/knot-resolver/postconfig.lua' (workdir '/')
+Interactive mode:
+> [plan  ][00000.00] plan '.' type 'NS' uid [65536.00]
+[iterat][65536.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65536.01]   => using root hints
+[iterat][65536.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[resolv][65536.02]   >< TA: '.'
+[plan  ][65536.02]   plan '.' type 'DNSKEY' uid [65536.03]
+[iterat][65536.03]     '.' type 'DNSKEY' new uid was assigned .04, parent uid .02
+[select][65536.04]     => id: '01797' choosing: 'I.ROOT-SERVERS.NET.'@'192.36.148.17#00053' with timeout 400 ms zone cut: '.'
+[resolv][65536.04]     => id: '01797' querying: 'I.ROOT-SERVERS.NET.'@'192.36.148.17#00053' zone cut: '.' qname: '.' qtype: 'DNSKEY' proto: 'udp'
+[plan  ][00000.00] plan '.' type 'NS' uid [65537.00]
+[iterat][65537.00]   '.' type 'NS' new uid was assigned .01, parent uid .00
+[resolv][65537.01]   => using root hints
+[iterat][65537.01]   '.' type 'NS' new uid was assigned .02, parent uid .00
+[select][65537.02]   => id: '12362' choosing: 'L.ROOT-SERVERS.NET.'@'199.7.83.42#00053' with timeout 400 ms zone cut: '.'
+[resolv][65537.02]   => id: '12362' querying: 'L.ROOT-SERVERS.NET.'@'199.7.83.42#00053' zone cut: '.' qname: '.' qtype: 'NS' proto: 'udp'
+[taupd ] refreshing TA for .
+[plan  ][00000.00] plan '.' type 'DNSKEY' uid [65538.00]
+[iterat][65538.00]   '.' type 'DNSKEY' new uid was assigned .01, parent uid .00
+[resolv][65538.01]   => using root hints
+[iterat][65538.01]   '.' type 'DNSKEY' new uid was assigned .02, parent uid .00
+[resolv][65538.02]   >< TA: '.'
+[select][65538.02]   => id: '25531' choosing: 'M.ROOT-SERVERS.NET.'@'202.12.27.33#00053' with timeout 400 ms zone cut: '.'
+[select][65537.02]   => id: '12362' updating: 'L.ROOT-SERVERS.NET.'@'199.7.83.42#00053' zone cut: '.' with rtt 155 to srtt: 155 and variance: 77 
+[iterat][65537.02]   <= rcode: NOERROR
+[cache ][65537.02]   => stashed . NS, rank 021, 578 B total, incl. 1 RRSIGs
+[resolv][65537.02]   AD: request NOT classified as SECURE
+[resolv][65537.02]   finished in state: 4, queries: 1, mempool: 98352 B
+[timesk] Local system time "Sun Nov  8 18:51:59 2026" is within RRSIG validity interval <"Sun Nov  8 16:00:00 2026","Sat Nov 21 17:00:00 2026">.
+[iterat][65538.02]   <= rcode: NOERROR
+[valdtr][65538.02]   >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65538.02]   <= bad keys, broken trust chain
+[select][65538.02]   => id: '01797' noting selection error: 'I.ROOT-SERVERS.NET.'@'192.36.148.17#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65538.02]   => stashed . DNSKEY, rank 020, 1090 B total, incl. 1 RRSIGs
+[cache ][65538.02]   => stashed packet: rank 025, TTL 172800, DNSKEY . (1151 B)
+[iterat][65538.02]   '.' type 'DNSKEY' new uid was assigned .03, parent uid .00
+[select][65538.03]   => id: '62014' choosing: 'E.ROOT-SERVERS.NET.'@'192.203.230.10#00053' with timeout 400 ms zone cut: '.'
+[resolv][65538.03]   => id: '62014' querying: 'E.ROOT-SERVERS.NET.'@'192.203.230.10#00053' zone cut: '.' qname: '.' qtype: 'DNSKEY' proto: 'udp'
+[select][65536.04]     => id: '01797' updating: 'I.ROOT-SERVERS.NET.'@'192.36.148.17#00053' zone cut: '.' with rtt 173 to srtt: 173 and variance: 86 
+[iterat][65536.04]     <= rcode: NOERROR
+[valdtr][65536.04]     >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65536.04]     <= bad keys, broken trust chain
+[select][65536.04]     => id: '01797' noting selection error: 'I.ROOT-SERVERS.NET.'@'192.36.148.17#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65536.04]     => not overwriting DNSKEY .
+[cache ][65536.04]     => not overwriting DNSKEY .
+[iterat][65536.04]     '.' type 'DNSKEY' new uid was assigned .05, parent uid .02
+[select][65536.05]     => id: '47241' choosing: 'A.ROOT-SERVERS.NET.'@'198.41.0.4#00053' with timeout 400 ms zone cut: '.'
+[select][65536.05]     => id: '62014' updating: 'E.ROOT-SERVERS.NET.'@'192.203.230.10#00053' zone cut: '.' with rtt 173 to srtt: 173 and variance: 86 
+[iterat][65536.05]     <= rcode: NOERROR
+[valdtr][65536.05]     >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65536.05]     <= bad keys, broken trust chain
+[select][65536.05]     => id: '62014' noting selection error: 'E.ROOT-SERVERS.NET.'@'192.203.230.10#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65536.05]     => not overwriting DNSKEY .
+[cache ][65536.05]     => not overwriting DNSKEY .
+[iterat][65536.05]     '.' type 'DNSKEY' new uid was assigned .06, parent uid .02
+[select][65536.06]     => id: '58399' choosing: 'H.ROOT-SERVERS.NET.'@'198.97.190.53#00053' with timeout 400 ms zone cut: '.'
+[resolv][65536.06]     => id: '58399' querying: 'H.ROOT-SERVERS.NET.'@'198.97.190.53#00053' zone cut: '.' qname: '.' qtype: 'DNSKEY' proto: 'udp'
+[select][65538.03]   => id: '62014' updating: 'E.ROOT-SERVERS.NET.'@'192.203.230.10#00053' zone cut: '.' with rtt 49 to srtt: 158 and variance: 96 
+[iterat][65538.03]   <= rcode: NOERROR
+[valdtr][65538.03]   >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65538.03]   <= bad keys, broken trust chain
+[select][65538.03]   => id: '62014' noting selection error: 'E.ROOT-SERVERS.NET.'@'192.203.230.10#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65538.03]   => not overwriting DNSKEY .
+[cache ][65538.03]   => not overwriting DNSKEY .
+[iterat][65538.03]   '.' type 'DNSKEY' new uid was assigned .04, parent uid .00
+[select][65538.04]   => id: '64339' choosing: 'C.ROOT-SERVERS.NET.'@'192.33.4.12#00053' with timeout 400 ms zone cut: '.'
+[select][65538.04]   => id: '58399' updating: 'H.ROOT-SERVERS.NET.'@'198.97.190.53#00053' zone cut: '.' with rtt 49 to srtt: 49 and variance: 24 
+[iterat][65538.04]   <= rcode: NOERROR
+[valdtr][65538.04]   >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65538.04]   <= bad keys, broken trust chain
+[select][65538.04]   => id: '58399' noting selection error: 'H.ROOT-SERVERS.NET.'@'198.97.190.53#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65538.04]   => not overwriting DNSKEY .
+[cache ][65538.04]   => not overwriting DNSKEY .
+[iterat][65538.04]   '.' type 'DNSKEY' new uid was assigned .05, parent uid .00
+[select][65538.05]   => id: '03658' choosing: 'C.ROOT-SERVERS.NET.'@'192.33.4.12#00053' with timeout 400 ms zone cut: '.'
+[resolv][65538.05]   => id: '03658' querying: 'C.ROOT-SERVERS.NET.'@'192.33.4.12#00053' zone cut: '.' qname: '.' qtype: 'DNSKEY' proto: 'udp'
+[select][65536.06]     => id: '58399' updating: 'H.ROOT-SERVERS.NET.'@'198.97.190.53#00053' zone cut: '.' with rtt 50 to srtt: 49 and variance: 18 
+[iterat][65536.06]     <= rcode: NOERROR
+[valdtr][65536.06]     >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65536.06]     <= bad keys, broken trust chain
+[select][65536.06]     => id: '58399' noting selection error: 'H.ROOT-SERVERS.NET.'@'198.97.190.53#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65536.06]     => not overwriting DNSKEY .
+[cache ][65536.06]     => not overwriting DNSKEY .
+[iterat][65536.06]     '.' type 'DNSKEY' new uid was assigned .07, parent uid .02
+[select][65536.07]     => id: '39106' choosing: 'A.ROOT-SERVERS.NET.'@'198.41.0.4#00053' with timeout 400 ms zone cut: '.'
+[select][65536.07]     => id: '03658' updating: 'C.ROOT-SERVERS.NET.'@'192.33.4.12#00053' zone cut: '.' with rtt 50 to srtt: 50 and variance: 25 
+[iterat][65536.07]     <= rcode: NOERROR
+[valdtr][65536.07]     >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65536.07]     <= bad keys, broken trust chain
+[select][65536.07]     => id: '03658' noting selection error: 'C.ROOT-SERVERS.NET.'@'192.33.4.12#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65536.07]     => not overwriting DNSKEY .
+[cache ][65536.07]     => not overwriting DNSKEY .
+[resolv][65536.00]   => too many failures in a row, bail out (mitigation for NXNSAttack CVE-2020-12667)
+[iterat][65536.07]     '.' type 'DNSKEY' new uid was assigned .08, parent uid .02
+[select][65536.08]     => id: '22838' choosing: 'J.ROOT-SERVERS.NET.'@'192.58.128.30#00053' with timeout 400 ms zone cut: '.'
+[resolv][65536.08]     => id: '22838' querying: 'J.ROOT-SERVERS.NET.'@'192.58.128.30#00053' zone cut: '.' qname: '.' qtype: 'DNSKEY' proto: 'udp'
+[select][65538.05]   => id: '03658' updating: 'C.ROOT-SERVERS.NET.'@'192.33.4.12#00053' zone cut: '.' with rtt 202 to srtt: 69 and variance: 57 
+[iterat][65538.05]   <= rcode: NOERROR
+[valdtr][65538.05]   >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65538.05]   <= bad keys, broken trust chain
+[select][65538.05]   => id: '03658' noting selection error: 'C.ROOT-SERVERS.NET.'@'192.33.4.12#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65538.05]   => not overwriting DNSKEY .
+[cache ][65538.05]   => not overwriting DNSKEY .
+[resolv][65538.00]   => too many failures in a row, bail out (mitigation for NXNSAttack CVE-2020-12667)
+[iterat][65538.05]   '.' type 'DNSKEY' new uid was assigned .06, parent uid .00
+[select][65538.06]   => id: '29210' choosing: 'J.ROOT-SERVERS.NET.'@'192.58.128.30#00053' with timeout 400 ms zone cut: '.'
+[select][65538.06]   => id: '22838' updating: 'J.ROOT-SERVERS.NET.'@'192.58.128.30#00053' zone cut: '.' with rtt 202 to srtt: 202 and variance: 101 
+[iterat][65538.06]   <= rcode: NOERROR
+[valdtr][65538.06]   >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65538.06]   <= bad keys, broken trust chain
+[select][65538.06]   => id: '22838' noting selection error: 'J.ROOT-SERVERS.NET.'@'192.58.128.30#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65538.06]   => not overwriting DNSKEY .
+[cache ][65538.06]   => not overwriting DNSKEY .
+[resolv][65538.00]   => too many failures in a row, bail out (mitigation for NXNSAttack CVE-2020-12667)
+[resolv][65538.00] request failed, answering with empty SERVFAIL
+[resolv][65538.06]   finished in state: 8, queries: 0, mempool: 114752 B
+[taupd ] active refresh failed, update your trust anchors in "/tmp/kr/etc/knot-resolver/root.keys"
+[taupd ] next refresh for . in 4.8 hours
+[select][65536.08]     => id: '22838' updating: 'J.ROOT-SERVERS.NET.'@'192.58.128.30#00053' zone cut: '.' with rtt 51 to srtt: 183 and variance: 114 
+[iterat][65536.08]     <= rcode: NOERROR
+[valdtr][65536.08]     >< bogus key: . DNSKEY (0 matching RRSIGs, 0 expired, 0 not yet valid, 0 invalid signer, 0 invalid label count, 1 invalid key, 0 invalid crypto, 0 invalid NSEC)
+[valdtr][65536.08]     <= bad keys, broken trust chain
+[select][65536.08]     => id: '22838' noting selection error: 'J.ROOT-SERVERS.NET.'@'192.58.128.30#00053' zone cut: '.' error: 14 DNSSEC_ERROR
+[cache ][65536.08]     => not overwriting DNSKEY .
+[cache ][65536.08]     => not overwriting DNSKEY .
+[resolv][65536.00]   => too many failures in a row, bail out (mitigation for NXNSAttack CVE-2020-12667)
+[resolv][65536.00] request failed, answering with empty SERVFAIL
+[resolv][65536.08]     finished in state: 8, queries: 0, mempool: 114752 B
+[primin] cannot resolve '.' NS, next priming query in 10 seconds
+[plan  ][00000.00] plan '\@\|m0a\`i6/3\}uy\(ng\^\%ze8pv\+t\=\:\<s5xk_j.test4-fwd-only.qifanzhang.com.' type 'SOA' uid [12043.00]
+[iterat][12043.00]   '\@\|m0a\`i6/3\}uy\(ng\^\%ze8pv\+t\=\:\<s5xk_j.test4-fwd-only.qifanzhang.com.' type 'SOA' new uid was assigned .01, parent uid .00
+[cache ][12043.01]   => no NSEC* cached for zone: .
+[cache ][12043.01]   => skipping zone: ., NSEC, hash 0;new TTL -123456789, ret -2
+[cache ][12043.01]   => skipping zone: ., NSEC, hash 0;new TTL -123456789, ret -2
+[zoncut][12043.01]   found cut: . (rank 021 return codes: DS -2, DNSKEY -2)
+[zoncut][12043.01]   found cut: . (rank 021 return codes: DS -2, DNSKEY -2)
+[zoncut][12043.01]   found cut: . (rank 021 return codes: DS -2, DNSKEY -2)
+[zoncut][12043.01]   found cut: . (rank 021 return codes: DS -2, DNSKEY -2)
+[zoncut][12043.01]   found cut: . (rank 021 return codes: DS -2, DNSKEY -2)
+[resolv][12043.01]   => using root hints
+[iterat][12043.01]   '\@\|m0a\`i6/3\}uy\(ng\^\%ze8pv\+t\=\:\<s5xk_j.test4-fwd-only.qifanzhang.com.' type 'SOA' new uid was assigned .02, parent uid .00
+[select][12043.02]   => id: '14503' choosing: 'M.ROOT-SERVERS.NET.'@'202.12.27.33#00053' with timeout 400 ms zone cut: '.'
+[resolv][12043.02]   => id: '14503' querying: 'M.ROOT-SERVERS.NET.'@'202.12.27.33#00053' zone cut: '.' qname: 'cOM.' qtype: 'NS' proto: 'udp'
+[select][12043.02]   => id: '14503' updating: 'M.ROOT-SERVERS.NET.'@'202.12.27.33#00053' zone cut: '.' with rtt 32 to srtt: 32 and variance: 16 
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= skipping IPv6 glue due to network settings
+[iterat][12043.02]   <= loaded 13 glue addresses
+[iterat][12043.02]   <= referral response, follow
+[cache ][12043.02]   => stashed com. DS, rank 021, 330 B total, incl. 1 RRSIGs
+[cache ][12043.02]   => stashed com. NS, rank 001, 300 B total, incl. 0 RRSIGs
+[cache ][12043.02]   => stashed also 26 nonauth RRsets
+[iterat][12043.02]   '\@\|m0a\`i6/3\}uy\(ng\^\%ze8pv\+t\=\:\<s5xk_j.test4-fwd-only.qifanzhang.com.' type 'SOA' new uid was assigned .03, parent uid .00
+[select][12043.03]   => id: '62439' choosing: 'g.gtld-servers.net.'@'192.42.93.30#00053' with timeout 400 ms zone cut: 'com.'
+[resolv][12043.03]   => id: '62439' querying: 'g.gtld-servers.net.'@'192.42.93.30#00053' zone cut: 'com.' qname: 'qIfaNzhanG.coM.' qtype: 'NS' proto: 'udp'
+[select][12043.03]   => id: '62439' updating: 'g.gtld-servers.net.'@'192.42.93.30#00053' zone cut: 'com.' with rtt 61 to srtt: 61 and variance: 30 
+[iterat][12043.03]   <= skipping IPv6 glue due to network settings
+[iterat][12043.03]   <= skipping IPv6 glue due to network settings
+[iterat][12043.03]   <= skipping IPv6 glue due to network settings
+[iterat][12043.03]   <= skipping IPv6 glue due to network settings
+[iterat][12043.03]   <= skipping IPv6 glue due to network settings
+[iterat][12043.03]   <= skipping IPv6 glue due to network settings
+[iterat][12043.03]   <= loaded 6 glue addresses
+[iterat][12043.03]   <= referral response, follow
+[cache ][12043.03]   => stashed qifanzhang.com. NS, rank 001, 72 B total, incl. 0 RRSIGs
+[cache ][12043.03]   => stashed also 4 nonauth RRsets
+[iterat][12043.03]   '\@\|m0a\`i6/3\}uy\(ng\^\%ze8pv\+t\=\:\<s5xk_j.test4-fwd-only.qifanzhang.com.' type 'SOA' new uid was assigned .04, parent uid .00
+[select][12043.04]   => id: '44845' choosing: 'merlin.ns.cloudflare.com.'@'173.245.59.205#00053' with timeout 400 ms zone cut: 'qifanzhang.com.'
+[resolv][12043.04]   => id: '44845' querying: 'merlin.ns.cloudflare.com.'@'173.245.59.205#00053' zone cut: 'qifanzhang.com.' qname: 'tESt4-fwD-onLY.qIfanZhANg.COm.' qtype: 'NS' proto: 'udp'
+[select][12043.04]   => id: '44845' updating: 'merlin.ns.cloudflare.com.'@'173.245.59.205#00053' zone cut: 'qifanzhang.com.' with rtt 58 to srtt: 58 and variance: 29 
+[iterat][12043.04]   <= loaded 1 glue addresses
+[iterat][12043.04]   <= referral response, follow
+[cache ][12043.04]   => skipping zero-containing name test4-fwd-only\000.qifanzhang.com.
+[cache ][12043.04]   => minimized NSEC* range detected
+[cache ][12043.04]   => stashed test4-fwd-only.qifanzhang.com. NS, rank 001, 36 B total, incl. 0 RRSIGs
+[cache ][12043.04]   => stashed also 1 nonauth RRsets
+[iterat][12043.04]   '\@\|m0a\`i6/3\}uy\(ng\^\%ze8pv\+t\=\:\<s5xk_j.test4-fwd-only.qifanzhang.com.' type 'SOA' new uid was assigned .05, parent uid .00
+[select][12043.05]   => id: '38313' choosing: 'ns4.qifanzhang.com.'@'172.22.201.4#00053' with timeout 400 ms zone cut: 'test4-fwd-only.qifanzhang.com.'
+[resolv][12043.05]   => id: '38313' querying: 'ns4.qifanzhang.com.'@'172.22.201.4#00053' zone cut: 'test4-fwd-only.qifanzhang.com.' qname: '\@\|m0A\`i6/3\}uy\(ng\^\%ze8pv\+T\=\:\<S5xk_j.TEst4-Fwd-only.qiFanZHang.com.' qtype: 'SOA' proto: 'udp'
+[select][12043.05]   => id: '38313' updating: 'ns4.qifanzhang.com.'@'172.22.201.4#00053' zone cut: 'test4-fwd-only.qifanzhang.com.' with rtt 3 to srtt: 3 and variance: 1 
+[iterat][12043.05]   <= truncated response, failover to TCP
+[select][12043.05]   => id: '38313' noting selection error: 'ns4.qifanzhang.com.'@'172.22.201.4#00053' zone cut: 'test4-fwd-only.qifanzhang.com.' error: 13 TRUNCATED
+[iterat][12043.05]   '\@\|m0a\`i6/3\}uy\(ng\^\%ze8pv\+t\=\:\<s5xk_j.test4-fwd-only.qifanzhang.com.' type 'SOA' new uid was assigned .06, parent uid .00
+[select][12043.06]   => id: '41433' choosing: 'ns4.qifanzhang.com.'@'172.22.201.4#00053' with timeout 23 ms zone cut: 'test4-fwd-only.qifanzhang.com.'
+[resolv][12043.06]   => id: '41433' querying: 'ns4.qifanzhang.com.'@'172.22.201.4#00053' zone cut: 'test4-fwd-only.qifanzhang.com.' qname: '\@\|m0a\`I6/3\}uy\(nG\^\%Ze8pv\+t\=\:\<S5xk_J.TeST4-fwd-OnLY.QifanzhANG.com.' qtype: 'SOA' proto: 'tcp'
+[worker][12043.06]   => connecting to: '172.22.201.4#00053'
+[worker] => connected to '172.22.201.4#00053'
+[select][12043.06]   => id: '41433' updating: 'ns4.qifanzhang.com.'@'172.22.201.4#00053' zone cut: 'test4-fwd-only.qifanzhang.com.' with rtt 0 to srtt: 3 and variance: 2 
+[iterat][12043.06]   <= truncated response, failover to TCP
+[iterat][12043.06]   <= TC=1 with TCP, bailing out
+[select][12043.06]   => id: '41433' noting selection error: 'ns4.qifanzhang.com.'@'172.22.201.4#00053' zone cut: 'test4-fwd-only.qifanzhang.com.' error: 13 TRUNCATED
+[iterat][12043.06]   '\@\|m0a\`i6/3\}uy\(ng\^\%ze8pv\+t\=\:\<s5xk_j.test4-fwd-only.qifanzhang.com.' type 'SOA' new uid was assigned .07, parent uid .00
+[select][12043.07]   => id: '25391' no suitable transport, zone cut: 'test4-fwd-only.qifanzhang.com.'
+[iterat][12043.07]   '\@\|m0a\`i6/3\}uy\(ng\^\%ze8pv\+t\=\:\<s5xk_j.test4-fwd-only.qifanzhang.com.' type 'SOA' new uid was assigned .08, parent uid .00
+[select][12043.08]   => id: '16536' no suitable transport, zone cut: 'test4-fwd-only.qifanzhang.com.'
+[resolv][12043.08]   AD: request NOT classified as SECURE
+[resolv][12043.08]   finished in state: 8, queries: 1, mempool: 49200 B

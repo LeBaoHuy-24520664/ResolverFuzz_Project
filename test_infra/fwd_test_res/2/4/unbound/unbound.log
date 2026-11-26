@@ -1,0 +1,333 @@
+Nov 08 18:49:50 unbound[13:0] debug: module config: "iterator"
+Nov 08 18:49:50 unbound[13:0] notice: init module 0: iterator
+Nov 08 18:49:50 unbound[13:0] debug: target fetch policy for level 0 is 3
+Nov 08 18:49:50 unbound[13:0] debug: target fetch policy for level 1 is 2
+Nov 08 18:49:50 unbound[13:0] debug: target fetch policy for level 2 is 1
+Nov 08 18:49:50 unbound[13:0] debug: target fetch policy for level 3 is 0
+Nov 08 18:49:50 unbound[13:0] debug: target fetch policy for level 4 is 0
+Nov 08 18:49:50 unbound[13:0] debug: donotq: 127.0.0.0/8
+Nov 08 18:49:50 unbound[13:0] debug: total of 59459 outgoing ports available
+Nov 08 18:49:50 unbound[13:0] notice: dnstap identity field set to "5efbe9cf62f4"
+Nov 08 18:49:50 unbound[13:0] notice: dnstap version field set to "unbound 1.16.0"
+Nov 08 18:49:50 unbound[13:0] notice: dnstap Message/RESOLVER_QUERY enabled
+Nov 08 18:49:50 unbound[13:0] notice: dnstap Message/RESOLVER_RESPONSE enabled
+Nov 08 18:49:50 unbound[13:0] notice: dnstap Message/CLIENT_QUERY enabled
+Nov 08 18:49:50 unbound[13:0] notice: dnstap Message/CLIENT_RESPONSE enabled
+Nov 08 18:49:50 unbound[13:0] notice: dnstap Message/FORWARDER_QUERY enabled
+Nov 08 18:49:50 unbound[13:0] notice: dnstap Message/FORWARDER_RESPONSE enabled
+Nov 08 18:49:50 unbound[13:0] debug: start threads
+Nov 08 18:49:50 unbound[13:0] debug: mini-event internal uses select method.
+Nov 08 18:49:50 unbound[13:0] debug: Forward zone server list:
+Nov 08 18:49:50 unbound[13:0] info: DelegationPoint<.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) parentNS
+Nov 08 18:49:50 unbound[13:0] debug:    ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:50 unbound[13:0] debug: no config, using builtin root hints.
+Nov 08 18:49:50 unbound[13:0] debug: cache memory msg=66072 rrset=66072 infra=7808 val=0
+Nov 08 18:49:50 unbound[13:0] info: start of service (unbound 1.16.0).
+Nov 08 18:49:50 unbound[13:2] debug: start dnstap io thread
+Nov 08 18:49:50 unbound[13:2] info: dnstap io: connected to 172.22.50.1@5353
+Nov 08 18:49:57 unbound[13:0] debug: request from client ip4 172.22.101.2 port 12000 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: to local addr ip4 0.0.0.0 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] query: 172.22.101.2 a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: answer norec from cache -- need to validate or not primed
+Nov 08 18:49:57 unbound[13:0] debug: udp request from ip4 172.22.101.2 port 12000 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: start
+Nov 08 18:49:57 unbound[13:0] debug: iterator[module 0] operate: extstate:module_state_initial event:module_event_new
+Nov 08 18:49:57 unbound[13:0] debug: process_request: new external request event
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state INIT REQUEST STATE
+Nov 08 18:49:57 unbound[13:0] info: resolving a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: request has dependency depth of 0
+Nov 08 18:49:57 unbound[13:0] debug: forwarding request
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY TARGETS STATE
+Nov 08 18:49:57 unbound[13:0] info: processQueryTargets: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: processQueryTargets: targetqueries 0, currentqueries 0 sentcount 0
+Nov 08 18:49:57 unbound[13:0] info: DelegationPoint<.>: 0 names (0 missing), 1 addrs (0 result, 1 avail) parentNS
+Nov 08 18:49:57 unbound[13:0] debug:    ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: attempt to get extra 3 targets
+Nov 08 18:49:57 unbound[13:0] debug: rpz: iterator module callback: have_rpz=0
+Nov 08 18:49:57 unbound[13:0] debug: selrtt 376
+Nov 08 18:49:57 unbound[13:0] info: sending query: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: sending to target: <.> 172.22.201.2#53
+Nov 08 18:49:57 unbound[13:0] debug: dnssec status: not expected
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: iterator module exit state is module_wait_reply
+Nov 08 18:49:57 unbound[13:0] info: mesh_run: end 1 recursion states (1 with reply, 0 detached), 1 waiting replies, 0 recursion replies sent, 0 replies dropped, 0 states jostled out
+Nov 08 18:49:57 unbound[13:0] info: 0CDd mod0 rep a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: cache memory msg=66072 rrset=66072 infra=7808 val=0
+Nov 08 18:49:57 unbound[13:0] debug: serviced send timer
+Nov 08 18:49:57 unbound[13:0] debug: EDNS lookup known=0 vs=0
+Nov 08 18:49:57 unbound[13:0] debug: serviced query UDP timeout=376 msec
+Nov 08 18:49:57 unbound[13:0] debug: inserted new pending reply id=bf87
+Nov 08 18:49:57 unbound[13:0] debug: opened UDP if=0 port=37056
+Nov 08 18:49:57 unbound[13:0] debug: comm point start listening 12 (-1 msec)
+Nov 08 18:49:57 unbound[13:0] debug: from local addr ip4 0.0.0.0 port 37056 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: request to upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: answer cb
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply id = bf87
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply addr = ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: lookup size is 1 entries
+Nov 08 18:49:57 unbound[13:0] debug: received udp reply.
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:0] BF878126000100040004000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E000121615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C006000010502000000000000000000000000000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E61
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:256] 747572650E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D00000F00010000003C001200000A716966616E7A68616E6703636F6D001274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000100010000003C000401020304256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C00390001050200000000000000000000000000000E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D7369676E617475726503737562
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:512] 21615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000F00010000003C004F0000076E65772D73756221615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00001000010000003C009B9A297B672639735E722A3C285B605D
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:768] 2377632E3D7E336A39366C752B216268676E3C2E3B29712E3E2E23767C3264317B78393C6070696F6D222E257D216D2F233B5D5E676F7A403674662B302E3D5D2F602E2C3B6F6B38723F282E5D26352D34213A2C375C752E6F697C2C7E6A656073262E353F79327B782361312E74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E26643D767D67627C29637439302F722A657B7E686A2D6B4028276E222131376D36345B3C78385F0F74657374322D7265637572736976650A716966616E7A68616E6703636F6D00001000010000003C00201F74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E21615F
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:1024] 3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C0064000105020000000000000000000000000000256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E6174757265
+Nov 08 18:49:57 unbound[13:0] debug: outnet handle udp reply
+Nov 08 18:49:57 unbound[13:0] debug: response from upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: to local addr ip4 0.0.0.0 port 37056 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: serviced query: EDNS works for ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: measured roundtrip at 2 msec
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks start
+Nov 08 18:49:57 unbound[13:0] debug: worker svcd callback for qstate 0x5764aa169f20
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: start
+Nov 08 18:49:57 unbound[13:0] debug: iterator[module 0] operate: extstate:module_wait_reply event:module_event_reply
+Nov 08 18:49:57 unbound[13:0] info: iterator operate: query a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: process_response: new external response event
+Nov 08 18:49:57 unbound[13:0] debug: parse error on reply packet
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY RESPONSE STATE
+Nov 08 18:49:57 unbound[13:0] debug: query response was timeout
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY TARGETS STATE
+Nov 08 18:49:57 unbound[13:0] info: processQueryTargets: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: processQueryTargets: targetqueries 0, currentqueries 0 sentcount 1
+Nov 08 18:49:57 unbound[13:0] info: DelegationPoint<.>: 0 names (0 missing), 1 addrs (1 result, 0 avail) parentNS
+Nov 08 18:49:57 unbound[13:0] debug:    ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: attempt to get extra 3 targets
+Nov 08 18:49:57 unbound[13:0] debug: rpz: iterator module callback: have_rpz=0
+Nov 08 18:49:57 unbound[13:0] debug: servselect ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug:    rtt=284
+Nov 08 18:49:57 unbound[13:0] debug: selrtt 284
+Nov 08 18:49:57 unbound[13:0] info: sending query: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: sending to target: <.> 172.22.201.2#53
+Nov 08 18:49:57 unbound[13:0] debug: dnssec status: not expected
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: iterator module exit state is module_wait_reply
+Nov 08 18:49:57 unbound[13:0] info: mesh_run: end 1 recursion states (1 with reply, 0 detached), 1 waiting replies, 0 recursion replies sent, 0 replies dropped, 0 states jostled out
+Nov 08 18:49:57 unbound[13:0] info: 0CDd mod0 rep a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: cache memory msg=66072 rrset=66072 infra=8105 val=0
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks end
+Nov 08 18:49:57 unbound[13:0] debug: serviced_delete
+Nov 08 18:49:57 unbound[13:0] debug: close of port 37056
+Nov 08 18:49:57 unbound[13:0] debug: comm_point_close of 12: event_del
+Nov 08 18:49:57 unbound[13:0] debug: close fd 12
+Nov 08 18:49:57 unbound[13:0] debug: serviced send timer
+Nov 08 18:49:57 unbound[13:0] debug: EDNS lookup known=1 vs=0
+Nov 08 18:49:57 unbound[13:0] debug: serviced query UDP timeout=284 msec
+Nov 08 18:49:57 unbound[13:0] debug: inserted new pending reply id=3e50
+Nov 08 18:49:57 unbound[13:0] debug: opened UDP if=0 port=6050
+Nov 08 18:49:57 unbound[13:0] debug: comm point start listening 12 (-1 msec)
+Nov 08 18:49:57 unbound[13:0] debug: from local addr ip4 0.0.0.0 port 6050 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: request to upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: answer cb
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply id = 3e50
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply addr = ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: lookup size is 1 entries
+Nov 08 18:49:57 unbound[13:0] debug: received udp reply.
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:0] 3E508126000100040004000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E000121615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C006000010502000000000000000000000000000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E61
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:256] 747572650E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D00000F00010000003C001200000A716966616E7A68616E6703636F6D001274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000100010000003C000401020304256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C00390001050200000000000000000000000000000E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D7369676E617475726503737562
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:512] 21615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000F00010000003C004F0000076E65772D73756221615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00001000010000003C009B9A297B672639735E722A3C285B605D
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:768] 2377632E3D7E336A39366C752B216268676E3C2E3B29712E3E2E23767C3264317B78393C6070696F6D222E257D216D2F233B5D5E676F7A403674662B302E3D5D2F602E2C3B6F6B38723F282E5D26352D34213A2C375C752E6F697C2C7E6A656073262E353F79327B782361312E74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E26643D767D67627C29637439302F722A657B7E686A2D6B4028276E222131376D36345B3C78385F0F74657374322D7265637572736976650A716966616E7A68616E6703636F6D00001000010000003C00201F74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E21615F
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:1024] 3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C0064000105020000000000000000000000000000256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E6174757265
+Nov 08 18:49:57 unbound[13:0] debug: outnet handle udp reply
+Nov 08 18:49:57 unbound[13:0] debug: response from upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: to local addr ip4 0.0.0.0 port 6050 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: measured roundtrip at 1 msec
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks start
+Nov 08 18:49:57 unbound[13:0] debug: worker svcd callback for qstate 0x5764aa169f20
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: start
+Nov 08 18:49:57 unbound[13:0] debug: iterator[module 0] operate: extstate:module_wait_reply event:module_event_reply
+Nov 08 18:49:57 unbound[13:0] info: iterator operate: query a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: process_response: new external response event
+Nov 08 18:49:57 unbound[13:0] debug: parse error on reply packet
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY RESPONSE STATE
+Nov 08 18:49:57 unbound[13:0] debug: query response was timeout
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY TARGETS STATE
+Nov 08 18:49:57 unbound[13:0] info: processQueryTargets: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: processQueryTargets: targetqueries 0, currentqueries 0 sentcount 2
+Nov 08 18:49:57 unbound[13:0] info: DelegationPoint<.>: 0 names (0 missing), 1 addrs (1 result, 0 avail) parentNS
+Nov 08 18:49:57 unbound[13:0] debug:    ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: attempt to get extra 3 targets
+Nov 08 18:49:57 unbound[13:0] debug: rpz: iterator module callback: have_rpz=0
+Nov 08 18:49:57 unbound[13:0] debug: servselect ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug:    rtt=216
+Nov 08 18:49:57 unbound[13:0] debug: selrtt 216
+Nov 08 18:49:57 unbound[13:0] info: sending query: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: sending to target: <.> 172.22.201.2#53
+Nov 08 18:49:57 unbound[13:0] debug: dnssec status: not expected
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: iterator module exit state is module_wait_reply
+Nov 08 18:49:57 unbound[13:0] info: mesh_run: end 1 recursion states (1 with reply, 0 detached), 1 waiting replies, 0 recursion replies sent, 0 replies dropped, 0 states jostled out
+Nov 08 18:49:57 unbound[13:0] info: 0CDd mod0 rep a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: cache memory msg=66072 rrset=66072 infra=8105 val=0
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks end
+Nov 08 18:49:57 unbound[13:0] debug: serviced_delete
+Nov 08 18:49:57 unbound[13:0] debug: close of port 6050
+Nov 08 18:49:57 unbound[13:0] debug: comm_point_close of 12: event_del
+Nov 08 18:49:57 unbound[13:0] debug: close fd 12
+Nov 08 18:49:57 unbound[13:0] debug: serviced send timer
+Nov 08 18:49:57 unbound[13:0] debug: EDNS lookup known=1 vs=0
+Nov 08 18:49:57 unbound[13:0] debug: serviced query UDP timeout=216 msec
+Nov 08 18:49:57 unbound[13:0] debug: inserted new pending reply id=4103
+Nov 08 18:49:57 unbound[13:0] debug: opened UDP if=0 port=21934
+Nov 08 18:49:57 unbound[13:0] debug: comm point start listening 12 (-1 msec)
+Nov 08 18:49:57 unbound[13:0] debug: from local addr ip4 0.0.0.0 port 21934 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: request to upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: answer cb
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply id = 4103
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply addr = ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: lookup size is 1 entries
+Nov 08 18:49:57 unbound[13:0] debug: received udp reply.
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:0] 41038126000100040004000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E000121615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C006000010502000000000000000000000000000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E61
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:256] 747572650E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D00000F00010000003C001200000A716966616E7A68616E6703636F6D001274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000100010000003C000401020304256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C00390001050200000000000000000000000000000E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D7369676E617475726503737562
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:512] 21615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000F00010000003C004F0000076E65772D73756221615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00001000010000003C009B9A297B672639735E722A3C285B605D
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:768] 2377632E3D7E336A39366C752B216268676E3C2E3B29712E3E2E23767C3264317B78393C6070696F6D222E257D216D2F233B5D5E676F7A403674662B302E3D5D2F602E2C3B6F6B38723F282E5D26352D34213A2C375C752E6F697C2C7E6A656073262E353F79327B782361312E74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E26643D767D67627C29637439302F722A657B7E686A2D6B4028276E222131376D36345B3C78385F0F74657374322D7265637572736976650A716966616E7A68616E6703636F6D00001000010000003C00201F74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E21615F
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:1024] 3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C0064000105020000000000000000000000000000256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E6174757265
+Nov 08 18:49:57 unbound[13:0] debug: outnet handle udp reply
+Nov 08 18:49:57 unbound[13:0] debug: response from upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: to local addr ip4 0.0.0.0 port 21934 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: measured roundtrip at 1 msec
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks start
+Nov 08 18:49:57 unbound[13:0] debug: worker svcd callback for qstate 0x5764aa169f20
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: start
+Nov 08 18:49:57 unbound[13:0] debug: iterator[module 0] operate: extstate:module_wait_reply event:module_event_reply
+Nov 08 18:49:57 unbound[13:0] info: iterator operate: query a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: process_response: new external response event
+Nov 08 18:49:57 unbound[13:0] debug: parse error on reply packet
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY RESPONSE STATE
+Nov 08 18:49:57 unbound[13:0] debug: query response was timeout
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY TARGETS STATE
+Nov 08 18:49:57 unbound[13:0] info: processQueryTargets: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: processQueryTargets: targetqueries 0, currentqueries 0 sentcount 3
+Nov 08 18:49:57 unbound[13:0] info: DelegationPoint<.>: 0 names (0 missing), 1 addrs (1 result, 0 avail) parentNS
+Nov 08 18:49:57 unbound[13:0] debug:    ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: rpz: iterator module callback: have_rpz=0
+Nov 08 18:49:57 unbound[13:0] debug: servselect ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug:    rtt=164
+Nov 08 18:49:57 unbound[13:0] debug: selrtt 164
+Nov 08 18:49:57 unbound[13:0] info: sending query: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: sending to target: <.> 172.22.201.2#53
+Nov 08 18:49:57 unbound[13:0] debug: dnssec status: not expected
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: iterator module exit state is module_wait_reply
+Nov 08 18:49:57 unbound[13:0] info: mesh_run: end 1 recursion states (1 with reply, 0 detached), 1 waiting replies, 0 recursion replies sent, 0 replies dropped, 0 states jostled out
+Nov 08 18:49:57 unbound[13:0] info: 0CDd mod0 rep a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: cache memory msg=66072 rrset=66072 infra=8105 val=0
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks end
+Nov 08 18:49:57 unbound[13:0] debug: serviced_delete
+Nov 08 18:49:57 unbound[13:0] debug: close of port 21934
+Nov 08 18:49:57 unbound[13:0] debug: comm_point_close of 12: event_del
+Nov 08 18:49:57 unbound[13:0] debug: close fd 12
+Nov 08 18:49:57 unbound[13:0] debug: serviced send timer
+Nov 08 18:49:57 unbound[13:0] debug: EDNS lookup known=1 vs=0
+Nov 08 18:49:57 unbound[13:0] debug: serviced query UDP timeout=164 msec
+Nov 08 18:49:57 unbound[13:0] debug: inserted new pending reply id=f120
+Nov 08 18:49:57 unbound[13:0] debug: opened UDP if=0 port=62459
+Nov 08 18:49:57 unbound[13:0] debug: comm point start listening 12 (-1 msec)
+Nov 08 18:49:57 unbound[13:0] debug: from local addr ip4 0.0.0.0 port 62459 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: request to upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: answer cb
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply id = f120
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply addr = ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: lookup size is 1 entries
+Nov 08 18:49:57 unbound[13:0] debug: received udp reply.
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:0] F1208126000100040004000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E000121615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C006000010502000000000000000000000000000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E61
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:256] 747572650E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D00000F00010000003C001200000A716966616E7A68616E6703636F6D001274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000100010000003C000401020304256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C00390001050200000000000000000000000000000E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D7369676E617475726503737562
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:512] 21615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000F00010000003C004F0000076E65772D73756221615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00001000010000003C009B9A297B672639735E722A3C285B605D
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:768] 2377632E3D7E336A39366C752B216268676E3C2E3B29712E3E2E23767C3264317B78393C6070696F6D222E257D216D2F233B5D5E676F7A403674662B302E3D5D2F602E2C3B6F6B38723F282E5D26352D34213A2C375C752E6F697C2C7E6A656073262E353F79327B782361312E74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E26643D767D67627C29637439302F722A657B7E686A2D6B4028276E222131376D36345B3C78385F0F74657374322D7265637572736976650A716966616E7A68616E6703636F6D00001000010000003C00201F74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E21615F
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:1024] 3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C0064000105020000000000000000000000000000256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E6174757265
+Nov 08 18:49:57 unbound[13:0] debug: outnet handle udp reply
+Nov 08 18:49:57 unbound[13:0] debug: response from upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: to local addr ip4 0.0.0.0 port 62459 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: measured roundtrip at 0 msec
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks start
+Nov 08 18:49:57 unbound[13:0] debug: worker svcd callback for qstate 0x5764aa169f20
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: start
+Nov 08 18:49:57 unbound[13:0] debug: iterator[module 0] operate: extstate:module_wait_reply event:module_event_reply
+Nov 08 18:49:57 unbound[13:0] info: iterator operate: query a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: process_response: new external response event
+Nov 08 18:49:57 unbound[13:0] debug: parse error on reply packet
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY RESPONSE STATE
+Nov 08 18:49:57 unbound[13:0] debug: query response was timeout
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY TARGETS STATE
+Nov 08 18:49:57 unbound[13:0] info: processQueryTargets: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: processQueryTargets: targetqueries 0, currentqueries 0 sentcount 4
+Nov 08 18:49:57 unbound[13:0] info: DelegationPoint<.>: 0 names (0 missing), 1 addrs (1 result, 0 avail) parentNS
+Nov 08 18:49:57 unbound[13:0] debug:    ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: rpz: iterator module callback: have_rpz=0
+Nov 08 18:49:57 unbound[13:0] debug: servselect ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug:    rtt=124
+Nov 08 18:49:57 unbound[13:0] debug: selrtt 124
+Nov 08 18:49:57 unbound[13:0] info: sending query: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: sending to target: <.> 172.22.201.2#53
+Nov 08 18:49:57 unbound[13:0] debug: dnssec status: not expected
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: iterator module exit state is module_wait_reply
+Nov 08 18:49:57 unbound[13:0] info: mesh_run: end 1 recursion states (1 with reply, 0 detached), 1 waiting replies, 0 recursion replies sent, 0 replies dropped, 0 states jostled out
+Nov 08 18:49:57 unbound[13:0] info: 0CDd mod0 rep a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: cache memory msg=66072 rrset=66072 infra=8105 val=0
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks end
+Nov 08 18:49:57 unbound[13:0] debug: serviced_delete
+Nov 08 18:49:57 unbound[13:0] debug: close of port 62459
+Nov 08 18:49:57 unbound[13:0] debug: comm_point_close of 12: event_del
+Nov 08 18:49:57 unbound[13:0] debug: close fd 12
+Nov 08 18:49:57 unbound[13:0] debug: serviced send timer
+Nov 08 18:49:57 unbound[13:0] debug: EDNS lookup known=1 vs=0
+Nov 08 18:49:57 unbound[13:0] debug: serviced query UDP timeout=124 msec
+Nov 08 18:49:57 unbound[13:0] debug: inserted new pending reply id=77b5
+Nov 08 18:49:57 unbound[13:0] debug: opened UDP if=0 port=36036
+Nov 08 18:49:57 unbound[13:0] debug: comm point start listening 12 (-1 msec)
+Nov 08 18:49:57 unbound[13:0] debug: from local addr ip4 0.0.0.0 port 36036 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: request to upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: answer cb
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply id = 77b5
+Nov 08 18:49:57 unbound[13:0] debug: Incoming reply addr = ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: lookup size is 1 entries
+Nov 08 18:49:57 unbound[13:0] debug: received udp reply.
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:0] 77B58126000100040004000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E000121615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C006000010502000000000000000000000000000021615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E61
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:256] 747572650E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D00000F00010000003C001200000A716966616E7A68616E6703636F6D001274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000100010000003C000401020304256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C00390001050200000000000000000000000000000E74657374322D6677642D6F6E6C790A716966616E7A68616E6703636F6D7369676E617475726503737562
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:512] 21615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00000F00010000003C004F0000076E65772D73756221615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00001000010000003C009B9A297B672639735E722A3C285B605D
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:768] 2377632E3D7E336A39366C752B216268676E3C2E3B29712E3E2E23767C3264317B78393C6070696F6D222E257D216D2F233B5D5E676F7A403674662B302E3D5D2F602E2C3B6F6B38723F282E5D26352D34213A2C375C752E6F697C2C7E6A656073262E353F79327B782361312E74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E26643D767D67627C29637439302F722A657B7E686A2D6B4028276E222131376D36345B3C78385F0F74657374322D7265637572736976650A716966616E7A68616E6703636F6D00001000010000003C00201F74657374322D7265637572736976652E716966616E7A68616E672E636F6D2E21615F
+Nov 08 18:49:57 unbound[13:0] debug: udp message[1200:1024] 3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D00002E00010000003C0064000105020000000000000000000000000000256E65772D615F3276286F60782A243C34636B3E3D25276C773665402D6737335E666E357B711274657374322D6677642D66616C6C6261636B0A716966616E7A68616E6703636F6D007369676E6174757265
+Nov 08 18:49:57 unbound[13:0] debug: outnet handle udp reply
+Nov 08 18:49:57 unbound[13:0] debug: response from upstream ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: to local addr ip4 0.0.0.0 port 36036 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: measured roundtrip at 1 msec
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks start
+Nov 08 18:49:57 unbound[13:0] debug: worker svcd callback for qstate 0x5764aa169f20
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: start
+Nov 08 18:49:57 unbound[13:0] debug: iterator[module 0] operate: extstate:module_wait_reply event:module_event_reply
+Nov 08 18:49:57 unbound[13:0] info: iterator operate: query a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: process_response: new external response event
+Nov 08 18:49:57 unbound[13:0] debug: parse error on reply packet
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY RESPONSE STATE
+Nov 08 18:49:57 unbound[13:0] debug: query response was timeout
+Nov 08 18:49:57 unbound[13:0] debug: iter_handle processing q with state QUERY TARGETS STATE
+Nov 08 18:49:57 unbound[13:0] info: processQueryTargets: a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN
+Nov 08 18:49:57 unbound[13:0] debug: processQueryTargets: targetqueries 0, currentqueries 0 sentcount 5
+Nov 08 18:49:57 unbound[13:0] info: DelegationPoint<.>: 0 names (0 missing), 1 addrs (0 result, 0 avail) parentNS
+Nov 08 18:49:57 unbound[13:0] debug:    ip4 172.22.201.2 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: rpz: iterator module callback: have_rpz=0
+Nov 08 18:49:57 unbound[13:0] debug: No more query targets, attempting last resort
+Nov 08 18:49:57 unbound[13:0] debug: configured stub or forward servers failed -- returning SERVFAIL
+Nov 08 18:49:57 unbound[13:0] debug: store error response in message cache
+Nov 08 18:49:57 unbound[13:0] debug: return error response SERVFAIL
+Nov 08 18:49:57 unbound[13:0] debug: mesh_run: iterator module exit state is module_finished
+Nov 08 18:49:57 unbound[13:0] error: SERVFAIL <a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN>: all the configured stub or forward servers failed, at zone . from 172.22.201.2 could not parse upstream response
+Nov 08 18:49:57 unbound[13:0] debug: from local addr ip4 0.0.0.0 port 53 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: response to client ip4 172.22.101.2 port 12000 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: query took 0.006330 sec
+Nov 08 18:49:57 unbound[13:0] reply: 172.22.101.2 a_2v?o?x*??4ck????lw6e?-g73?fn5?q.test2-fwd-fallback.qifanzhang.com. RRSIG IN SERVFAIL 0.006330 0 85
+Nov 08 18:49:57 unbound[13:0] info: mesh_run: end 0 recursion states (0 with reply, 0 detached), 0 waiting replies, 1 recursion replies sent, 0 replies dropped, 0 states jostled out
+Nov 08 18:49:57 unbound[13:0] info: average recursion processing time 0.006330 sec
+Nov 08 18:49:57 unbound[13:0] info: histogram of recursion processing times
+Nov 08 18:49:57 unbound[13:0] info: [25%]=0 median[50%]=0 [75%]=0
+Nov 08 18:49:57 unbound[13:0] info: lower(secs) upper(secs) recursions
+Nov 08 18:49:57 unbound[13:0] info:    0.004096    0.008192 1
+Nov 08 18:49:57 unbound[13:0] debug: cache memory msg=66357 rrset=66072 infra=8105 val=0
+Nov 08 18:49:57 unbound[13:0] debug: svcd callbacks end
+Nov 08 18:49:57 unbound[13:0] debug: serviced_delete
+Nov 08 18:49:57 unbound[13:0] debug: close of port 36036
+Nov 08 18:49:57 unbound[13:0] debug: comm_point_close of 12: event_del
+Nov 08 18:49:57 unbound[13:0] debug: close fd 12
+Nov 08 18:49:57 unbound[13:0] debug: new control connection from ip4 127.0.0.1 port 42048 (len 16)
+Nov 08 18:49:57 unbound[13:0] debug: comm point stop listening 12
+Nov 08 18:49:57 unbound[13:0] debug: comm point start listening 12 (120000 msec)
+Nov 08 18:49:57 unbound[13:0] debug: remote control connection authenticated
+Nov 08 18:49:57 unbound[13:0] info: control cmd:  dump_cache
+Nov 08 18:49:57 unbound[13:0] debug: remote control operation completed
+Nov 08 18:49:57 unbound[13:0] debug: comm_point_close of 12: event_del
+Nov 08 18:49:57 unbound[13:0] debug: close fd 12
+Nov 08 18:49:58 unbound[13:2] debug: dnstap io: cmd channel cmd wakeup

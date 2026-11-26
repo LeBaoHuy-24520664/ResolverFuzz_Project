@@ -1,0 +1,5 @@
+[2026-11-08 18:52:22 UTC] Logging started.
+[2026-11-08 18:52:22 UTC] [172.22.0.1:56940] [admin] All log files were deleted.
+[2026-11-08 18:52:28 UTC] [172.22.101.4:16000] [UDP] QNAME: test4-fwd-fallback.qifanzhang.com; QTYPE: NS; QCLASS: IN; RCODE: Refused; ANSWER: []
+[2026-11-08 18:52:28 UTC] [172.22.0.1:56792] [admin] User logged in.
+[2026-11-08 18:52:30 UTC] [172.22.0.1:56802] [admin] User logged in.
